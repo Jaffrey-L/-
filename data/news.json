@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T17:05:16.735854+00:00",
+  "updatedAt": "2026-12-21T04:57:36.281142+00:00",
   "yearStart": "2026-01-01",
   "coverageWindow": "YTD",
   "qualityPolicy": {
@@ -53,15 +53,15 @@
     "fetchedArticles": 12,
     "dedupeStrategy": "same-date normalized event title; related sources are merged into one event card",
     "topStoryCount": 10,
-    "defaultVisibleCount": 121,
-    "archiveCount": 75
+    "defaultVisibleCount": 118,
+    "archiveCount": 77
   },
   "sourceHealth": {
     "total": 71,
     "ok": 45,
     "empty": 24,
     "failed": 2,
-    "fallback": 34,
+    "fallback": 35,
     "curated": 2
   },
   "sourceHealthDetails": [
@@ -236,9 +236,9 @@
       "status": "ok",
       "statusLabelZh": "\u6b63\u5e38",
       "rssItems": 20,
-      "googleItems": 3,
+      "googleItems": 2,
       "curatedItems": 0,
-      "totalItems": 23,
+      "totalItems": 22,
       "rss": "https://huggingface.co/blog/feed.xml"
     },
     {
@@ -280,9 +280,9 @@
       "status": "ok",
       "statusLabelZh": "\u6b63\u5e38",
       "rssItems": 0,
-      "googleItems": 3,
+      "googleItems": 2,
       "curatedItems": 0,
-      "totalItems": 3,
+      "totalItems": 2,
       "rss": ""
     },
     {
@@ -335,9 +335,9 @@
       "status": "ok",
       "statusLabelZh": "\u6b63\u5e38",
       "rssItems": 0,
-      "googleItems": 2,
+      "googleItems": 1,
       "curatedItems": 0,
-      "totalItems": 2,
+      "totalItems": 1,
       "rss": ""
     },
     {
@@ -346,9 +346,9 @@
       "status": "failed: HTTP Error 403: Forbidden",
       "statusLabelZh": "\u5931\u8d25",
       "rssItems": 0,
-      "googleItems": 0,
+      "googleItems": 2,
       "curatedItems": 0,
-      "totalItems": 0,
+      "totalItems": 2,
       "rss": "https://blogs.microsoft.com/ai/feed/"
     },
     {
@@ -368,9 +368,9 @@
       "status": "ok",
       "statusLabelZh": "\u6b63\u5e38",
       "rssItems": 0,
-      "googleItems": 2,
+      "googleItems": 1,
       "curatedItems": 0,
-      "totalItems": 2,
+      "totalItems": 1,
       "rss": ""
     },
     {
@@ -478,9 +478,9 @@
       "status": "ok",
       "statusLabelZh": "\u6b63\u5e38",
       "rssItems": 0,
-      "googleItems": 2,
+      "googleItems": 1,
       "curatedItems": 0,
-      "totalItems": 2,
+      "totalItems": 1,
       "rss": ""
     },
     {
@@ -794,7 +794,7 @@
     {
       "name": "The Batch",
       "category": "\u6838\u5fc3AI\u535a\u4e3b",
-      "status": "failed: HTTP Error 404: Not Found",
+      "status": "failed: HTTP Error 403: Forbidden",
       "statusLabelZh": "\u5931\u8d25",
       "rssItems": 0,
       "googleItems": 0,
@@ -808,9 +808,9 @@
       "status": "ok",
       "statusLabelZh": "\u6b63\u5e38",
       "rssItems": 0,
-      "googleItems": 2,
+      "googleItems": 3,
       "curatedItems": 0,
-      "totalItems": 2,
+      "totalItems": 3,
       "rss": ""
     },
     {
@@ -863,13 +863,13 @@
     "Hugging Face": {
       "rss": "https://huggingface.co/blog/feed.xml",
       "rssItems": 20,
-      "googleItems": 3,
+      "googleItems": 2,
       "status": "ok"
     },
     "Microsoft AI": {
       "rss": "https://blogs.microsoft.com/ai/feed/",
       "rssItems": 0,
-      "googleItems": 0,
+      "googleItems": 2,
       "status": "failed: HTTP Error 403: Forbidden"
     },
     "Andrej Karpathy": {
@@ -906,7 +906,7 @@
       "rss": "https://www.deeplearning.ai/the-batch/feed/",
       "rssItems": 0,
       "googleItems": 0,
-      "status": "failed: HTTP Error 404: Not Found"
+      "status": "failed: HTTP Error 403: Forbidden"
     },
     "Chip Huyen": {
       "rss": "https://huyenchip.com/feed.xml",
@@ -935,13 +935,13 @@
     "Meta AI": {
       "rss": "",
       "rssItems": 0,
-      "googleItems": 2,
+      "googleItems": 1,
       "status": "ok"
     },
     "xAI": {
       "rss": "",
       "rssItems": 0,
-      "googleItems": 2,
+      "googleItems": 1,
       "status": "ok"
     },
     "Amazon AI": {
@@ -959,7 +959,7 @@
     "Mistral AI": {
       "rss": "",
       "rssItems": 0,
-      "googleItems": 2,
+      "googleItems": 1,
       "status": "ok"
     },
     "Cohere": {
@@ -989,7 +989,7 @@
     "Character.AI": {
       "rss": "",
       "rssItems": 0,
-      "googleItems": 3,
+      "googleItems": 2,
       "status": "ok"
     },
     "Runway": {
@@ -1169,7 +1169,7 @@
     "The Neuron": {
       "rss": "",
       "rssItems": 0,
-      "googleItems": 2,
+      "googleItems": 3,
       "status": "ok"
     },
     "TLDR AI": {
@@ -1279,13 +1279,13 @@
   },
   "trends": {
     "windowDays": 7,
-    "startDate": "2026-12-14",
-    "endDate": "2026-12-20",
-    "itemCount": 55,
+    "startDate": "2026-12-15",
+    "endDate": "2026-12-21",
+    "itemCount": 46,
     "companies": [
       {
         "name": "OpenAI",
-        "count": 24
+        "count": 18
       },
       {
         "name": "Hugging Face",
@@ -1293,14 +1293,10 @@
       },
       {
         "name": "DeepSeek",
-        "count": 7
+        "count": 4
       },
       {
         "name": "Anthropic",
-        "count": 2
-      },
-      {
-        "name": "Character.AI",
         "count": 2
       },
       {
@@ -1308,11 +1304,11 @@
         "count": 2
       },
       {
-        "name": "Oracle AI",
-        "count": 2
+        "name": "NVIDIA",
+        "count": 1
       },
       {
-        "name": "NVIDIA",
+        "name": "Perplexity",
         "count": 1
       }
     ],
@@ -1323,37 +1319,37 @@
       },
       {
         "name": "Claude",
-        "count": 4
+        "count": 3
       },
       {
         "name": "DeepSeek",
-        "count": 4
-      },
-      {
-        "name": "Qwen",
         "count": 2
       },
       {
         "name": "Grok",
+        "count": 1
+      },
+      {
+        "name": "Qwen",
         "count": 1
       }
     ],
     "topics": [
       {
         "name": "Agent",
-        "count": 31
+        "count": 24
       },
       {
         "name": "Vibe Coding",
-        "count": 30
+        "count": 24
       },
       {
         "name": "\u5f00\u6e90\u6a21\u578b",
-        "count": 10
+        "count": 8
       },
       {
         "name": "\u4f01\u4e1a\u5e94\u7528",
-        "count": 8
+        "count": 5
       },
       {
         "name": "\u63a8\u7406\u80fd\u529b",
@@ -1371,7 +1367,7 @@
     "qualityTypes": [
       {
         "name": "\u6280\u672f\u66f4\u65b0",
-        "count": 50
+        "count": 41
       },
       {
         "name": "\u91cd\u8981\u529f\u80fd\u66f4\u65b0",
@@ -1384,85 +1380,6 @@
     ]
   },
   "topStories": [
-    {
-      "title": "Auto-grading decade-old Hacker News discussions with hindsight",
-      "titleZh": "\u3010Andrej Karpathy\u3011Auto-grading decade-old Hacker News discussions \u7ed3\u5408 hindsight",
-      "summary": "Auto-grading decade-old Hacker News discussions with hindsight 10 Dec, 2025 There are two macro reasons for why I think the exercise is interesting more generally: I believe it is quite possible and desirable to train your forward future predictor given training and effort. Vibe coding the actual project was relatively painless and took about 3 hours with Opus 4.5, with a few hickups but overall very impressive.",
-      "summaryZh": "\u6765\u6e90\uff1aAndrej Karpathy\u3002\u4e3b\u9898\uff1aAndrej Karpathy\u3001Vibe Coding\u3001\u667a\u80fd\u4f53\u3001\u535a\u4e3b\u89c2\u70b9\u3002\u7cfb\u7edf\u5df2\u4ece\u6807\u9898\u3001\u6458\u8981\u548c\u53ef\u6293\u53d6\u6b63\u6587\u4e2d\u8bc6\u522b\u51fa\u4e3b\u9898\uff0c\u5e76\u7eb3\u5165 2026 \u5e74\u81f3\u4eca AI \u60c5\u62a5\u6d41\u3002\u5efa\u8bae\u5173\u6ce8\u5b83\u5bf9\u4ea7\u54c1\u3001\u4f01\u4e1a\u843d\u5730\u6216\u4e2a\u4eba\u5de5\u4f5c\u6d41\u7684\u542f\u53d1\u3002",
-      "keyPoints": [
-        "Vibe coding the actual project was relatively painless and took about 3 hours with Opus 4.5, with a few hickups but overall very impressive.",
-        "Package up everything into a markdown prompt asking for the analysis.",
-        "A few example threads just for fun: December 11 2015 original announcement of OpenAI :')."
-      ],
-      "keyPointsZh": [
-        "Vibe \u7f16\u7a0b the actual project was relatively painless \u4ee5\u53ca took about 3 hours \u7ed3\u5408 Opus 4.5, \u7ed3\u5408 a few hickups but overall very impressive.",
-        "Package up everything into a markdown \u63d0\u793a\u8bcd asking \u9762\u5411 the analysis.",
-        "A few example threads just \u9762\u5411 fun: December 11 2015 original announcement of OpenAI :')."
-      ],
-      "imageUrl": "",
-      "date": "2026-12-20",
-      "sourceName": "Andrej Karpathy",
-      "publisher": "",
-      "sourceUrl": "https://karpathy.bearblog.dev/auto-grade-hn/",
-      "sourceGrade": "A",
-      "category": "\u6838\u5fc3AI\u535a\u4e3b",
-      "contentType": "article",
-      "readingScore": 100,
-      "tags": [
-        "Andrej Karpathy",
-        "vibecoding",
-        "agent",
-        "creator"
-      ],
-      "importance": 5,
-      "rawBody": "A vibe coding thought exercise on what it might look like for LLMs to scour human historical data at scale and in retrospect.",
-      "bodyText": "Auto-grading decade-old Hacker News discussions with hindsight 10 Dec, 2025 There are two macro reasons for why I think the exercise is interesting more generally: I believe it is quite possible and desirable to train your forward future predictor given training and effort. Vibe coding the actual project was relatively painless and took about 3 hours with Opus 4.5, with a few hickups but overall very impressive. The repository is on GitHub here: karpathy/hn-time-capsule . Here is the progression of what the code does: Given a date, download the frontpage of 30 articles For each article, download/parse the article itself and the full comment thread using Algolia API. Package up everything into a markdown prompt asking for the analysis. Here is the prompt prefix I used: Render the results into static HTML web pages for easy viewing Host the html result pages on my website: https://karpathy.ai/hncapsule/ Host all the intermediate results of the data directory if someone else would like to play. It's the file data.zip under the exact same url prefix (intentionally avoiding a direct link). I spent a few hours browsing around and found it to be very interesting. A few example threads just for fun: December 11 2015 original announcement of OpenAI :'). December 22 2015 SpaceX launch webcast: Orbcomm-2 Mission My code (wait, Opus' code?) on GitHub can be used to reproduce or tweak the results. Running 31 days of 30 articles through GPT 5.1 Thinking meant 31 * 30 = 930 LLM queries and cost about $58 and somewhere around ~1 hour. The LLM megaminds of the future might find this kind of a thing a lot easier, a lot faster and a lot cheaper.",
-      "contentFetched": true,
-      "relatedSources": [
-        {
-          "sourceName": "Andrej Karpathy",
-          "sourceUrl": "https://karpathy.bearblog.dev/auto-grade-hn/",
-          "sourceGrade": "A",
-          "publisher": ""
-        }
-      ],
-      "sourceCount": 1,
-      "aggregatedEvent": false,
-      "qualityScore": 100,
-      "qualityType": "technical_update",
-      "qualityLabelZh": "\u6280\u672f\u66f4\u65b0",
-      "qualitySignals": {
-        "technical_update": 4,
-        "feature_update": 2,
-        "application_method": 2
-      },
-      "lowValueSignals": 0,
-      "titleLowValue": false,
-      "qualityReview": {
-        "score": 100,
-        "tier": "top",
-        "isDefaultVisible": true,
-        "isTopEligible": true,
-        "reasons": [
-          "\u6838\u5fc3\u535a\u4e3b\u89c2\u70b9\uff1a\u4ec5\u4fdd\u7559 AI/LLM/Agent/Prompt/Coding \u76f8\u5173\u5185\u5bb9",
-          "\u547d\u4e2d\u9ad8\u4ef7\u503c\u4fe1\u53f7\uff1aanalysis / \u63d0\u793a\u8bcd / vibe coding / \u7f16\u7a0b",
-          "\u4e3b\u4f53\u660e\u786e\u76f8\u5173\uff1allm / gpt / \u63d0\u793a\u8bcd",
-          "\u4e00\u624b/\u6838\u5fc3\u6765\u6e90\u52a0\u6743"
-        ],
-        "penalties": [],
-        "reviewer": "content-experience-v1"
-      },
-      "intelligenceBrief": {
-        "whatHappened": "Here is the progression of what the code does: Given a date, download the frontpage of 30 articles \u9762\u5411 each article, download/parse the article itself \u4ee5\u53ca the full comment thread using Algolia API.",
-        "whyItMatters": "Vibe \u7f16\u7a0b the actual project was relatively painless \u4ee5\u53ca took about 3 hours \u7ed3\u5408 Opus 4.5, \u7ed3\u5408 a few hickups but overall very impressive.",
-        "takeaway": "\u5bf9 AI \u7231\u597d\u8005\uff0c\u5efa\u8bae\u628a\u5b83\u653e\u5165\u672c\u5468\u8d8b\u52bf\u89c2\u5bdf\uff0c\u770b\u5b83\u662f\u5426\u4ee3\u8868\u65b0\u7684\u5de5\u5177\u7528\u6cd5\u6216\u6280\u672f\u65b9\u5411\u3002",
-        "audience": "AI \u7231\u597d\u8005\u3001\u7814\u53d1\u5de5\u7a0b\u5e08\u3001LLM \u5b9e\u8df5\u8005",
-        "recommendationReason": "\u4f18\u5148\u9605\u8bfb\uff1a\u6280\u672f\u66f4\u65b0\uff1b\u6765\u81ea\u6838\u5fc3\u8ffd\u8e2a\u6e90\u3002"
-      },
-      "eventId": "auto-grading-decade-old-hacker-news-discussions-hindsight",
-      "topRank": 1,
-      "isTopStory": true
-    },
     {
       "title": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)",
       "titleZh": "\u3010Simon Willison\u3011How datasette.io (\u4ee5\u53ca the Datasette advent calendar) are built on top of Datasette (Advent Day 19)",
@@ -1477,7 +1394,7 @@
         "Sponsor me \u9762\u5411 $10/month \u4ee5\u53ca get a curated email digest of the month's most important LLM developments."
       ],
       "imageUrl": "",
-      "date": "2026-12-20",
+      "date": "2026-12-21",
       "sourceName": "Simon Willison",
       "publisher": "",
       "sourceUrl": "https://simonwillison.net/2026/Dec/19/datasette-io/",
@@ -1492,7 +1409,7 @@
       ],
       "importance": 5,
       "rawBody": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19) A behind-the-scenes look at how datasette.io runs on top of Datasette, how the new Advent calendar works, and how the video transcript pages are constructed using MacWhisper and Claude Code. See also The Baked Data architectural pattern and the simonw/datasette.io repository on GitHub. Tags: youtube , datasette , baked-data",
-      "bodyText": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19) Simon Willison\u2019s Weblog Newsletter Sponsored by: Coder \u2014 Build AI governance into your stack in 5 steps. Check out Coder's AI Operating Layer checklist. 19th December 2026 - Link Blog How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19) . A behind-the-scenes look at how datasette.io runs on top of Datasette, how the new Advent calendar works, and how the video transcript pages are constructed using MacWhisper and Claude Code. See also The Baked Data architectural pattern and the simonw/datasette.io repository on GitHub. GPT-6.3 Astra is a beast at video creation and 3D modeling - 13th December 2026 dbshare.town publishes SQLite databases via AT Protocol and Bluesky - 9th December 2026 A web app for running live transcription through Cohere Transcribe 2 - 7th December 2026 Lenny's Podcast: Coding is solved\u2014now what do we do? - 29th November 2026 This is a link post by Simon Willison, posted on 19th December 2026 . Datasette Enrichments (Datasette Advent Day 16) - Dec. 16, 2026, 11:54 p.m. Datasette Paper, collaborative markdown documents inside of Datasette (Datasette Advent Day 17) - Dec. 17, 2026, 9:14 p.m. Search open data portals and import data into Datasette (Datasette Advent Day 18) - Dec. 18, 2026, 9:31 p.m. How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19) - Dec. 19, 2026, 11:56 p.m. Sponsor me for $10/month and get a curated email digest of the month's most important LLM developments.",
+      "bodyText": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19) Simon Willison\u2019s Weblog Newsletter Sponsored by: Coder \u2014 Build AI governance into your stack in 5 steps. Check out Coder's AI Operating Layer checklist. 19th December 2026 - Link Blog How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19) . A behind-the-scenes look at how datasette.io runs on top of Datasette, how the new Advent calendar works, and how the video transcript pages are constructed using MacWhisper and Claude Code. See also The Baked Data architectural pattern and the simonw/datasette.io repository on GitHub. GPT-6.3 Astra is a beast at video creation and 3D modeling - 13th December 2026 dbshare.town publishes SQLite databases via AT Protocol and Bluesky - 9th December 2026 A web app for running live transcription through Cohere Transcribe 2 - 7th December 2026 Lenny's Podcast: Coding is solved\u2014now what do we do? - 29th November 2026 This is a link post by Simon Willison, posted on 19th December 2026 . Datasette Enrichments (Datasette Advent Day 16) - Dec. 16, 2026, 11:54 p.m. Datasette Paper, collaborative markdown documents inside of Datasette (Datasette Advent Day 17) - Dec. 17, 2026, 9:14 p.m. Search open data portals and import data into Datasette (Datasette Advent Day 18) - Dec. 18, 2026, 9:31 p.m. How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19) - Dec. 19, 2026, 11:56 p.m. The <datasette-lite> Web Component (Datasette Advent Day 20) - Dec. 20, 2026, 10:50 p.m. Sponsor me for $10/month and get a curated email digest of the month's most important LLM developments.",
       "contentFetched": true,
       "relatedSources": [
         {
@@ -1538,7 +1455,7 @@
         "recommendationReason": "\u4f18\u5148\u9605\u8bfb\uff1a\u6280\u672f\u66f4\u65b0\uff1b\u6765\u81ea\u6838\u5fc3\u8ffd\u8e2a\u6e90\u3002"
       },
       "eventId": "how-datasette-io-datasette-advent-calendar-are-built-top-datasette-advent-day-19",
-      "topRank": 2,
+      "topRank": 1,
       "isTopStory": true
     },
     {
@@ -1557,7 +1474,7 @@
         "18th December 2026 I fixed this plugin \u9762\u5411 compatibility \u7ed3\u5408 the latest LLM releases."
       ],
       "imageUrl": "",
-      "date": "2026-12-20",
+      "date": "2026-12-21",
       "sourceName": "Simon Willison",
       "publisher": "",
       "sourceUrl": "https://simonwillison.net/2026/Dec/18/llm-openai-via-codex/",
@@ -1618,6 +1535,85 @@
         "recommendationReason": "\u4f18\u5148\u9605\u8bfb\uff1a\u6280\u672f\u66f4\u65b0\uff1b\u6765\u81ea\u6838\u5fc3\u8ffd\u8e2a\u6e90\u3002"
       },
       "eventId": "openai-via-codex-0-1a1",
+      "topRank": 2,
+      "isTopStory": true
+    },
+    {
+      "title": "Auto-grading decade-old Hacker News discussions with hindsight",
+      "titleZh": "\u3010Andrej Karpathy\u3011Auto-grading decade-old Hacker News discussions \u7ed3\u5408 hindsight",
+      "summary": "Auto-grading decade-old Hacker News discussions with hindsight 10 Dec, 2025 There are two macro reasons for why I think the exercise is interesting more generally: I believe it is quite possible and desirable to train your forward future predictor given training and effort. Vibe coding the actual project was relatively painless and took about 3 hours with Opus 4.5, with a few hickups but overall very impressive.",
+      "summaryZh": "\u6765\u6e90\uff1aAndrej Karpathy\u3002\u4e3b\u9898\uff1aAndrej Karpathy\u3001Vibe Coding\u3001\u667a\u80fd\u4f53\u3001\u535a\u4e3b\u89c2\u70b9\u3002\u7cfb\u7edf\u5df2\u4ece\u6807\u9898\u3001\u6458\u8981\u548c\u53ef\u6293\u53d6\u6b63\u6587\u4e2d\u8bc6\u522b\u51fa\u4e3b\u9898\uff0c\u5e76\u7eb3\u5165 2026 \u5e74\u81f3\u4eca AI \u60c5\u62a5\u6d41\u3002\u5efa\u8bae\u5173\u6ce8\u5b83\u5bf9\u4ea7\u54c1\u3001\u4f01\u4e1a\u843d\u5730\u6216\u4e2a\u4eba\u5de5\u4f5c\u6d41\u7684\u542f\u53d1\u3002",
+      "keyPoints": [
+        "Vibe coding the actual project was relatively painless and took about 3 hours with Opus 4.5, with a few hickups but overall very impressive.",
+        "Package up everything into a markdown prompt asking for the analysis.",
+        "A few example threads just for fun: December 11 2015 original announcement of OpenAI :')."
+      ],
+      "keyPointsZh": [
+        "Vibe \u7f16\u7a0b the actual project was relatively painless \u4ee5\u53ca took about 3 hours \u7ed3\u5408 Opus 4.5, \u7ed3\u5408 a few hickups but overall very impressive.",
+        "Package up everything into a markdown \u63d0\u793a\u8bcd asking \u9762\u5411 the analysis.",
+        "A few example threads just \u9762\u5411 fun: December 11 2015 original announcement of OpenAI :')."
+      ],
+      "imageUrl": "",
+      "date": "2026-12-21",
+      "sourceName": "Andrej Karpathy",
+      "publisher": "",
+      "sourceUrl": "https://karpathy.bearblog.dev/auto-grade-hn/",
+      "sourceGrade": "A",
+      "category": "\u6838\u5fc3AI\u535a\u4e3b",
+      "contentType": "article",
+      "readingScore": 100,
+      "tags": [
+        "Andrej Karpathy",
+        "vibecoding",
+        "agent",
+        "creator"
+      ],
+      "importance": 5,
+      "rawBody": "A vibe coding thought exercise on what it might look like for LLMs to scour human historical data at scale and in retrospect.",
+      "bodyText": "Auto-grading decade-old Hacker News discussions with hindsight 10 Dec, 2025 There are two macro reasons for why I think the exercise is interesting more generally: I believe it is quite possible and desirable to train your forward future predictor given training and effort. Vibe coding the actual project was relatively painless and took about 3 hours with Opus 4.5, with a few hickups but overall very impressive. The repository is on GitHub here: karpathy/hn-time-capsule . Here is the progression of what the code does: Given a date, download the frontpage of 30 articles For each article, download/parse the article itself and the full comment thread using Algolia API. Package up everything into a markdown prompt asking for the analysis. Here is the prompt prefix I used: Render the results into static HTML web pages for easy viewing Host the html result pages on my website: https://karpathy.ai/hncapsule/ Host all the intermediate results of the data directory if someone else would like to play. It's the file data.zip under the exact same url prefix (intentionally avoiding a direct link). I spent a few hours browsing around and found it to be very interesting. A few example threads just for fun: December 11 2015 original announcement of OpenAI :'). December 22 2015 SpaceX launch webcast: Orbcomm-2 Mission My code (wait, Opus' code?) on GitHub can be used to reproduce or tweak the results. Running 31 days of 30 articles through GPT 5.1 Thinking meant 31 * 30 = 930 LLM queries and cost about $58 and somewhere around ~1 hour. The LLM megaminds of the future might find this kind of a thing a lot easier, a lot faster and a lot cheaper.",
+      "contentFetched": true,
+      "relatedSources": [
+        {
+          "sourceName": "Andrej Karpathy",
+          "sourceUrl": "https://karpathy.bearblog.dev/auto-grade-hn/",
+          "sourceGrade": "A",
+          "publisher": ""
+        }
+      ],
+      "sourceCount": 1,
+      "aggregatedEvent": false,
+      "qualityScore": 100,
+      "qualityType": "technical_update",
+      "qualityLabelZh": "\u6280\u672f\u66f4\u65b0",
+      "qualitySignals": {
+        "technical_update": 4,
+        "feature_update": 2,
+        "application_method": 2
+      },
+      "lowValueSignals": 0,
+      "titleLowValue": false,
+      "qualityReview": {
+        "score": 100,
+        "tier": "top",
+        "isDefaultVisible": true,
+        "isTopEligible": true,
+        "reasons": [
+          "\u6838\u5fc3\u535a\u4e3b\u89c2\u70b9\uff1a\u4ec5\u4fdd\u7559 AI/LLM/Agent/Prompt/Coding \u76f8\u5173\u5185\u5bb9",
+          "\u547d\u4e2d\u9ad8\u4ef7\u503c\u4fe1\u53f7\uff1aanalysis / \u63d0\u793a\u8bcd / vibe coding / \u7f16\u7a0b",
+          "\u4e3b\u4f53\u660e\u786e\u76f8\u5173\uff1allm / gpt / \u63d0\u793a\u8bcd",
+          "\u4e00\u624b/\u6838\u5fc3\u6765\u6e90\u52a0\u6743"
+        ],
+        "penalties": [],
+        "reviewer": "content-experience-v1"
+      },
+      "intelligenceBrief": {
+        "whatHappened": "Here is the progression of what the code does: Given a date, download the frontpage of 30 articles \u9762\u5411 each article, download/parse the article itself \u4ee5\u53ca the full comment thread using Algolia API.",
+        "whyItMatters": "Vibe \u7f16\u7a0b the actual project was relatively painless \u4ee5\u53ca took about 3 hours \u7ed3\u5408 Opus 4.5, \u7ed3\u5408 a few hickups but overall very impressive.",
+        "takeaway": "\u5bf9 AI \u7231\u597d\u8005\uff0c\u5efa\u8bae\u628a\u5b83\u653e\u5165\u672c\u5468\u8d8b\u52bf\u89c2\u5bdf\uff0c\u770b\u5b83\u662f\u5426\u4ee3\u8868\u65b0\u7684\u5de5\u5177\u7528\u6cd5\u6216\u6280\u672f\u65b9\u5411\u3002",
+        "audience": "AI \u7231\u597d\u8005\u3001\u7814\u53d1\u5de5\u7a0b\u5e08\u3001LLM \u5b9e\u8df5\u8005",
+        "recommendationReason": "\u4f18\u5148\u9605\u8bfb\uff1a\u6280\u672f\u66f4\u65b0\uff1b\u6765\u81ea\u6838\u5fc3\u8ffd\u8e2a\u6e90\u3002"
+      },
+      "eventId": "auto-grading-decade-old-hacker-news-discussions-hindsight",
       "topRank": 3,
       "isTopStory": true
     },
@@ -2158,85 +2154,6 @@
   ],
   "items": [
     {
-      "title": "Auto-grading decade-old Hacker News discussions with hindsight",
-      "titleZh": "\u3010Andrej Karpathy\u3011Auto-grading decade-old Hacker News discussions \u7ed3\u5408 hindsight",
-      "summary": "Auto-grading decade-old Hacker News discussions with hindsight 10 Dec, 2025 There are two macro reasons for why I think the exercise is interesting more generally: I believe it is quite possible and desirable to train your forward future predictor given training and effort. Vibe coding the actual project was relatively painless and took about 3 hours with Opus 4.5, with a few hickups but overall very impressive.",
-      "summaryZh": "\u6765\u6e90\uff1aAndrej Karpathy\u3002\u4e3b\u9898\uff1aAndrej Karpathy\u3001Vibe Coding\u3001\u667a\u80fd\u4f53\u3001\u535a\u4e3b\u89c2\u70b9\u3002\u7cfb\u7edf\u5df2\u4ece\u6807\u9898\u3001\u6458\u8981\u548c\u53ef\u6293\u53d6\u6b63\u6587\u4e2d\u8bc6\u522b\u51fa\u4e3b\u9898\uff0c\u5e76\u7eb3\u5165 2026 \u5e74\u81f3\u4eca AI \u60c5\u62a5\u6d41\u3002\u5efa\u8bae\u5173\u6ce8\u5b83\u5bf9\u4ea7\u54c1\u3001\u4f01\u4e1a\u843d\u5730\u6216\u4e2a\u4eba\u5de5\u4f5c\u6d41\u7684\u542f\u53d1\u3002",
-      "keyPoints": [
-        "Vibe coding the actual project was relatively painless and took about 3 hours with Opus 4.5, with a few hickups but overall very impressive.",
-        "Package up everything into a markdown prompt asking for the analysis.",
-        "A few example threads just for fun: December 11 2015 original announcement of OpenAI :')."
-      ],
-      "keyPointsZh": [
-        "Vibe \u7f16\u7a0b the actual project was relatively painless \u4ee5\u53ca took about 3 hours \u7ed3\u5408 Opus 4.5, \u7ed3\u5408 a few hickups but overall very impressive.",
-        "Package up everything into a markdown \u63d0\u793a\u8bcd asking \u9762\u5411 the analysis.",
-        "A few example threads just \u9762\u5411 fun: December 11 2015 original announcement of OpenAI :')."
-      ],
-      "imageUrl": "",
-      "date": "2026-12-20",
-      "sourceName": "Andrej Karpathy",
-      "publisher": "",
-      "sourceUrl": "https://karpathy.bearblog.dev/auto-grade-hn/",
-      "sourceGrade": "A",
-      "category": "\u6838\u5fc3AI\u535a\u4e3b",
-      "contentType": "article",
-      "readingScore": 100,
-      "tags": [
-        "Andrej Karpathy",
-        "vibecoding",
-        "agent",
-        "creator"
-      ],
-      "importance": 5,
-      "rawBody": "A vibe coding thought exercise on what it might look like for LLMs to scour human historical data at scale and in retrospect.",
-      "bodyText": "Auto-grading decade-old Hacker News discussions with hindsight 10 Dec, 2025 There are two macro reasons for why I think the exercise is interesting more generally: I believe it is quite possible and desirable to train your forward future predictor given training and effort. Vibe coding the actual project was relatively painless and took about 3 hours with Opus 4.5, with a few hickups but overall very impressive. The repository is on GitHub here: karpathy/hn-time-capsule . Here is the progression of what the code does: Given a date, download the frontpage of 30 articles For each article, download/parse the article itself and the full comment thread using Algolia API. Package up everything into a markdown prompt asking for the analysis. Here is the prompt prefix I used: Render the results into static HTML web pages for easy viewing Host the html result pages on my website: https://karpathy.ai/hncapsule/ Host all the intermediate results of the data directory if someone else would like to play. It's the file data.zip under the exact same url prefix (intentionally avoiding a direct link). I spent a few hours browsing around and found it to be very interesting. A few example threads just for fun: December 11 2015 original announcement of OpenAI :'). December 22 2015 SpaceX launch webcast: Orbcomm-2 Mission My code (wait, Opus' code?) on GitHub can be used to reproduce or tweak the results. Running 31 days of 30 articles through GPT 5.1 Thinking meant 31 * 30 = 930 LLM queries and cost about $58 and somewhere around ~1 hour. The LLM megaminds of the future might find this kind of a thing a lot easier, a lot faster and a lot cheaper.",
-      "contentFetched": true,
-      "relatedSources": [
-        {
-          "sourceName": "Andrej Karpathy",
-          "sourceUrl": "https://karpathy.bearblog.dev/auto-grade-hn/",
-          "sourceGrade": "A",
-          "publisher": ""
-        }
-      ],
-      "sourceCount": 1,
-      "aggregatedEvent": false,
-      "qualityScore": 100,
-      "qualityType": "technical_update",
-      "qualityLabelZh": "\u6280\u672f\u66f4\u65b0",
-      "qualitySignals": {
-        "technical_update": 4,
-        "feature_update": 2,
-        "application_method": 2
-      },
-      "lowValueSignals": 0,
-      "titleLowValue": false,
-      "qualityReview": {
-        "score": 100,
-        "tier": "top",
-        "isDefaultVisible": true,
-        "isTopEligible": true,
-        "reasons": [
-          "\u6838\u5fc3\u535a\u4e3b\u89c2\u70b9\uff1a\u4ec5\u4fdd\u7559 AI/LLM/Agent/Prompt/Coding \u76f8\u5173\u5185\u5bb9",
-          "\u547d\u4e2d\u9ad8\u4ef7\u503c\u4fe1\u53f7\uff1aanalysis / \u63d0\u793a\u8bcd / vibe coding / \u7f16\u7a0b",
-          "\u4e3b\u4f53\u660e\u786e\u76f8\u5173\uff1allm / gpt / \u63d0\u793a\u8bcd",
-          "\u4e00\u624b/\u6838\u5fc3\u6765\u6e90\u52a0\u6743"
-        ],
-        "penalties": [],
-        "reviewer": "content-experience-v1"
-      },
-      "intelligenceBrief": {
-        "whatHappened": "Here is the progression of what the code does: Given a date, download the frontpage of 30 articles \u9762\u5411 each article, download/parse the article itself \u4ee5\u53ca the full comment thread using Algolia API.",
-        "whyItMatters": "Vibe \u7f16\u7a0b the actual project was relatively painless \u4ee5\u53ca took about 3 hours \u7ed3\u5408 Opus 4.5, \u7ed3\u5408 a few hickups but overall very impressive.",
-        "takeaway": "\u5bf9 AI \u7231\u597d\u8005\uff0c\u5efa\u8bae\u628a\u5b83\u653e\u5165\u672c\u5468\u8d8b\u52bf\u89c2\u5bdf\uff0c\u770b\u5b83\u662f\u5426\u4ee3\u8868\u65b0\u7684\u5de5\u5177\u7528\u6cd5\u6216\u6280\u672f\u65b9\u5411\u3002",
-        "audience": "AI \u7231\u597d\u8005\u3001\u7814\u53d1\u5de5\u7a0b\u5e08\u3001LLM \u5b9e\u8df5\u8005",
-        "recommendationReason": "\u4f18\u5148\u9605\u8bfb\uff1a\u6280\u672f\u66f4\u65b0\uff1b\u6765\u81ea\u6838\u5fc3\u8ffd\u8e2a\u6e90\u3002"
-      },
-      "eventId": "auto-grading-decade-old-hacker-news-discussions-hindsight",
-      "topRank": 1,
-      "isTopStory": true
-    },
-    {
       "title": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)",
       "titleZh": "\u3010Simon Willison\u3011How datasette.io (\u4ee5\u53ca the Datasette advent calendar) are built on top of Datasette (Advent Day 19)",
       "summary": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19) Simon Willison\u2019s Weblog Newsletter Sponsored by: Coder \u2014 Build AI governance into your stack in 5 steps. Check out Coder's AI Operating Layer checklist.",
@@ -2250,7 +2167,7 @@
         "Sponsor me \u9762\u5411 $10/month \u4ee5\u53ca get a curated email digest of the month's most important LLM developments."
       ],
       "imageUrl": "",
-      "date": "2026-12-20",
+      "date": "2026-12-21",
       "sourceName": "Simon Willison",
       "publisher": "",
       "sourceUrl": "https://simonwillison.net/2026/Dec/19/datasette-io/",
@@ -2265,7 +2182,7 @@
       ],
       "importance": 5,
       "rawBody": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19) A behind-the-scenes look at how datasette.io runs on top of Datasette, how the new Advent calendar works, and how the video transcript pages are constructed using MacWhisper and Claude Code. See also The Baked Data architectural pattern and the simonw/datasette.io repository on GitHub. Tags: youtube , datasette , baked-data",
-      "bodyText": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19) Simon Willison\u2019s Weblog Newsletter Sponsored by: Coder \u2014 Build AI governance into your stack in 5 steps. Check out Coder's AI Operating Layer checklist. 19th December 2026 - Link Blog How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19) . A behind-the-scenes look at how datasette.io runs on top of Datasette, how the new Advent calendar works, and how the video transcript pages are constructed using MacWhisper and Claude Code. See also The Baked Data architectural pattern and the simonw/datasette.io repository on GitHub. GPT-6.3 Astra is a beast at video creation and 3D modeling - 13th December 2026 dbshare.town publishes SQLite databases via AT Protocol and Bluesky - 9th December 2026 A web app for running live transcription through Cohere Transcribe 2 - 7th December 2026 Lenny's Podcast: Coding is solved\u2014now what do we do? - 29th November 2026 This is a link post by Simon Willison, posted on 19th December 2026 . Datasette Enrichments (Datasette Advent Day 16) - Dec. 16, 2026, 11:54 p.m. Datasette Paper, collaborative markdown documents inside of Datasette (Datasette Advent Day 17) - Dec. 17, 2026, 9:14 p.m. Search open data portals and import data into Datasette (Datasette Advent Day 18) - Dec. 18, 2026, 9:31 p.m. How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19) - Dec. 19, 2026, 11:56 p.m. Sponsor me for $10/month and get a curated email digest of the month's most important LLM developments.",
+      "bodyText": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19) Simon Willison\u2019s Weblog Newsletter Sponsored by: Coder \u2014 Build AI governance into your stack in 5 steps. Check out Coder's AI Operating Layer checklist. 19th December 2026 - Link Blog How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19) . A behind-the-scenes look at how datasette.io runs on top of Datasette, how the new Advent calendar works, and how the video transcript pages are constructed using MacWhisper and Claude Code. See also The Baked Data architectural pattern and the simonw/datasette.io repository on GitHub. GPT-6.3 Astra is a beast at video creation and 3D modeling - 13th December 2026 dbshare.town publishes SQLite databases via AT Protocol and Bluesky - 9th December 2026 A web app for running live transcription through Cohere Transcribe 2 - 7th December 2026 Lenny's Podcast: Coding is solved\u2014now what do we do? - 29th November 2026 This is a link post by Simon Willison, posted on 19th December 2026 . Datasette Enrichments (Datasette Advent Day 16) - Dec. 16, 2026, 11:54 p.m. Datasette Paper, collaborative markdown documents inside of Datasette (Datasette Advent Day 17) - Dec. 17, 2026, 9:14 p.m. Search open data portals and import data into Datasette (Datasette Advent Day 18) - Dec. 18, 2026, 9:31 p.m. How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19) - Dec. 19, 2026, 11:56 p.m. The <datasette-lite> Web Component (Datasette Advent Day 20) - Dec. 20, 2026, 10:50 p.m. Sponsor me for $10/month and get a curated email digest of the month's most important LLM developments.",
       "contentFetched": true,
       "relatedSources": [
         {
@@ -2311,7 +2228,7 @@
         "recommendationReason": "\u4f18\u5148\u9605\u8bfb\uff1a\u6280\u672f\u66f4\u65b0\uff1b\u6765\u81ea\u6838\u5fc3\u8ffd\u8e2a\u6e90\u3002"
       },
       "eventId": "how-datasette-io-datasette-advent-calendar-are-built-top-datasette-advent-day-19",
-      "topRank": 2,
+      "topRank": 1,
       "isTopStory": true
     },
     {
@@ -2330,7 +2247,7 @@
         "18th December 2026 I fixed this plugin \u9762\u5411 compatibility \u7ed3\u5408 the latest LLM releases."
       ],
       "imageUrl": "",
-      "date": "2026-12-20",
+      "date": "2026-12-21",
       "sourceName": "Simon Willison",
       "publisher": "",
       "sourceUrl": "https://simonwillison.net/2026/Dec/18/llm-openai-via-codex/",
@@ -2391,7 +2308,7 @@
         "recommendationReason": "\u4f18\u5148\u9605\u8bfb\uff1a\u6280\u672f\u66f4\u65b0\uff1b\u6765\u81ea\u6838\u5fc3\u8ffd\u8e2a\u6e90\u3002"
       },
       "eventId": "openai-via-codex-0-1a1",
-      "topRank": 3,
+      "topRank": 2,
       "isTopStory": true
     },
     {
@@ -2410,7 +2327,7 @@
         "Thanks to GPT-6.3 Astra \u4ee5\u53ca a whole lot of prompting I now have an answer!"
       ],
       "imageUrl": "",
-      "date": "2026-12-20",
+      "date": "2026-12-21",
       "sourceName": "Simon Willison",
       "publisher": "",
       "sourceUrl": "https://simonwillison.net/2026/Dec/17/fits-in-grand-canyon/",
@@ -2488,7 +2405,7 @@
         "17th December 2026 Enrichment plugin \u9762\u5411 running regular expression transformations against data stored in SQLite, using Google's re2 library."
       ],
       "imageUrl": "https://static.simonwillison.net/static/2026/datasette-enrichments-re2.webp",
-      "date": "2026-12-20",
+      "date": "2026-12-21",
       "sourceName": "Simon Willison",
       "publisher": "",
       "sourceUrl": "https://simonwillison.net/2026/Dec/17/datasette-enrichments-re2/",
@@ -2566,7 +2483,7 @@
         "Datasette Enrichments provides a way to apply row-by-row transformations to a table, \u9762\u5411 things like Geocoding or extracting data using regular expressions."
       ],
       "imageUrl": "",
-      "date": "2026-12-20",
+      "date": "2026-12-21",
       "sourceName": "Simon Willison",
       "publisher": "",
       "sourceUrl": "https://simonwillison.net/2026/Dec/16/datasette-enrichments/",
@@ -2644,7 +2561,7 @@
         "Datasette Enrichments provides a way to apply row-by-row transformations to a table, \u9762\u5411 things like Geocoding or extracting data using regular expressions."
       ],
       "imageUrl": "https://static.simonwillison.net/static/2026/enrich-ui.webp",
-      "date": "2026-12-20",
+      "date": "2026-12-21",
       "sourceName": "Simon Willison",
       "publisher": "",
       "sourceUrl": "https://simonwillison.net/2026/Dec/16/datasette-enrichments/",
@@ -2722,7 +2639,7 @@
         "Today's \u89c6\u9891 is a demo of the brand new datasette-\u667a\u80fd\u4f53-sandbox-sprites plugin, the first backend \u9762\u5411 my planned general datasette-\u667a\u80fd\u4f53-sandbox abstraction."
       ],
       "imageUrl": "",
-      "date": "2026-12-20",
+      "date": "2026-12-21",
       "sourceName": "Simon Willison",
       "publisher": "",
       "sourceUrl": "https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/",
@@ -2787,20 +2704,20 @@
     {
       "title": "datasette-agent-sandbox-sprites 0.1a0",
       "titleZh": "\u3010Simon Willison\u3011datasette-\u667a\u80fd\u4f53-sandbox-sprites 0.1a0",
-      "summary": "Release: datasette-agent-sandbox-sprites 0.1a0 A new plugin for Datasette Agent that lets your agent sessions execute code in a sandbox powered by Fly's new Sprites 2.0 . Tags: datasette-agent , datasette , fly , sandboxing",
-      "summaryZh": "\u6765\u6e90\uff1aSimon Willison\u3002\u4e3b\u9898\uff1aSimon Willison\u3001llm-engineering\u3001\u535a\u4e3b\u89c2\u70b9\u3002Release: datasette-\u667a\u80fd\u4f53-sandbox-sprites 0.1a0 A new plugin \u9762\u5411 Datasette \u667a\u80fd\u4f53 that lets your \u667a\u80fd\u4f53 sessions execute code in a sandbox powered by Fly's new Sprites 2.0 . Tags: datasette-\u667a\u80fd\u4f53 , datasette , fly , sandbox\u5efa\u8bae\u5173\u6ce8\u5b83\u5bf9\u4ea7\u54c1\u3001\u4f01\u4e1a\u843d\u5730\u6216\u4e2a\u4eba\u5de5\u4f5c\u6d41\u7684\u542f\u53d1\u3002",
+      "summary": "Release: datasette-agent-sandbox-sprites 0.1a0 Simon Willison\u2019s Weblog Newsletter Sponsored by: Coder \u2014 Build AI governance into your stack in 5 steps. Check out Coder's AI Operating Layer checklist.",
+      "summaryZh": "\u6765\u6e90\uff1aSimon Willison\u3002\u4e3b\u9898\uff1aSimon Willison\u3001llm-engineering\u3001\u535a\u4e3b\u89c2\u70b9\u3002\u7cfb\u7edf\u5df2\u4ece\u6807\u9898\u3001\u6458\u8981\u548c\u53ef\u6293\u53d6\u6b63\u6587\u4e2d\u8bc6\u522b\u51fa\u4e3b\u9898\uff0c\u5e76\u7eb3\u5165 2026 \u5e74\u81f3\u4eca AI \u60c5\u62a5\u6d41\u3002\u5efa\u8bae\u5173\u6ce8\u5b83\u5bf9\u4ea7\u54c1\u3001\u4f01\u4e1a\u843d\u5730\u6216\u4e2a\u4eba\u5de5\u4f5c\u6d41\u7684\u542f\u53d1\u3002",
       "keyPoints": [
-        "Release: datasette-agent-sandbox-sprites 0.1a0 A new plugin for Datasette Agent that lets your agent sessions execute code in a sandbox powered by Fly's new Sprites 2.0 .",
-        "See today's video demo for details.",
-        "Tags: datasette-agent , datasette , fly , sandboxing"
+        "Release: datasette-agent-sandbox-sprites 0.1a0 Simon Willison\u2019s Weblog Newsletter Sponsored by: Coder \u2014 Build AI governance into your stack in 5 steps.",
+        "Check out Coder's AI Operating Layer checklist.",
+        "15th December 2026 A new plugin for Datasette Agent that lets your agent sessions execute code in a sandbox powered by Fly's new Sprites 2.0 ."
       ],
       "keyPointsZh": [
-        "Release: datasette-\u667a\u80fd\u4f53-sandbox-sprites 0.1a0 A new plugin \u9762\u5411 Datasette \u667a\u80fd\u4f53 that lets your \u667a\u80fd\u4f53 sessions execute code in a sandbox powered by Fly's new Sprites 2.0 .",
-        "See today's \u89c6\u9891 demo \u9762\u5411 details.",
-        "Tags: datasette-\u667a\u80fd\u4f53 , datasette , fly , sandboxing"
+        "Release: datasette-\u667a\u80fd\u4f53-sandbox-sprites 0.1a0 Simon Willison\u2019s Weblog \u901a\u8baf Sponsored by: Coder \u2014 Build AI governance into your stack in 5 steps.",
+        "\u53ef\u4f18\u5148\u5173\u6ce8\u5176\u5bf9\u4f01\u4e1a\u5e94\u7528\u3001Agent \u5de5\u4f5c\u6d41\u6216\u5b9e\u6218\u65b9\u6cd5\u7684\u542f\u53d1\u3002",
+        "15th December 2026 A new plugin \u9762\u5411 Datasette \u667a\u80fd\u4f53 that lets your \u667a\u80fd\u4f53 sessions execute code in a sandbox powered by Fly's new Sprites 2.0 ."
       ],
       "imageUrl": "",
-      "date": "2026-12-20",
+      "date": "2026-12-21",
       "sourceName": "Simon Willison",
       "publisher": "",
       "sourceUrl": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites/",
@@ -2815,8 +2732,8 @@
       ],
       "importance": 5,
       "rawBody": "Release: datasette-agent-sandbox-sprites 0.1a0 A new plugin for Datasette Agent that lets your agent sessions execute code in a sandbox powered by Fly's new Sprites 2.0 . See today's video demo for details. Tags: datasette-agent , datasette , fly , sandboxing",
-      "bodyText": "Release: datasette-agent-sandbox-sprites 0.1a0 A new plugin for Datasette Agent that lets your agent sessions execute code in a sandbox powered by Fly's new Sprites 2.0 . See today's video demo for details. Tags: datasette-agent , datasette , fly , sandboxing",
-      "contentFetched": false,
+      "bodyText": "Release: datasette-agent-sandbox-sprites 0.1a0 Simon Willison\u2019s Weblog Newsletter Sponsored by: Coder \u2014 Build AI governance into your stack in 5 steps. Check out Coder's AI Operating Layer checklist. 15th December 2026 A new plugin for Datasette Agent that lets your agent sessions execute code in a sandbox powered by Fly's new Sprites 2.0 . See today's video demo for details. GPT-6.3 Astra is a beast at video creation and 3D modeling - 13th December 2026 dbshare.town publishes SQLite databases via AT Protocol and Bluesky - 9th December 2026 A web app for running live transcription through Cohere Transcribe 2 - 7th December 2026 Lenny's Podcast: Coding is solved\u2014now what do we do? - 29th November 2026 This is a beat by Simon Willison, posted on 15th December 2026 . Sponsor me for $10/month and get a curated email digest of the month's most important LLM developments.",
+      "contentFetched": true,
       "relatedSources": [
         {
           "sourceName": "Simon Willison",
@@ -2831,85 +2748,9 @@
       "qualityType": "technical_update",
       "qualityLabelZh": "\u6280\u672f\u66f4\u65b0",
       "qualitySignals": {
-        "technical_update": 3,
+        "technical_update": 5,
         "feature_update": 1,
-        "application_method": 0
-      },
-      "lowValueSignals": 0,
-      "titleLowValue": false,
-      "qualityReview": {
-        "score": 100,
-        "tier": "top",
-        "isDefaultVisible": true,
-        "isTopEligible": true,
-        "reasons": [
-          "\u6838\u5fc3\u535a\u4e3b\u89c2\u70b9\uff1a\u4ec5\u4fdd\u7559 AI/LLM/Agent/Prompt/Coding \u76f8\u5173\u5185\u5bb9",
-          "\u547d\u4e2d\u9ad8\u4ef7\u503c\u4fe1\u53f7\uff1a\u667a\u80fd\u4f53 / \u667a\u80fd\u4f53 / release / AI",
-          "\u4e3b\u4f53\u660e\u786e\u76f8\u5173\uff1a\u667a\u80fd\u4f53",
-          "\u4e00\u624b/\u6838\u5fc3\u6765\u6e90\u52a0\u6743"
-        ],
-        "penalties": [],
-        "reviewer": "content-experience-v1"
-      },
-      "intelligenceBrief": {
-        "whatHappened": "datasette-\u667a\u80fd\u4f53-sandbox-sprites 0.1a0 Release: datasette-\u667a\u80fd\u4f53-sandbox-sprites 0.1a0 A new plugin \u9762\u5411 Datasette \u667a\u80fd\u4f53 that lets your \u667a\u80fd\u4f53 sessions execute code in a sandbox powered by Fly's new Sprites 2.0 .",
-        "whyItMatters": "datasette-\u667a\u80fd\u4f53-sandbox-sprites 0.1a0 Release: datasette-\u667a\u80fd\u4f53-sandbox-sprites 0.1a0 A new plugin \u9762\u5411 Datasette \u667a\u80fd\u4f53 that lets your \u667a\u80fd\u4f53 sessions execute code in a sandbox powered by Fly's new Sprites 2.0 .",
-        "takeaway": "\u5bf9 AI \u7231\u597d\u8005\uff0c\u5efa\u8bae\u628a\u5b83\u653e\u5165\u672c\u5468\u8d8b\u52bf\u89c2\u5bdf\uff0c\u770b\u5b83\u662f\u5426\u4ee3\u8868\u65b0\u7684\u5de5\u5177\u7528\u6cd5\u6216\u6280\u672f\u65b9\u5411\u3002",
-        "audience": "AI \u7231\u597d\u8005\u3001\u7814\u53d1\u5de5\u7a0b\u5e08\u3001LLM \u5b9e\u8df5\u8005",
-        "recommendationReason": "\u4f18\u5148\u9605\u8bfb\uff1a\u6280\u672f\u66f4\u65b0\uff1b\u6765\u81ea\u6838\u5fc3\u8ffd\u8e2a\u6e90\u3002"
-      },
-      "eventId": "datasette-agent-sandbox-sprites-0-1a0"
-    },
-    {
-      "title": "sqlite-utils 4.4",
-      "titleZh": "\u3010Simon Willison\u3011sqlite-utils 4.4",
-      "summary": "Release: sqlite-utils 4.4 Simon Willison\u2019s Weblog Newsletter Sponsored by: Coder \u2014 Build AI governance into your stack in 5 steps. Check out Coder's AI Operating Layer checklist.",
-      "summaryZh": "\u6765\u6e90\uff1aSimon Willison\u3002\u4e3b\u9898\uff1aSimon Willison\u3001llm-engineering\u3001\u535a\u4e3b\u89c2\u70b9\u3002\u7cfb\u7edf\u5df2\u4ece\u6807\u9898\u3001\u6458\u8981\u548c\u53ef\u6293\u53d6\u6b63\u6587\u4e2d\u8bc6\u522b\u51fa\u4e3b\u9898\uff0c\u5e76\u7eb3\u5165 2026 \u5e74\u81f3\u4eca AI \u60c5\u62a5\u6d41\u3002\u5efa\u8bae\u5173\u6ce8\u5b83\u5bf9\u4ea7\u54c1\u3001\u4f01\u4e1a\u843d\u5730\u6216\u4e2a\u4eba\u5de5\u4f5c\u6d41\u7684\u542f\u53d1\u3002",
-      "keyPoints": [
-        "Release: sqlite-utils 4.4 Simon Willison\u2019s Weblog Newsletter Sponsored by: Coder \u2014 Build AI governance into your stack in 5 steps.",
-        "Check out Coder's AI Operating Layer checklist.",
-        "Sponsor me for $10/month and get a curated email digest of the month's most important LLM developments."
-      ],
-      "keyPointsZh": [
-        "Release: sqlite-utils 4.4 Simon Willison\u2019s Weblog \u901a\u8baf Sponsored by: Coder \u2014 Build AI governance into your stack in 5 steps.",
-        "\u53ef\u4f18\u5148\u5173\u6ce8\u5176\u5bf9\u4f01\u4e1a\u5e94\u7528\u3001Agent \u5de5\u4f5c\u6d41\u6216\u5b9e\u6218\u65b9\u6cd5\u7684\u542f\u53d1\u3002",
-        "Sponsor me \u9762\u5411 $10/month \u4ee5\u53ca get a curated email digest of the month's most important LLM developments."
-      ],
-      "imageUrl": "",
-      "date": "2026-12-20",
-      "sourceName": "Simon Willison",
-      "publisher": "",
-      "sourceUrl": "https://simonwillison.net/2026/Dec/14/sqlite-utils/",
-      "sourceGrade": "A",
-      "category": "\u6838\u5fc3AI\u535a\u4e3b",
-      "contentType": "article",
-      "readingScore": 100,
-      "tags": [
-        "Simon Willison",
-        "llm-engineering",
-        "creator"
-      ],
-      "importance": 5,
-      "rawBody": "Release: sqlite-utils 4.4 table.transform() and table.extract() now accept a before_swap= callback. You can use this to inspect or modify the replacement table after the rows have been copied but before it takes the place of the original. ( #1064 ) That feature was suggested by GPT-6.3 Astra to help resolve an edge case in the implementation of column extraction for Datasette . Tags: sqlite-utils , annotated-release-notes",
-      "bodyText": "Release: sqlite-utils 4.4 Simon Willison\u2019s Weblog Newsletter Sponsored by: Coder \u2014 Build AI governance into your stack in 5 steps. Check out Coder's AI Operating Layer checklist. 14th December 2026 table.transform() and table.extract() now accept a before_swap= callback. You can use this to inspect or modify the replacement table after the rows have been copied but before it takes the place of the original. ( #1064 ) That feature was suggested by GPT-6.3 Astra to help resolve an edge case in the implementation of column extraction for Datasette . GPT-6.3 Astra is a beast at video creation and 3D modeling - 13th December 2026 dbshare.town publishes SQLite databases via AT Protocol and Bluesky - 9th December 2026 A web app for running live transcription through Cohere Transcribe 2 - 7th December 2026 Lenny's Podcast: Coding is solved\u2014now what do we do? - 29th November 2026 This is a beat by Simon Willison, posted on 14th December 2026 . Sponsor me for $10/month and get a curated email digest of the month's most important LLM developments.",
-      "contentFetched": true,
-      "relatedSources": [
-        {
-          "sourceName": "Simon Willison",
-          "sourceUrl": "https://simonwillison.net/2026/Dec/14/sqlite-utils/",
-          "sourceGrade": "A",
-          "publisher": ""
-        }
-      ],
-      "sourceCount": 1,
-      "aggregatedEvent": false,
-      "qualityScore": 100,
-      "qualityType": "technical_update",
-      "qualityLabelZh": "\u6280\u672f\u66f4\u65b0",
-      "qualitySignals": {
-        "technical_update": 4,
-        "feature_update": 1,
-        "application_method": 2
+        "application_method": 1
       },
       "lowValueSignals": 1,
       "titleLowValue": false,
@@ -2920,8 +2761,8 @@
         "isTopEligible": true,
         "reasons": [
           "\u6838\u5fc3\u535a\u4e3b\u89c2\u70b9\uff1a\u4ec5\u4fdd\u7559 AI/LLM/Agent/Prompt/Coding \u76f8\u5173\u5185\u5bb9",
-          "\u547d\u4e2d\u9ad8\u4ef7\u503c\u4fe1\u53f7\uff1aimplementation / \u7f16\u7a0b / \u6a21\u578b / feature",
-          "\u4e3b\u4f53\u660e\u786e\u76f8\u5173\uff1agpt / \u6a21\u578b",
+          "\u547d\u4e2d\u9ad8\u4ef7\u503c\u4fe1\u53f7\uff1a\u667a\u80fd\u4f53 / \u7f16\u7a0b / \u6a21\u578b / \u667a\u80fd\u4f53",
+          "\u4e3b\u4f53\u660e\u786e\u76f8\u5173\uff1agpt / \u667a\u80fd\u4f53 / \u6a21\u578b",
           "\u4e00\u624b/\u6838\u5fc3\u6765\u6e90\u52a0\u6743"
         ],
         "penalties": [
@@ -2930,13 +2771,13 @@
         "reviewer": "content-experience-v1"
       },
       "intelligenceBrief": {
-        "whatHappened": "sqlite-utils 4.4 Release: sqlite-utils 4.4 Simon Willison\u2019s Weblog \u901a\u8baf Sponsored by: Coder \u2014 Build AI governance into your stack in 5 steps.",
-        "whyItMatters": "GPT-6.3 Astra is a beast at \u89c6\u9891 creation \u4ee5\u53ca 3D modeling - 13th December 2026 dbshare.town publishes SQLite databases via AT Protocol \u4ee5\u53ca Bluesky - 9th December 2026 A web app \u9762\u5411 running live transcription through Coh",
+        "whatHappened": "datasette-\u667a\u80fd\u4f53-sandbox-sprites 0.1a0 Release: datasette-\u667a\u80fd\u4f53-sandbox-sprites 0.1a0 Simon Willison\u2019s Weblog \u901a\u8baf Sponsored by: Coder \u2014 Build AI governance into your stack in 5 steps.",
+        "whyItMatters": "datasette-\u667a\u80fd\u4f53-sandbox-sprites 0.1a0 Release: datasette-\u667a\u80fd\u4f53-sandbox-sprites 0.1a0 Simon Willison\u2019s Weblog \u901a\u8baf Sponsored by: Coder \u2014 Build AI governance into your stack in 5 steps.",
         "takeaway": "\u5bf9 AI \u7231\u597d\u8005\uff0c\u5efa\u8bae\u628a\u5b83\u653e\u5165\u672c\u5468\u8d8b\u52bf\u89c2\u5bdf\uff0c\u770b\u5b83\u662f\u5426\u4ee3\u8868\u65b0\u7684\u5de5\u5177\u7528\u6cd5\u6216\u6280\u672f\u65b9\u5411\u3002",
         "audience": "AI \u7231\u597d\u8005\u3001\u7814\u53d1\u5de5\u7a0b\u5e08\u3001LLM \u5b9e\u8df5\u8005",
         "recommendationReason": "\u4f18\u5148\u9605\u8bfb\uff1a\u6280\u672f\u66f4\u65b0\uff1b\u6765\u81ea\u6838\u5fc3\u8ffd\u8e2a\u6e90\u3002"
       },
-      "eventId": "simon-willison-sqlite-utils-4-4"
+      "eventId": "datasette-agent-sandbox-sprites-0-1a0"
     },
     {
       "title": "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)",
@@ -2954,7 +2795,7 @@
         "shot-scraper \u89c6\u9891 uses a YAML format to describe a sequence of actions to be taken against a website while recording a \u89c6\u9891."
       ],
       "imageUrl": "",
-      "date": "2026-12-20",
+      "date": "2026-12-21",
       "sourceName": "Simon Willison",
       "publisher": "",
       "sourceUrl": "https://simonwillison.net/2026/Dec/13/shot-scraper-video/",
@@ -3032,7 +2873,7 @@
         "\u6765\u81ea the reasoning trace: The kitten got zero likes on his birthday \u4ee5\u53ca cried hard enough to flood Dubai."
       ],
       "imageUrl": "https://static.simonwillison.net/static/2026/triptych.jpg",
-      "date": "2026-12-20",
+      "date": "2026-12-21",
       "sourceName": "Simon Willison",
       "publisher": "",
       "sourceUrl": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
@@ -3095,6 +2936,85 @@
       "eventId": "gpt-6-3-astra-is-beast-at-video-creation-3d-modeling"
     },
     {
+      "title": "Auto-grading decade-old Hacker News discussions with hindsight",
+      "titleZh": "\u3010Andrej Karpathy\u3011Auto-grading decade-old Hacker News discussions \u7ed3\u5408 hindsight",
+      "summary": "Auto-grading decade-old Hacker News discussions with hindsight 10 Dec, 2025 There are two macro reasons for why I think the exercise is interesting more generally: I believe it is quite possible and desirable to train your forward future predictor given training and effort. Vibe coding the actual project was relatively painless and took about 3 hours with Opus 4.5, with a few hickups but overall very impressive.",
+      "summaryZh": "\u6765\u6e90\uff1aAndrej Karpathy\u3002\u4e3b\u9898\uff1aAndrej Karpathy\u3001Vibe Coding\u3001\u667a\u80fd\u4f53\u3001\u535a\u4e3b\u89c2\u70b9\u3002\u7cfb\u7edf\u5df2\u4ece\u6807\u9898\u3001\u6458\u8981\u548c\u53ef\u6293\u53d6\u6b63\u6587\u4e2d\u8bc6\u522b\u51fa\u4e3b\u9898\uff0c\u5e76\u7eb3\u5165 2026 \u5e74\u81f3\u4eca AI \u60c5\u62a5\u6d41\u3002\u5efa\u8bae\u5173\u6ce8\u5b83\u5bf9\u4ea7\u54c1\u3001\u4f01\u4e1a\u843d\u5730\u6216\u4e2a\u4eba\u5de5\u4f5c\u6d41\u7684\u542f\u53d1\u3002",
+      "keyPoints": [
+        "Vibe coding the actual project was relatively painless and took about 3 hours with Opus 4.5, with a few hickups but overall very impressive.",
+        "Package up everything into a markdown prompt asking for the analysis.",
+        "A few example threads just for fun: December 11 2015 original announcement of OpenAI :')."
+      ],
+      "keyPointsZh": [
+        "Vibe \u7f16\u7a0b the actual project was relatively painless \u4ee5\u53ca took about 3 hours \u7ed3\u5408 Opus 4.5, \u7ed3\u5408 a few hickups but overall very impressive.",
+        "Package up everything into a markdown \u63d0\u793a\u8bcd asking \u9762\u5411 the analysis.",
+        "A few example threads just \u9762\u5411 fun: December 11 2015 original announcement of OpenAI :')."
+      ],
+      "imageUrl": "",
+      "date": "2026-12-21",
+      "sourceName": "Andrej Karpathy",
+      "publisher": "",
+      "sourceUrl": "https://karpathy.bearblog.dev/auto-grade-hn/",
+      "sourceGrade": "A",
+      "category": "\u6838\u5fc3AI\u535a\u4e3b",
+      "contentType": "article",
+      "readingScore": 100,
+      "tags": [
+        "Andrej Karpathy",
+        "vibecoding",
+        "agent",
+        "creator"
+      ],
+      "importance": 5,
+      "rawBody": "A vibe coding thought exercise on what it might look like for LLMs to scour human historical data at scale and in retrospect.",
+      "bodyText": "Auto-grading decade-old Hacker News discussions with hindsight 10 Dec, 2025 There are two macro reasons for why I think the exercise is interesting more generally: I believe it is quite possible and desirable to train your forward future predictor given training and effort. Vibe coding the actual project was relatively painless and took about 3 hours with Opus 4.5, with a few hickups but overall very impressive. The repository is on GitHub here: karpathy/hn-time-capsule . Here is the progression of what the code does: Given a date, download the frontpage of 30 articles For each article, download/parse the article itself and the full comment thread using Algolia API. Package up everything into a markdown prompt asking for the analysis. Here is the prompt prefix I used: Render the results into static HTML web pages for easy viewing Host the html result pages on my website: https://karpathy.ai/hncapsule/ Host all the intermediate results of the data directory if someone else would like to play. It's the file data.zip under the exact same url prefix (intentionally avoiding a direct link). I spent a few hours browsing around and found it to be very interesting. A few example threads just for fun: December 11 2015 original announcement of OpenAI :'). December 22 2015 SpaceX launch webcast: Orbcomm-2 Mission My code (wait, Opus' code?) on GitHub can be used to reproduce or tweak the results. Running 31 days of 30 articles through GPT 5.1 Thinking meant 31 * 30 = 930 LLM queries and cost about $58 and somewhere around ~1 hour. The LLM megaminds of the future might find this kind of a thing a lot easier, a lot faster and a lot cheaper.",
+      "contentFetched": true,
+      "relatedSources": [
+        {
+          "sourceName": "Andrej Karpathy",
+          "sourceUrl": "https://karpathy.bearblog.dev/auto-grade-hn/",
+          "sourceGrade": "A",
+          "publisher": ""
+        }
+      ],
+      "sourceCount": 1,
+      "aggregatedEvent": false,
+      "qualityScore": 100,
+      "qualityType": "technical_update",
+      "qualityLabelZh": "\u6280\u672f\u66f4\u65b0",
+      "qualitySignals": {
+        "technical_update": 4,
+        "feature_update": 2,
+        "application_method": 2
+      },
+      "lowValueSignals": 0,
+      "titleLowValue": false,
+      "qualityReview": {
+        "score": 100,
+        "tier": "top",
+        "isDefaultVisible": true,
+        "isTopEligible": true,
+        "reasons": [
+          "\u6838\u5fc3\u535a\u4e3b\u89c2\u70b9\uff1a\u4ec5\u4fdd\u7559 AI/LLM/Agent/Prompt/Coding \u76f8\u5173\u5185\u5bb9",
+          "\u547d\u4e2d\u9ad8\u4ef7\u503c\u4fe1\u53f7\uff1aanalysis / \u63d0\u793a\u8bcd / vibe coding / \u7f16\u7a0b",
+          "\u4e3b\u4f53\u660e\u786e\u76f8\u5173\uff1allm / gpt / \u63d0\u793a\u8bcd",
+          "\u4e00\u624b/\u6838\u5fc3\u6765\u6e90\u52a0\u6743"
+        ],
+        "penalties": [],
+        "reviewer": "content-experience-v1"
+      },
+      "intelligenceBrief": {
+        "whatHappened": "Here is the progression of what the code does: Given a date, download the frontpage of 30 articles \u9762\u5411 each article, download/parse the article itself \u4ee5\u53ca the full comment thread using Algolia API.",
+        "whyItMatters": "Vibe \u7f16\u7a0b the actual project was relatively painless \u4ee5\u53ca took about 3 hours \u7ed3\u5408 Opus 4.5, \u7ed3\u5408 a few hickups but overall very impressive.",
+        "takeaway": "\u5bf9 AI \u7231\u597d\u8005\uff0c\u5efa\u8bae\u628a\u5b83\u653e\u5165\u672c\u5468\u8d8b\u52bf\u89c2\u5bdf\uff0c\u770b\u5b83\u662f\u5426\u4ee3\u8868\u65b0\u7684\u5de5\u5177\u7528\u6cd5\u6216\u6280\u672f\u65b9\u5411\u3002",
+        "audience": "AI \u7231\u597d\u8005\u3001\u7814\u53d1\u5de5\u7a0b\u5e08\u3001LLM \u5b9e\u8df5\u8005",
+        "recommendationReason": "\u4f18\u5148\u9605\u8bfb\uff1a\u6280\u672f\u66f4\u65b0\uff1b\u6765\u81ea\u6838\u5fc3\u8ffd\u8e2a\u6e90\u3002"
+      },
+      "eventId": "auto-grading-decade-old-hacker-news-discussions-hindsight",
+      "topRank": 3,
+      "isTopStory": true
+    },
+    {
       "title": "datasette-agent-sandbox 0.1a0",
       "titleZh": "\u3010Simon Willison\u3011datasette-\u667a\u80fd\u4f53-sandbox 0.1a0",
       "summary": "Release: datasette-agent-sandbox 0.1a0 An underlying abstraction that currently powers just datasette-agent-sandbox-sprites . Tags: datasette-agent , sandboxing , datasette",
@@ -3108,7 +3028,7 @@
         "Tags: datasette-\u667a\u80fd\u4f53 , sandboxing , datasette"
       ],
       "imageUrl": "",
-      "date": "2026-12-20",
+      "date": "2026-12-21",
       "sourceName": "Simon Willison",
       "publisher": "",
       "sourceUrl": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox/",
@@ -3169,6 +3089,82 @@
       "eventId": "datasette-agent-sandbox-0-1a0"
     },
     {
+      "title": "sqlite-utils 4.4",
+      "titleZh": "\u3010Simon Willison\u3011sqlite-utils 4.4",
+      "summary": "Release: sqlite-utils 4.4 table.transform() and table.extract() now accept a before_swap= callback. You can use this to inspect or modify the replacement table after the rows have been copied but before it takes the place of the original.",
+      "summaryZh": "\u6765\u6e90\uff1aSimon Willison\u3002\u4e3b\u9898\uff1aSimon Willison\u3001llm-engineering\u3001\u535a\u4e3b\u89c2\u70b9\u3002\u7cfb\u7edf\u5df2\u4ece\u6807\u9898\u3001\u6458\u8981\u548c\u53ef\u6293\u53d6\u6b63\u6587\u4e2d\u8bc6\u522b\u51fa\u4e3b\u9898\uff0c\u5e76\u7eb3\u5165 2026 \u5e74\u81f3\u4eca AI \u60c5\u62a5\u6d41\u3002\u5efa\u8bae\u5173\u6ce8\u5b83\u5bf9\u4ea7\u54c1\u3001\u4f01\u4e1a\u843d\u5730\u6216\u4e2a\u4eba\u5de5\u4f5c\u6d41\u7684\u542f\u53d1\u3002",
+      "keyPoints": [
+        "Focus: Simon Willison, llm-engineering, creator",
+        "Worth reading for practical context and source details.",
+        "Open the original article for full evidence and nuance."
+      ],
+      "keyPointsZh": [
+        "Focus: Simon Willison, llm-engineering, \u535a\u4e3b\u89c2\u70b9",
+        "Worth reading \u9762\u5411 practical context \u4ee5\u53ca source details.",
+        "Open the original article \u9762\u5411 full evidence \u4ee5\u53ca nuance."
+      ],
+      "imageUrl": "",
+      "date": "2026-12-21",
+      "sourceName": "Simon Willison",
+      "publisher": "",
+      "sourceUrl": "https://simonwillison.net/2026/Dec/14/sqlite-utils/",
+      "sourceGrade": "A",
+      "category": "\u6838\u5fc3AI\u535a\u4e3b",
+      "contentType": "article",
+      "readingScore": 100,
+      "tags": [
+        "Simon Willison",
+        "llm-engineering",
+        "creator"
+      ],
+      "importance": 5,
+      "rawBody": "Release: sqlite-utils 4.4 table.transform() and table.extract() now accept a before_swap= callback. You can use this to inspect or modify the replacement table after the rows have been copied but before it takes the place of the original. ( #1064 ) That feature was suggested by GPT-6.3 Astra to help resolve an edge case in the implementation of column extraction for Datasette . Tags: sqlite-utils , annotated-release-notes",
+      "bodyText": "Release: sqlite-utils 4.4 table.transform() and table.extract() now accept a before_swap= callback. You can use this to inspect or modify the replacement table after the rows have been copied but before it takes the place of the original. ( #1064 ) That feature was suggested by GPT-6.3 Astra to help resolve an edge case in the implementation of column extraction for Datasette . Tags: sqlite-utils , annotated-release-notes",
+      "contentFetched": false,
+      "relatedSources": [
+        {
+          "sourceName": "Simon Willison",
+          "sourceUrl": "https://simonwillison.net/2026/Dec/14/sqlite-utils/",
+          "sourceGrade": "A",
+          "publisher": ""
+        }
+      ],
+      "sourceCount": 1,
+      "aggregatedEvent": false,
+      "qualityScore": 90,
+      "qualityType": "technical_update",
+      "qualityLabelZh": "\u6280\u672f\u66f4\u65b0",
+      "qualitySignals": {
+        "technical_update": 1,
+        "feature_update": 1,
+        "application_method": 1
+      },
+      "lowValueSignals": 0,
+      "titleLowValue": false,
+      "qualityReview": {
+        "score": 90,
+        "tier": "top",
+        "isDefaultVisible": true,
+        "isTopEligible": true,
+        "reasons": [
+          "\u6838\u5fc3\u535a\u4e3b\u89c2\u70b9\uff1a\u4ec5\u4fdd\u7559 AI/LLM/Agent/Prompt/Coding \u76f8\u5173\u5185\u5bb9",
+          "\u547d\u4e2d\u9ad8\u4ef7\u503c\u4fe1\u53f7\uff1aimplementation / feature / release / gpt",
+          "\u4e3b\u4f53\u660e\u786e\u76f8\u5173\uff1agpt",
+          "\u4e00\u624b/\u6838\u5fc3\u6765\u6e90\u52a0\u6743"
+        ],
+        "penalties": [],
+        "reviewer": "content-experience-v1"
+      },
+      "intelligenceBrief": {
+        "whatHappened": "sqlite-utils 4.4 Release: sqlite-utils 4.4 table.transform() \u4ee5\u53ca table.extract() now accept a before_swap= callback.",
+        "whyItMatters": "sqlite-utils 4.4 Release: sqlite-utils 4.4 table.transform() \u4ee5\u53ca table.extract() now accept a before_swap= callback.",
+        "takeaway": "\u5bf9 AI \u7231\u597d\u8005\uff0c\u5efa\u8bae\u628a\u5b83\u653e\u5165\u672c\u5468\u8d8b\u52bf\u89c2\u5bdf\uff0c\u770b\u5b83\u662f\u5426\u4ee3\u8868\u65b0\u7684\u5de5\u5177\u7528\u6cd5\u6216\u6280\u672f\u65b9\u5411\u3002",
+        "audience": "AI \u7231\u597d\u8005\u3001\u7814\u53d1\u5de5\u7a0b\u5e08\u3001LLM \u5b9e\u8df5\u8005",
+        "recommendationReason": "\u4f18\u5148\u9605\u8bfb\uff1a\u6280\u672f\u66f4\u65b0\uff1b\u6765\u81ea\u6838\u5fc3\u8ffd\u8e2a\u6e90\u3002"
+      },
+      "eventId": "simon-willison-sqlite-utils-4-4"
+    },
+    {
       "title": "Vibe coding MenuGen",
       "titleZh": "\u3010Andrej Karpathy\u3011Vibe \u7f16\u7a0b MenuGen",
       "summary": "Some app development platform could come with all the batteries included. Something that looks like the opposite of Vercel Marketplace.",
@@ -3180,7 +3176,7 @@
         "Something opinionated, concrete, preconfigured \u7ed3\u5408 all the basics that everyone wants: domain, hosting, authentication, payments, database, server functions."
       ],
       "imageUrl": "",
-      "date": "2026-12-20",
+      "date": "2026-12-21",
       "sourceName": "Andrej Karpathy",
       "publisher": "",
       "sourceUrl": "https://karpathy.bearblog.dev/vibe-coding-menugen/",
@@ -3242,6 +3238,78 @@
         "recommendationReason": "\u4f18\u5148\u9605\u8bfb\uff1a\u6280\u672f\u66f4\u65b0\uff1b\u6765\u81ea\u6838\u5fc3\u8ffd\u8e2a\u6e90\u3002"
       },
       "eventId": "vibe-coding-menugen"
+    },
+    {
+      "title": "SpaceX's Jediah Katz Says Smarter Models Killed Coding Scaffolding, Not the Agent Harness",
+      "titleZh": "\u3010Cursor\u3011SpaceX's Jediah Katz Says Smarter \u6a21\u578b Killed \u7f16\u7a0b Scaffolding, Not the \u667a\u80fd\u4f53 Harness",
+      "summary": "SpaceX's Jediah Katz Says Smarter Models Killed Coding Scaffolding, Not the Agent Harness BigGo Finance",
+      "summaryZh": "\u6765\u6e90\uff1aCursor\u3002\u4e3b\u9898\uff1aCursor\u3001\u7f16\u7a0b\u3001\u667a\u80fd\u4f53\u3002\u7cfb\u7edf\u5df2\u4ece\u6807\u9898\u3001\u6458\u8981\u548c\u53ef\u6293\u53d6\u6b63\u6587\u4e2d\u8bc6\u522b\u51fa\u4e3b\u9898\uff0c\u5e76\u7eb3\u5165 2026 \u5e74\u81f3\u4eca AI \u60c5\u62a5\u6d41\u3002\u5efa\u8bae\u5173\u6ce8\u5b83\u5bf9\u4ea7\u54c1\u3001\u4f01\u4e1a\u843d\u5730\u6216\u4e2a\u4eba\u5de5\u4f5c\u6d41\u7684\u542f\u53d1\u3002",
+      "keyPoints": [
+        "SpaceX's Jediah Katz Says Smarter Models Killed Coding Scaffolding, Not the Agent Harness BigGo Finance"
+      ],
+      "keyPointsZh": [
+        "SpaceX's Jediah Katz Says Smarter \u6a21\u578b Killed \u7f16\u7a0b Scaffolding, Not the \u667a\u80fd\u4f53 Harness BigGo Finance"
+      ],
+      "imageUrl": "",
+      "date": "2026-12-20",
+      "sourceName": "Cursor",
+      "publisher": "BigGo Finance",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5xalZjcnQ1VmNPaS1qcHQ4MnlzQTVmQkRkSGZjWG10X2VOTU1QSGVRNl9XOFlTY1RVZnpuQXB3Um1lY0FCQ1FBcW1BQlpUa24zZUdtcUtHRnNmQTg?oc=5",
+      "sourceGrade": "B",
+      "category": "Vibe/Prompt/Agent\u5b9e\u6218",
+      "contentType": "news",
+      "readingScore": 94,
+      "tags": [
+        "Cursor",
+        "coding",
+        "agent"
+      ],
+      "importance": 4,
+      "rawBody": "SpaceX's Jediah Katz Says Smarter Models Killed Coding Scaffolding, Not the Agent Harness BigGo Finance",
+      "bodyText": "SpaceX's Jediah Katz Says Smarter Models Killed Coding Scaffolding, Not the Agent Harness BigGo Finance",
+      "contentFetched": false,
+      "relatedSources": [
+        {
+          "sourceName": "Cursor",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5xalZjcnQ1VmNPaS1qcHQ4MnlzQTVmQkRkSGZjWG10X2VOTU1QSGVRNl9XOFlTY1RVZnpuQXB3Um1lY0FCQ1FBcW1BQlpUa24zZUdtcUtHRnNmQTg?oc=5",
+          "sourceGrade": "B",
+          "publisher": "BigGo Finance"
+        }
+      ],
+      "sourceCount": 1,
+      "aggregatedEvent": false,
+      "qualityScore": 90,
+      "qualityType": "technical_update",
+      "qualityLabelZh": "\u6280\u672f\u66f4\u65b0",
+      "qualitySignals": {
+        "technical_update": 3,
+        "feature_update": 0,
+        "application_method": 0
+      },
+      "lowValueSignals": 0,
+      "titleLowValue": false,
+      "qualityReview": {
+        "score": 90,
+        "tier": "top",
+        "isDefaultVisible": true,
+        "isTopEligible": true,
+        "reasons": [
+          "\u5b9e\u6218\u65b9\u6cd5\u4f18\u5148\uff1a\u5339\u914d Agent / Prompt / Vibe Coding \u5de5\u4f5c\u6d41\u65b9\u5411",
+          "\u547d\u4e2d\u9ad8\u4ef7\u503c\u4fe1\u53f7\uff1a\u667a\u80fd\u4f53 / \u7f16\u7a0b / \u6a21\u578b / \u6a21\u578b",
+          "\u4e3b\u4f53\u660e\u786e\u76f8\u5173\uff1a\u667a\u80fd\u4f53 / \u6a21\u578b / \u6a21\u578b",
+          "\u53ef\u8fdb\u5165 Top/\u65e5\u62a5\u5019\u9009"
+        ],
+        "penalties": [],
+        "reviewer": "content-experience-v1"
+      },
+      "intelligenceBrief": {
+        "whatHappened": "SpaceX's Jediah Katz Says Smarter \u6a21\u578b Killed \u7f16\u7a0b Scaffolding, Not the \u667a\u80fd\u4f53 Harness SpaceX's Jediah Katz Says Smarter \u6a21\u578b Killed \u7f16\u7a0b Scaffolding, Not the \u667a\u80fd\u4f53 Harness BigGo Finance SpaceX's Jediah Katz Says ",
+        "whyItMatters": "SpaceX's Jediah Katz Says Smarter \u6a21\u578b Killed \u7f16\u7a0b Scaffolding, Not the \u667a\u80fd\u4f53 Harness SpaceX's Jediah Katz Says Smarter \u6a21\u578b Killed \u7f16\u7a0b Scaffolding, Not the \u667a\u80fd\u4f53 Harness BigGo Finance SpaceX's Jediah Katz Says ",
+        "takeaway": "\u5efa\u8bae\u5c06\u5b83\u5f53\u4f5c\u65b9\u6cd5\u8bba\u7d20\u6750\uff1a\u91cd\u70b9\u770b\u5176\u5de5\u4f5c\u6d41\u3001\u63d0\u793a\u8bcd\u3001Agent \u7f16\u6392\u6216\u843d\u5730\u6b65\u9aa4\u662f\u5426\u80fd\u590d\u7528\u3002",
+        "audience": "Prompt / Agent / Vibe Coding \u5b9e\u6218\u7528\u6237",
+        "recommendationReason": "\u4f18\u5148\u9605\u8bfb\uff1a\u6280\u672f\u66f4\u65b0\uff1b\u6765\u81ea\u6838\u5fc3\u8ffd\u8e2a\u6e90\u3002"
+      },
+      "eventId": "spacex-s-jediah-katz-says-smarter-models-killed-coding-scaffolding-not-agent-har"
     },
     {
       "title": "Anthropic\u2019s guardrails against open science will rapidly increase AI risk",
@@ -3322,78 +3390,6 @@
       "eventId": "anthropic-s-guardrails-against-open-science-will-rapidly-increase-risk",
       "topRank": 4,
       "isTopStory": true
-    },
-    {
-      "title": "Cinetic Open-Source Motion Design Skill Surges to 4,837 GitHub Stars as AI Coding Agents Turn Briefs Into Launch Films",
-      "titleZh": "\u3010Claude Code\u3011Cinetic \u5f00\u6e90 Motion Design Skill Surges to 4,837 GitHub Stars as AI \u7f16\u7a0b \u667a\u80fd\u4f53 Turn Briefs Into Launch Films",
-      "summary": "Cinetic Open-Source Motion Design Skill Surges to 4,837 GitHub Stars as AI Coding Agents Turn Briefs Into Launch Films BigGo Finance",
-      "summaryZh": "\u6765\u6e90\uff1aClaude Code\u3002\u4e3b\u9898\uff1aClaude Code\u3001\u7f16\u7a0b\u3001\u667a\u80fd\u4f53\u3002\u7cfb\u7edf\u5df2\u4ece\u6807\u9898\u3001\u6458\u8981\u548c\u53ef\u6293\u53d6\u6b63\u6587\u4e2d\u8bc6\u522b\u51fa\u4e3b\u9898\uff0c\u5e76\u7eb3\u5165 2026 \u5e74\u81f3\u4eca AI \u60c5\u62a5\u6d41\u3002\u5efa\u8bae\u5173\u6ce8\u5b83\u5bf9\u4ea7\u54c1\u3001\u4f01\u4e1a\u843d\u5730\u6216\u4e2a\u4eba\u5de5\u4f5c\u6d41\u7684\u542f\u53d1\u3002",
-      "keyPoints": [
-        "Cinetic Open-Source Motion Design Skill Surges to 4,837 GitHub Stars as AI Coding Agents Turn Briefs Into Launch Films BigGo Finance"
-      ],
-      "keyPointsZh": [
-        "Cinetic \u5f00\u6e90 Motion Design Skill Surges to 4,837 GitHub Stars as AI \u7f16\u7a0b \u667a\u80fd\u4f53 Turn Briefs Into Launch Films BigGo Finance"
-      ],
-      "imageUrl": "",
-      "date": "2026-12-19",
-      "sourceName": "Claude Code",
-      "publisher": "BigGo Finance",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9TOEp5dm9Cc0hDeERETEhYdFg2MUNFNHBOQmFlSFNCSEwxYnNVX1BjZ2lwUWVtMW1uU092Y09Zc1hNZzlTekFscVh6Ry0tTFFHWlFkTjFKSG93RjRFYmdLZXI5UTJwajJ2QXFfcEJCSGR4a0ZHcUE?oc=5",
-      "sourceGrade": "B",
-      "category": "Vibe/Prompt/Agent\u5b9e\u6218",
-      "contentType": "news",
-      "readingScore": 98,
-      "tags": [
-        "Claude Code",
-        "coding",
-        "agent"
-      ],
-      "importance": 4,
-      "rawBody": "Cinetic Open-Source Motion Design Skill Surges to 4,837 GitHub Stars as AI Coding Agents Turn Briefs Into Launch Films BigGo Finance",
-      "bodyText": "Cinetic Open-Source Motion Design Skill Surges to 4,837 GitHub Stars as AI Coding Agents Turn Briefs Into Launch Films BigGo Finance",
-      "contentFetched": false,
-      "relatedSources": [
-        {
-          "sourceName": "Claude Code",
-          "sourceUrl": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9TOEp5dm9Cc0hDeERETEhYdFg2MUNFNHBOQmFlSFNCSEwxYnNVX1BjZ2lwUWVtMW1uU092Y09Zc1hNZzlTekFscVh6Ry0tTFFHWlFkTjFKSG93RjRFYmdLZXI5UTJwajJ2QXFfcEJCSGR4a0ZHcUE?oc=5",
-          "sourceGrade": "B",
-          "publisher": "BigGo Finance"
-        }
-      ],
-      "sourceCount": 1,
-      "aggregatedEvent": false,
-      "qualityScore": 100,
-      "qualityType": "technical_update",
-      "qualityLabelZh": "\u6280\u672f\u66f4\u65b0",
-      "qualitySignals": {
-        "technical_update": 3,
-        "feature_update": 1,
-        "application_method": 0
-      },
-      "lowValueSignals": 0,
-      "titleLowValue": false,
-      "qualityReview": {
-        "score": 100,
-        "tier": "top",
-        "isDefaultVisible": true,
-        "isTopEligible": true,
-        "reasons": [
-          "\u5b9e\u6218\u65b9\u6cd5\u4f18\u5148\uff1a\u5339\u914d Agent / Prompt / Vibe Coding \u5de5\u4f5c\u6d41\u65b9\u5411",
-          "\u547d\u4e2d\u9ad8\u4ef7\u503c\u4fe1\u53f7\uff1a\u667a\u80fd\u4f53 / \u7f16\u7a0b / \u667a\u80fd\u4f53 / \u667a\u80fd\u4f53",
-          "\u4e3b\u4f53\u660e\u786e\u76f8\u5173\uff1a\u667a\u80fd\u4f53 / \u667a\u80fd\u4f53",
-          "\u53ef\u8fdb\u5165 Top/\u65e5\u62a5\u5019\u9009"
-        ],
-        "penalties": [],
-        "reviewer": "content-experience-v1"
-      },
-      "intelligenceBrief": {
-        "whatHappened": "Cinetic \u5f00\u6e90 Motion Design Skill Surges to 4,837 GitHub Stars as AI \u7f16\u7a0b \u667a\u80fd\u4f53 Turn Briefs Into Launch Films Cinetic \u5f00\u6e90 Motion Design Skill Surges to 4,837 GitHub Stars as AI \u7f16\u7a0b \u667a\u80fd\u4f53 Turn Briefs ",
-        "whyItMatters": "Cinetic \u5f00\u6e90 Motion Design Skill Surges to 4,837 GitHub Stars as AI \u7f16\u7a0b \u667a\u80fd\u4f53 Turn Briefs Into Launch Films Cinetic \u5f00\u6e90 Motion Design Skill Surges to 4,837 GitHub Stars as AI \u7f16\u7a0b \u667a\u80fd\u4f53 Turn Briefs ",
-        "takeaway": "\u5efa\u8bae\u5c06\u5b83\u5f53\u4f5c\u65b9\u6cd5\u8bba\u7d20\u6750\uff1a\u91cd\u70b9\u770b\u5176\u5de5\u4f5c\u6d41\u3001\u63d0\u793a\u8bcd\u3001Agent \u7f16\u6392\u6216\u843d\u5730\u6b65\u9aa4\u662f\u5426\u80fd\u590d\u7528\u3002",
-        "audience": "Prompt / Agent / Vibe Coding \u5b9e\u6218\u7528\u6237",
-        "recommendationReason": "\u4f18\u5148\u9605\u8bfb\uff1a\u6280\u672f\u66f4\u65b0\uff1b\u6765\u81ea\u6838\u5fc3\u8ffd\u8e2a\u6e90\u3002"
-      },
-      "eventId": "cinetic-open-source-motion-design-skill-surges-4-837-github-stars-as-coding-agen"
     },
     {
       "title": "[AINews] Live Duplex AI from OpenAI, Google, and Thinking Machines, under minimum wage! Plus: Atlassian CEO pod",
@@ -4562,93 +4558,21 @@
       "eventId": "signal-house-launches-sms-plugin-grok-build-coding-agents"
     },
     {
-      "title": "AI Hulud Worm Targets Coding Agents",
-      "titleZh": "\u3010Cursor\u3011AI Hulud Worm Targets \u7f16\u7a0b \u667a\u80fd\u4f53",
-      "summary": "AI Hulud Worm Targets Coding Agents from Cursor. Useful for deciding whether the original article deserves a deeper read.",
-      "summaryZh": "\u6765\u6e90\uff1aCursor\u3002\u4e3b\u9898\uff1aCursor\u3001\u7f16\u7a0b\u3001\u667a\u80fd\u4f53\u3002\u7cfb\u7edf\u5df2\u4ece\u6807\u9898\u3001\u6458\u8981\u548c\u53ef\u6293\u53d6\u6b63\u6587\u4e2d\u8bc6\u522b\u51fa\u4e3b\u9898\uff0c\u5e76\u7eb3\u5165 2026 \u5e74\u81f3\u4eca AI \u60c5\u62a5\u6d41\u3002\u5efa\u8bae\u5173\u6ce8\u5b83\u5bf9\u4ea7\u54c1\u3001\u4f01\u4e1a\u843d\u5730\u6216\u4e2a\u4eba\u5de5\u4f5c\u6d41\u7684\u542f\u53d1\u3002",
-      "keyPoints": [
-        "AI Hulud Worm Targets Coding Agents App Developer Magazine"
-      ],
-      "keyPointsZh": [
-        "AI Hulud Worm Targets \u7f16\u7a0b \u667a\u80fd\u4f53 App Developer Magazine"
-      ],
-      "imageUrl": "",
-      "date": "2026-12-15",
-      "sourceName": "Cursor",
-      "publisher": "App Developer Magazine",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBVRnVZS1htM3BuZmxtb2haRXpvQ05XUzdGTm9qaU44Z1Uza2w5VXdJbnZiYzBKa201Y1JOWHdlRGVISnJnQVlnMFR1VmlxYlNLNXpCei1pMXBSYWdUckhrcG10ZTduM2dMWVdBNmRRUERiT1FDemZpbA?oc=5",
-      "sourceGrade": "B",
-      "category": "Vibe/Prompt/Agent\u5b9e\u6218",
-      "contentType": "news",
-      "readingScore": 98,
-      "tags": [
-        "Cursor",
-        "coding",
-        "agent"
-      ],
-      "importance": 4,
-      "rawBody": "AI Hulud Worm Targets Coding Agents App Developer Magazine",
-      "bodyText": "AI Hulud Worm Targets Coding Agents App Developer Magazine",
-      "contentFetched": false,
-      "relatedSources": [
-        {
-          "sourceName": "Cursor",
-          "sourceUrl": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBVRnVZS1htM3BuZmxtb2haRXpvQ05XUzdGTm9qaU44Z1Uza2w5VXdJbnZiYzBKa201Y1JOWHdlRGVISnJnQVlnMFR1VmlxYlNLNXpCei1pMXBSYWdUckhrcG10ZTduM2dMWVdBNmRRUERiT1FDemZpbA?oc=5",
-          "sourceGrade": "B",
-          "publisher": "App Developer Magazine"
-        }
-      ],
-      "sourceCount": 1,
-      "aggregatedEvent": false,
-      "qualityScore": 100,
-      "qualityType": "technical_update",
-      "qualityLabelZh": "\u6280\u672f\u66f4\u65b0",
-      "qualitySignals": {
-        "technical_update": 3,
-        "feature_update": 1,
-        "application_method": 0
-      },
-      "lowValueSignals": 0,
-      "titleLowValue": false,
-      "qualityReview": {
-        "score": 100,
-        "tier": "top",
-        "isDefaultVisible": true,
-        "isTopEligible": true,
-        "reasons": [
-          "\u5b9e\u6218\u65b9\u6cd5\u4f18\u5148\uff1a\u5339\u914d Agent / Prompt / Vibe Coding \u5de5\u4f5c\u6d41\u65b9\u5411",
-          "\u547d\u4e2d\u9ad8\u4ef7\u503c\u4fe1\u53f7\uff1a\u667a\u80fd\u4f53 / \u7f16\u7a0b / \u667a\u80fd\u4f53 / \u667a\u80fd\u4f53",
-          "\u4e3b\u4f53\u660e\u786e\u76f8\u5173\uff1a\u667a\u80fd\u4f53 / \u667a\u80fd\u4f53 / cursor",
-          "\u53ef\u8fdb\u5165 Top/\u65e5\u62a5\u5019\u9009"
-        ],
-        "penalties": [],
-        "reviewer": "content-experience-v1"
-      },
-      "intelligenceBrief": {
-        "whatHappened": "AI Hulud Worm Targets \u7f16\u7a0b \u667a\u80fd\u4f53 AI Hulud Worm Targets \u7f16\u7a0b \u667a\u80fd\u4f53 \u6765\u81ea Cursor.",
-        "whyItMatters": "AI Hulud Worm Targets \u7f16\u7a0b \u667a\u80fd\u4f53 AI Hulud Worm Targets \u7f16\u7a0b \u667a\u80fd\u4f53 \u6765\u81ea Cursor.",
-        "takeaway": "\u5efa\u8bae\u5c06\u5b83\u5f53\u4f5c\u65b9\u6cd5\u8bba\u7d20\u6750\uff1a\u91cd\u70b9\u770b\u5176\u5de5\u4f5c\u6d41\u3001\u63d0\u793a\u8bcd\u3001Agent \u7f16\u6392\u6216\u843d\u5730\u6b65\u9aa4\u662f\u5426\u80fd\u590d\u7528\u3002",
-        "audience": "Prompt / Agent / Vibe Coding \u5b9e\u6218\u7528\u6237",
-        "recommendationReason": "\u4f18\u5148\u9605\u8bfb\uff1a\u6280\u672f\u66f4\u65b0\uff1b\u6765\u81ea\u6838\u5fc3\u8ffd\u8e2a\u6e90\u3002"
-      },
-      "eventId": "hulud-worm-targets-coding-agents"
-    },
-    {
       "title": "xQc\u2019s Rage Coding Session Shows Why AI Prompt Engineering Is Officially Dead",
       "titleZh": "\u3010Vibe Coding\u3011xQc\u2019s Rage \u7f16\u7a0b Session Shows Why AI \u63d0\u793a\u8bcd Engineering Is Officially Dead",
-      "summary": "xQc\u2019s Rage Coding Session Shows Why AI Prompt Engineering Is Officially Dead Decrypt",
+      "summary": "xQc\u2019s Rage Coding Session Shows Why AI Prompt Engineering Is Officially Dead Yahoo Tech",
       "summaryZh": "\u6765\u6e90\uff1aVibe Coding\u3002\u4e3b\u9898\uff1aVibe Coding\u3001\u63d0\u793a\u8bcd\u3001\u667a\u80fd\u4f53\u3002\u7cfb\u7edf\u5df2\u4ece\u6807\u9898\u3001\u6458\u8981\u548c\u53ef\u6293\u53d6\u6b63\u6587\u4e2d\u8bc6\u522b\u51fa\u4e3b\u9898\uff0c\u5e76\u7eb3\u5165 2026 \u5e74\u81f3\u4eca AI \u60c5\u62a5\u6d41\u3002\u5efa\u8bae\u5173\u6ce8\u5b83\u5bf9\u4ea7\u54c1\u3001\u4f01\u4e1a\u843d\u5730\u6216\u4e2a\u4eba\u5de5\u4f5c\u6d41\u7684\u542f\u53d1\u3002",
       "keyPoints": [
-        "xQc\u2019s Rage Coding Session Shows Why AI Prompt Engineering Is Officially Dead Decrypt"
+        "xQc\u2019s Rage Coding Session Shows Why AI Prompt Engineering Is Officially Dead Yahoo Tech"
       ],
       "keyPointsZh": [
-        "xQc\u2019s Rage \u7f16\u7a0b Session Shows Why AI \u63d0\u793a\u8bcd Engineering Is Officially Dead Decrypt"
+        "xQc\u2019s Rage \u7f16\u7a0b Session Shows Why AI \u63d0\u793a\u8bcd Engineering Is Officially Dead Yahoo Tech"
       ],
       "imageUrl": "",
       "date": "2026-12-15",
       "sourceName": "Vibe Coding",
-      "publisher": "Decrypt",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNMGF3dDRZT2V4OEJ5QnM5QWI4SVU5REljV1I0RFd3RDZxenpKeGNJTURxY1lERzVIYVBBRFJDNnBPc0tCX3d3SXRLYkhudGRpNDZHMld3Q3EyX0d6dFJ0dGp3NXZHbVR3YnFXU1hPZXUtNFpWcmVlcV9UdWt2VFFHWVczLU1tdw?oc=5",
+      "publisher": "Yahoo Tech",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPZUVKeDE3T2ZHbXRLNm4zZlMwMmFFZzlyeU55emZmLS1CNlNMcFR1SENFWnpQQlUzUkZjN3FKTFpoRmRGVDF0Tml3RFhZVmxmR2dUcFVwQm1ITVNNM0o2dVMzNlE4NmxBbG1lRXViVzNuNGhDclhlRUFmUFdtRGtZZHpoSENoendlbmR0YWF2VmQ?oc=5",
       "sourceGrade": "B",
       "category": "Vibe/Prompt/Agent\u5b9e\u6218",
       "contentType": "news",
@@ -4659,15 +4583,15 @@
         "agent"
       ],
       "importance": 5,
-      "rawBody": "xQc\u2019s Rage Coding Session Shows Why AI Prompt Engineering Is Officially Dead Decrypt",
-      "bodyText": "xQc\u2019s Rage Coding Session Shows Why AI Prompt Engineering Is Officially Dead Decrypt",
+      "rawBody": "xQc\u2019s Rage Coding Session Shows Why AI Prompt Engineering Is Officially Dead Yahoo Tech",
+      "bodyText": "xQc\u2019s Rage Coding Session Shows Why AI Prompt Engineering Is Officially Dead Yahoo Tech",
       "contentFetched": false,
       "relatedSources": [
         {
           "sourceName": "Vibe Coding",
-          "sourceUrl": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNMGF3dDRZT2V4OEJ5QnM5QWI4SVU5REljV1I0RFd3RDZxenpKeGNJTURxY1lERzVIYVBBRFJDNnBPc0tCX3d3SXRLYkhudGRpNDZHMld3Q3EyX0d6dFJ0dGp3NXZHbVR3YnFXU1hPZXUtNFpWcmVlcV9UdWt2VFFHWVczLU1tdw?oc=5",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPZUVKeDE3T2ZHbXRLNm4zZlMwMmFFZzlyeU55emZmLS1CNlNMcFR1SENFWnpQQlUzUkZjN3FKTFpoRmRGVDF0Tml3RFhZVmxmR2dUcFVwQm1ITVNNM0o2dVMzNlE4NmxBbG1lRXViVzNuNGhDclhlRUFmUFdtRGtZZHpoSENoendlbmR0YWF2VmQ?oc=5",
           "sourceGrade": "B",
-          "publisher": "Decrypt"
+          "publisher": "Yahoo Tech"
         }
       ],
       "sourceCount": 1,
@@ -4697,8 +4621,8 @@
         "reviewer": "content-experience-v1"
       },
       "intelligenceBrief": {
-        "whatHappened": "xQc\u2019s Rage \u7f16\u7a0b Session Shows Why AI \u63d0\u793a\u8bcd Engineering Is Officially Dead xQc\u2019s Rage \u7f16\u7a0b Session Shows Why AI \u63d0\u793a\u8bcd Engineering Is Officially Dead Decrypt xQc\u2019s Rage \u7f16\u7a0b Session Shows Why AI \u63d0\u793a\u8bcd Engineering ",
-        "whyItMatters": "xQc\u2019s Rage \u7f16\u7a0b Session Shows Why AI \u63d0\u793a\u8bcd Engineering Is Officially Dead xQc\u2019s Rage \u7f16\u7a0b Session Shows Why AI \u63d0\u793a\u8bcd Engineering Is Officially Dead Decrypt xQc\u2019s Rage \u7f16\u7a0b Session Shows Why AI \u63d0\u793a\u8bcd Engineering ",
+        "whatHappened": "xQc\u2019s Rage \u7f16\u7a0b Session Shows Why AI \u63d0\u793a\u8bcd Engineering Is Officially Dead xQc\u2019s Rage \u7f16\u7a0b Session Shows Why AI \u63d0\u793a\u8bcd Engineering Is Officially Dead Yahoo Tech xQc\u2019s Rage \u7f16\u7a0b Session Shows Why AI \u63d0\u793a\u8bcd Engineeri",
+        "whyItMatters": "xQc\u2019s Rage \u7f16\u7a0b Session Shows Why AI \u63d0\u793a\u8bcd Engineering Is Officially Dead xQc\u2019s Rage \u7f16\u7a0b Session Shows Why AI \u63d0\u793a\u8bcd Engineering Is Officially Dead Yahoo Tech xQc\u2019s Rage \u7f16\u7a0b Session Shows Why AI \u63d0\u793a\u8bcd Engineeri",
         "takeaway": "\u5efa\u8bae\u5c06\u5b83\u5f53\u4f5c\u65b9\u6cd5\u8bba\u7d20\u6750\uff1a\u91cd\u70b9\u770b\u5176\u5de5\u4f5c\u6d41\u3001\u63d0\u793a\u8bcd\u3001Agent \u7f16\u6392\u6216\u843d\u5730\u6b65\u9aa4\u662f\u5426\u80fd\u590d\u7528\u3002",
         "audience": "Prompt / Agent / Vibe Coding \u5b9e\u6218\u7528\u6237",
         "recommendationReason": "\u4f18\u5148\u9605\u8bfb\uff1a\u6280\u672f\u66f4\u65b0\uff1b\u6765\u81ea\u6838\u5fc3\u8ffd\u8e2a\u6e90\u3002"
@@ -4928,9 +4852,9 @@
     },
     {
       "title": "8 Best AI Coding Agents In 2026 For Developers",
-      "titleZh": "\u3010Cursor\u30118 Best AI \u7f16\u7a0b \u667a\u80fd\u4f53 In 2026 \u9762\u5411 Developers",
-      "summary": "8 Best AI Coding Agents In 2026 For Developers from Cursor. Useful for deciding whether the original article deserves a deeper read.",
-      "summaryZh": "\u6765\u6e90\uff1aCursor\u3002\u4e3b\u9898\uff1aCursor\u3001\u7f16\u7a0b\u3001\u667a\u80fd\u4f53\u3002\u7cfb\u7edf\u5df2\u4ece\u6807\u9898\u3001\u6458\u8981\u548c\u53ef\u6293\u53d6\u6b63\u6587\u4e2d\u8bc6\u522b\u51fa\u4e3b\u9898\uff0c\u5e76\u7eb3\u5165 2026 \u5e74\u81f3\u4eca AI \u60c5\u62a5\u6d41\u3002\u5efa\u8bae\u5173\u6ce8\u5b83\u5bf9\u4ea7\u54c1\u3001\u4f01\u4e1a\u843d\u5730\u6216\u4e2a\u4eba\u5de5\u4f5c\u6d41\u7684\u542f\u53d1\u3002",
+      "titleZh": "\u3010Claude Code\u30118 Best AI \u7f16\u7a0b \u667a\u80fd\u4f53 In 2026 \u9762\u5411 Developers",
+      "summary": "8 Best AI Coding Agents In 2026 For Developers from Claude Code. Useful for deciding whether the original article deserves a deeper read.",
+      "summaryZh": "\u6765\u6e90\uff1aClaude Code\u3002\u4e3b\u9898\uff1aClaude Code\u3001\u7f16\u7a0b\u3001\u667a\u80fd\u4f53\u3002\u7cfb\u7edf\u5df2\u4ece\u6807\u9898\u3001\u6458\u8981\u548c\u53ef\u6293\u53d6\u6b63\u6587\u4e2d\u8bc6\u522b\u51fa\u4e3b\u9898\uff0c\u5e76\u7eb3\u5165 2026 \u5e74\u81f3\u4eca AI \u60c5\u62a5\u6d41\u3002\u5efa\u8bae\u5173\u6ce8\u5b83\u5bf9\u4ea7\u54c1\u3001\u4f01\u4e1a\u843d\u5730\u6216\u4e2a\u4eba\u5de5\u4f5c\u6d41\u7684\u542f\u53d1\u3002",
       "keyPoints": [
         "8 Best AI Coding Agents In 2026 For Developers Emergent"
       ],
@@ -4939,15 +4863,15 @@
       ],
       "imageUrl": "",
       "date": "2026-12-14",
-      "sourceName": "Cursor",
+      "sourceName": "Claude Code",
       "publisher": "Emergent",
       "sourceUrl": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9OeUxBOTNsNm5WWW5QbEJPTUtzVHZ4RDZSUXpCbk1FX0dZWUxjS1QzdlM0MFN5RU4ydGtCbDdQa2VmeklublE5dHpCOU5oMlpWZmZPTk9ybjZ4djg?oc=5",
       "sourceGrade": "B",
       "category": "Vibe/Prompt/Agent\u5b9e\u6218",
       "contentType": "news",
-      "readingScore": 94,
+      "readingScore": 98,
       "tags": [
-        "Cursor",
+        "Claude Code",
         "coding",
         "agent"
       ],
@@ -4957,41 +4881,41 @@
       "contentFetched": false,
       "relatedSources": [
         {
-          "sourceName": "Cursor",
+          "sourceName": "Claude Code",
           "sourceUrl": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9OeUxBOTNsNm5WWW5QbEJPTUtzVHZ4RDZSUXpCbk1FX0dZWUxjS1QzdlM0MFN5RU4ydGtCbDdQa2VmeklublE5dHpCOU5oMlpWZmZPTk9ybjZ4djg?oc=5",
           "sourceGrade": "B",
           "publisher": "Emergent"
         }
       ],
       "sourceCount": 1,
-      "aggregatedEvent": false,
-      "qualityScore": 90,
+      "aggregatedEvent": true,
+      "qualityScore": 100,
       "qualityType": "technical_update",
       "qualityLabelZh": "\u6280\u672f\u66f4\u65b0",
       "qualitySignals": {
-        "technical_update": 3,
+        "technical_update": 4,
         "feature_update": 0,
         "application_method": 0
       },
       "lowValueSignals": 0,
       "titleLowValue": false,
       "qualityReview": {
-        "score": 90,
+        "score": 100,
         "tier": "top",
         "isDefaultVisible": true,
         "isTopEligible": true,
         "reasons": [
           "\u5b9e\u6218\u65b9\u6cd5\u4f18\u5148\uff1a\u5339\u914d Agent / Prompt / Vibe Coding \u5de5\u4f5c\u6d41\u65b9\u5411",
           "\u547d\u4e2d\u9ad8\u4ef7\u503c\u4fe1\u53f7\uff1a\u667a\u80fd\u4f53 / \u7f16\u7a0b / \u667a\u80fd\u4f53 / \u667a\u80fd\u4f53",
-          "\u4e3b\u4f53\u660e\u786e\u76f8\u5173\uff1a\u667a\u80fd\u4f53 / \u667a\u80fd\u4f53 / cursor",
+          "\u4e3b\u4f53\u660e\u786e\u76f8\u5173\uff1aclaude / \u667a\u80fd\u4f53 / \u667a\u80fd\u4f53",
           "\u53ef\u8fdb\u5165 Top/\u65e5\u62a5\u5019\u9009"
         ],
         "penalties": [],
         "reviewer": "content-experience-v1"
       },
       "intelligenceBrief": {
-        "whatHappened": "8 Best AI \u7f16\u7a0b \u667a\u80fd\u4f53 In 2026 \u9762\u5411 Developers 8 Best AI \u7f16\u7a0b \u667a\u80fd\u4f53 In 2026 \u9762\u5411 Developers \u6765\u81ea Cursor.",
-        "whyItMatters": "8 Best AI \u7f16\u7a0b \u667a\u80fd\u4f53 In 2026 \u9762\u5411 Developers 8 Best AI \u7f16\u7a0b \u667a\u80fd\u4f53 In 2026 \u9762\u5411 Developers \u6765\u81ea Cursor.",
+        "whatHappened": "8 Best AI \u7f16\u7a0b \u667a\u80fd\u4f53 In 2026 \u9762\u5411 Developers 8 Best AI \u7f16\u7a0b \u667a\u80fd\u4f53 In 2026 \u9762\u5411 Developers \u6765\u81ea Claude Code.",
+        "whyItMatters": "8 Best AI \u7f16\u7a0b \u667a\u80fd\u4f53 In 2026 \u9762\u5411 Developers 8 Best AI \u7f16\u7a0b \u667a\u80fd\u4f53 In 2026 \u9762\u5411 Developers \u6765\u81ea Claude Code.",
         "takeaway": "\u5efa\u8bae\u5c06\u5b83\u5f53\u4f5c\u65b9\u6cd5\u8bba\u7d20\u6750\uff1a\u91cd\u70b9\u770b\u5176\u5de5\u4f5c\u6d41\u3001\u63d0\u793a\u8bcd\u3001Agent \u7f16\u6392\u6216\u843d\u5730\u6b65\u9aa4\u662f\u5426\u80fd\u590d\u7528\u3002",
         "audience": "Prompt / Agent / Vibe Coding \u5b9e\u6218\u7528\u6237",
         "recommendationReason": "\u4f18\u5148\u9605\u8bfb\uff1a\u6280\u672f\u66f4\u65b0\uff1b\u6765\u81ea\u6838\u5fc3\u8ffd\u8e2a\u6e90\u3002"
@@ -5292,6 +5216,77 @@
         "recommendationReason": "\u4f18\u5148\u9605\u8bfb\uff1a\u6280\u672f\u66f4\u65b0\uff1b\u6765\u81ea\u6838\u5fc3\u8ffd\u8e2a\u6e90\u3002"
       },
       "eventId": "ainews-gpt-6-3-astra-openai-s-11th-birthday-gift-is-smarter-3x-cheaper-cost-per-"
+    },
+    {
+      "title": "Perplexity Adds Browser to Agent API, Closing the Web Interaction Gap",
+      "titleZh": "\u3010Perplexity\u3011Perplexity Adds Browser to \u667a\u80fd\u4f53 API, Closing the Web Interaction Gap",
+      "summary": "Perplexity Adds Browser to Agent API, Closing the Web Interaction Gap futurumgroup.com",
+      "summaryZh": "\u6765\u6e90\uff1aPerplexity\u3002\u4e3b\u9898\uff1aPerplexity\u3001\u4f01\u4e1a\u5e94\u7528\u3002\u7cfb\u7edf\u5df2\u4ece\u6807\u9898\u3001\u6458\u8981\u548c\u53ef\u6293\u53d6\u6b63\u6587\u4e2d\u8bc6\u522b\u51fa\u4e3b\u9898\uff0c\u5e76\u7eb3\u5165 2026 \u5e74\u81f3\u4eca AI \u60c5\u62a5\u6d41\u3002\u5efa\u8bae\u5173\u6ce8\u5b83\u5bf9\u4ea7\u54c1\u3001\u4f01\u4e1a\u843d\u5730\u6216\u4e2a\u4eba\u5de5\u4f5c\u6d41\u7684\u542f\u53d1\u3002",
+      "keyPoints": [
+        "Perplexity Adds Browser to Agent API, Closing the Web Interaction Gap futurumgroup.com"
+      ],
+      "keyPointsZh": [
+        "Perplexity Adds Browser to \u667a\u80fd\u4f53 API, Closing the Web Interaction Gap futurumgroup.com"
+      ],
+      "imageUrl": "",
+      "date": "2026-12-11",
+      "sourceName": "Perplexity",
+      "publisher": "futurumgroup.com",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOMTByS1ktRWFqYXRlcW5PdGZUUW5OcE5zakEycmdRaVlZMzBHQkgzTkVoY2hMd3NkUjBqQWlFYTNLblN4MHdIV1lGS2lPc2dDNm9qeWQ0OEtScmR6M180bW9NQkJmRE1tU1NsV3hYbHpRcU1HcFdaSElHblAwekRCWHZrX0xTc3R0Z0x6bjYyUlBuNE9IZGctOWxHQXUteElOWHZuQ1JB?oc=5",
+      "sourceGrade": "B",
+      "category": "\u6838\u5fc3AI\u516c\u53f8\u65b0\u95fb",
+      "contentType": "news",
+      "readingScore": 89,
+      "tags": [
+        "Perplexity",
+        "enterprise"
+      ],
+      "importance": 5,
+      "rawBody": "Perplexity Adds Browser to Agent API, Closing the Web Interaction Gap futurumgroup.com",
+      "bodyText": "Perplexity Adds Browser to Agent API, Closing the Web Interaction Gap futurumgroup.com",
+      "contentFetched": false,
+      "relatedSources": [
+        {
+          "sourceName": "Perplexity",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOMTByS1ktRWFqYXRlcW5PdGZUUW5OcE5zakEycmdRaVlZMzBHQkgzTkVoY2hMd3NkUjBqQWlFYTNLblN4MHdIV1lGS2lPc2dDNm9qeWQ0OEtScmR6M180bW9NQkJmRE1tU1NsV3hYbHpRcU1HcFdaSElHblAwekRCWHZrX0xTc3R0Z0x6bjYyUlBuNE9IZGctOWxHQXUteElOWHZuQ1JB?oc=5",
+          "sourceGrade": "B",
+          "publisher": "futurumgroup.com"
+        }
+      ],
+      "sourceCount": 1,
+      "aggregatedEvent": false,
+      "qualityScore": 84,
+      "qualityType": "technical_update",
+      "qualityLabelZh": "\u6280\u672f\u66f4\u65b0",
+      "qualitySignals": {
+        "technical_update": 2,
+        "feature_update": 2,
+        "application_method": 0
+      },
+      "lowValueSignals": 0,
+      "titleLowValue": false,
+      "qualityReview": {
+        "score": 84,
+        "tier": "top",
+        "isDefaultVisible": true,
+        "isTopEligible": true,
+        "reasons": [
+          "\u5b98\u65b9\u52a8\u6001\uff1a\u4ec5\u4fdd\u7559\u6a21\u578b\u3001\u4ea7\u54c1\u80fd\u529b\u3001API \u6216\u4f01\u4e1a\u5e94\u7528\u76f8\u5173",
+          "\u547d\u4e2d\u9ad8\u4ef7\u503c\u4fe1\u53f7\uff1a\u667a\u80fd\u4f53 / api / \u667a\u80fd\u4f53 / \u667a\u80fd\u4f53",
+          "\u4e3b\u4f53\u660e\u786e\u76f8\u5173\uff1a\u667a\u80fd\u4f53",
+          "\u53ef\u8fdb\u5165 Top/\u65e5\u62a5\u5019\u9009"
+        ],
+        "penalties": [],
+        "reviewer": "content-experience-v1"
+      },
+      "intelligenceBrief": {
+        "whatHappened": "Perplexity Adds Browser to \u667a\u80fd\u4f53 API, Closing the Web Interaction Gap Perplexity Adds Browser to \u667a\u80fd\u4f53 API, Closing the Web Interaction Gap futurumgroup.com Perplexity Adds Browser to \u667a\u80fd\u4f53 API, Closing the Web Interacti",
+        "whyItMatters": "Perplexity Adds Browser to \u667a\u80fd\u4f53 API, Closing the Web Interaction Gap Perplexity Adds Browser to \u667a\u80fd\u4f53 API, Closing the Web Interaction Gap futurumgroup.com Perplexity Adds Browser to \u667a\u80fd\u4f53 API, Closing the Web Interacti",
+        "takeaway": "\u5bf9\u4f01\u4e1a\u7528\u6237\uff0c\u5efa\u8bae\u5173\u6ce8\u5b83\u662f\u5426\u4f1a\u5e26\u6765\u65b0\u7684 API\u3001\u6a21\u578b\u80fd\u529b\u3001\u96c6\u6210\u65b9\u5f0f\u6216\u6210\u672c\u7ed3\u6784\u53d8\u5316\u3002",
+        "audience": "\u4f01\u4e1a\u51b3\u7b56\u8005\u3001\u4ea7\u54c1\u7ecf\u7406\u3001AI \u5e94\u7528\u56e2\u961f",
+        "recommendationReason": "\u4f18\u5148\u9605\u8bfb\uff1a\u6280\u672f\u66f4\u65b0\uff1b\u6765\u81ea\u6838\u5fc3\u8ffd\u8e2a\u6e90\u3002"
+      },
+      "eventId": "adds-browser-agent-api-closing-web-interaction-gap"
     },
     {
       "title": "Inside Lovable: Engineering the $13B Vibe Coding Machine \u2014 A Latent Space \u00d7 Syntax.fm Special",
@@ -6104,77 +6099,6 @@
       "eventId": "what-you-can-build-24-hours-small-language-models-lenovo-thinkstation-pgx-nvidia"
     },
     {
-      "title": "Meta AI Releases Muse Ember 1.1: 30% Cheaper Small Model Built for Agent Subtasks",
-      "titleZh": "\u3010Meta AI\u3011Meta AI Releases Muse Ember 1.1: 30% Cheaper Small \u6a21\u578b Built \u9762\u5411 \u667a\u80fd\u4f53 Subtasks",
-      "summary": "Meta AI Releases Muse Ember 1.1: 30% Cheaper Small Model Built for Agent Subtasks MarkTechPost",
-      "summaryZh": "\u6765\u6e90\uff1aMeta AI\u3002\u4e3b\u9898\uff1aMeta AI\u3001\u4f01\u4e1a\u5e94\u7528\u3002\u7cfb\u7edf\u5df2\u4ece\u6807\u9898\u3001\u6458\u8981\u548c\u53ef\u6293\u53d6\u6b63\u6587\u4e2d\u8bc6\u522b\u51fa\u4e3b\u9898\uff0c\u5e76\u7eb3\u5165 2026 \u5e74\u81f3\u4eca AI \u60c5\u62a5\u6d41\u3002\u5efa\u8bae\u5173\u6ce8\u5b83\u5bf9\u4ea7\u54c1\u3001\u4f01\u4e1a\u843d\u5730\u6216\u4e2a\u4eba\u5de5\u4f5c\u6d41\u7684\u542f\u53d1\u3002",
-      "keyPoints": [
-        "Meta AI Releases Muse Ember 1.1: 30% Cheaper Small Model Built for Agent Subtasks MarkTechPost"
-      ],
-      "keyPointsZh": [
-        "Meta AI Releases Muse Ember 1.1: 30% Cheaper Small \u6a21\u578b Built \u9762\u5411 \u667a\u80fd\u4f53 Subtasks MarkTechPost"
-      ],
-      "imageUrl": "",
-      "date": "2026-12-09",
-      "sourceName": "Meta AI",
-      "publisher": "MarkTechPost",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1qbEJUWnVzMm1RRjRxdXdkUDFXVjdmZlhYQjVsMGFUU29xcEloLVhWaVE4U2l2YXluN2RSTHhNb1VmMzNvVHl0cmJUT0FiYlUxWkJmSEIzTTl4MXk2WmVydWo3N1haRFhlTzRHOGlYSGtKa2dVS2xr0gF3QVVfeXFMTWpsQlRadXMybVFGNHF1d2RQMVdWN2ZmWFhCNWwwYVRTb3FwSWgtWFZpUThTaXZheW43ZFJMeE1vVWYzM29UeXRyYlRPQWJiVTFaQmZIQjNNOXgxeTZaZXJ1ajc3WFpEWGVPNEc4aVhIa0prZ1VLbGs?oc=5",
-      "sourceGrade": "B",
-      "category": "\u6838\u5fc3AI\u516c\u53f8\u65b0\u95fb",
-      "contentType": "news",
-      "readingScore": 83,
-      "tags": [
-        "Meta AI",
-        "enterprise"
-      ],
-      "importance": 5,
-      "rawBody": "Meta AI Releases Muse Ember 1.1: 30% Cheaper Small Model Built for Agent Subtasks MarkTechPost",
-      "bodyText": "Meta AI Releases Muse Ember 1.1: 30% Cheaper Small Model Built for Agent Subtasks MarkTechPost",
-      "contentFetched": false,
-      "relatedSources": [
-        {
-          "sourceName": "Meta AI",
-          "sourceUrl": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1qbEJUWnVzMm1RRjRxdXdkUDFXVjdmZlhYQjVsMGFUU29xcEloLVhWaVE4U2l2YXluN2RSTHhNb1VmMzNvVHl0cmJUT0FiYlUxWkJmSEIzTTl4MXk2WmVydWo3N1haRFhlTzRHOGlYSGtKa2dVS2xr0gF3QVVfeXFMTWpsQlRadXMybVFGNHF1d2RQMVdWN2ZmWFhCNWwwYVRTb3FwSWgtWFZpUThTaXZheW43ZFJMeE1vVWYzM29UeXRyYlRPQWJiVTFaQmZIQjNNOXgxeTZaZXJ1ajc3WFpEWGVPNEc4aVhIa0prZ1VLbGs?oc=5",
-          "sourceGrade": "B",
-          "publisher": "MarkTechPost"
-        }
-      ],
-      "sourceCount": 1,
-      "aggregatedEvent": false,
-      "qualityScore": 66,
-      "qualityType": "technical_update",
-      "qualityLabelZh": "\u6280\u672f\u66f4\u65b0",
-      "qualitySignals": {
-        "technical_update": 2,
-        "feature_update": 1,
-        "application_method": 0
-      },
-      "lowValueSignals": 0,
-      "titleLowValue": false,
-      "qualityReview": {
-        "score": 66,
-        "tier": "default",
-        "isDefaultVisible": true,
-        "isTopEligible": false,
-        "reasons": [
-          "\u5b98\u65b9\u52a8\u6001\uff1a\u4ec5\u4fdd\u7559\u6a21\u578b\u3001\u4ea7\u54c1\u80fd\u529b\u3001API \u6216\u4f01\u4e1a\u5e94\u7528\u76f8\u5173",
-          "\u547d\u4e2d\u9ad8\u4ef7\u503c\u4fe1\u53f7\uff1a\u667a\u80fd\u4f53 / \u6a21\u578b / \u667a\u80fd\u4f53 / release",
-          "\u4e3b\u4f53\u660e\u786e\u76f8\u5173\uff1a\u667a\u80fd\u4f53 / \u6a21\u578b",
-          "\u9ed8\u8ba4\u4fe1\u606f\u6d41\u4fdd\u7559"
-        ],
-        "penalties": [],
-        "reviewer": "content-experience-v1"
-      },
-      "intelligenceBrief": {
-        "whatHappened": "Meta AI Releases Muse Ember 1.1: 30% Cheaper Small \u6a21\u578b Built \u9762\u5411 \u667a\u80fd\u4f53 Subtasks Meta AI Releases Muse Ember 1.1: 30% Cheaper Small \u6a21\u578b Built \u9762\u5411 \u667a\u80fd\u4f53 Subtasks MarkTechPost Meta AI Releases Muse Ember 1.1: 30% Cheape",
-        "whyItMatters": "Meta AI Releases Muse Ember 1.1: 30% Cheaper Small \u6a21\u578b Built \u9762\u5411 \u667a\u80fd\u4f53 Subtasks Meta AI Releases Muse Ember 1.1: 30% Cheaper Small \u6a21\u578b Built \u9762\u5411 \u667a\u80fd\u4f53 Subtasks MarkTechPost Meta AI Releases Muse Ember 1.1: 30% Cheape",
-        "takeaway": "\u5bf9\u4f01\u4e1a\u7528\u6237\uff0c\u5efa\u8bae\u5173\u6ce8\u5b83\u662f\u5426\u4f1a\u5e26\u6765\u65b0\u7684 API\u3001\u6a21\u578b\u80fd\u529b\u3001\u96c6\u6210\u65b9\u5f0f\u6216\u6210\u672c\u7ed3\u6784\u53d8\u5316\u3002",
-        "audience": "\u4f01\u4e1a\u51b3\u7b56\u8005\u3001\u4ea7\u54c1\u7ecf\u7406\u3001AI \u5e94\u7528\u56e2\u961f",
-        "recommendationReason": "\u4f18\u5148\u9605\u8bfb\uff1a\u6280\u672f\u66f4\u65b0\uff1b\u6765\u81ea\u6838\u5fc3\u8ffd\u8e2a\u6e90\u3002"
-      },
-      "eventId": "releases-muse-ember-1-1-30-cheaper-small-model-built-agent-subtasks"
-    },
-    {
       "title": "Perplexity adds multiplayer mode to its Teammates AI agents",
       "titleZh": "\u3010Perplexity\u3011Perplexity adds multiplayer mode to its Teammates AI \u667a\u80fd\u4f53",
       "summary": "Perplexity adds multiplayer mode to its Teammates AI agents from Perplexity. Useful for deciding whether the original article deserves a deeper read.",
@@ -6460,77 +6384,6 @@
         "recommendationReason": "\u4f18\u5148\u9605\u8bfb\uff1a\u6280\u672f\u66f4\u65b0\uff1b\u6765\u81ea\u6838\u5fc3\u8ffd\u8e2a\u6e90\u3002"
       },
       "eventId": "security-what-vibe-security-means-practice"
-    },
-    {
-      "title": "Perplexity Adds Code Mode to Agent API for Parallel Tool Calls",
-      "titleZh": "\u3010Perplexity\u3011Perplexity Adds Code Mode to \u667a\u80fd\u4f53 API \u9762\u5411 Parallel Tool Calls",
-      "summary": "Perplexity Adds Code Mode to Agent API for Parallel Tool Calls from Perplexity. Useful for deciding whether the original article deserves a deeper read.",
-      "summaryZh": "\u6765\u6e90\uff1aPerplexity\u3002\u4e3b\u9898\uff1aPerplexity\u3001\u4f01\u4e1a\u5e94\u7528\u3002\u7cfb\u7edf\u5df2\u4ece\u6807\u9898\u3001\u6458\u8981\u548c\u53ef\u6293\u53d6\u6b63\u6587\u4e2d\u8bc6\u522b\u51fa\u4e3b\u9898\uff0c\u5e76\u7eb3\u5165 2026 \u5e74\u81f3\u4eca AI \u60c5\u62a5\u6d41\u3002\u5efa\u8bae\u5173\u6ce8\u5b83\u5bf9\u4ea7\u54c1\u3001\u4f01\u4e1a\u843d\u5730\u6216\u4e2a\u4eba\u5de5\u4f5c\u6d41\u7684\u542f\u53d1\u3002",
-      "keyPoints": [
-        "Perplexity Adds Code Mode to Agent API for Parallel Tool Calls Unite.AI"
-      ],
-      "keyPointsZh": [
-        "Perplexity Adds Code Mode to \u667a\u80fd\u4f53 API \u9762\u5411 Parallel Tool Calls Unite.AI"
-      ],
-      "imageUrl": "",
-      "date": "2026-12-02",
-      "sourceName": "Perplexity",
-      "publisher": "Unite.AI",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOMzJ0TmVRNGJDRmlRV0RfT0h3eEFpX3M5UTRhTnpma0tJcmwzbUVha2hQeHVHZHc4Z1NZT3lXV1h3aUMxTUxyTFBoRmlIRDhNTjBXbHJ3TGVFUWpIajBOUTRvOU5ld1ptVGxUWXpieUEyRzdOellhbllhUkpEVnEwSERNTnJJbGRwWjUzVw?oc=5",
-      "sourceGrade": "B",
-      "category": "\u6838\u5fc3AI\u516c\u53f8\u65b0\u95fb",
-      "contentType": "news",
-      "readingScore": 89,
-      "tags": [
-        "Perplexity",
-        "enterprise"
-      ],
-      "importance": 5,
-      "rawBody": "Perplexity Adds Code Mode to Agent API for Parallel Tool Calls Unite.AI",
-      "bodyText": "Perplexity Adds Code Mode to Agent API for Parallel Tool Calls Unite.AI",
-      "contentFetched": false,
-      "relatedSources": [
-        {
-          "sourceName": "Perplexity",
-          "sourceUrl": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOMzJ0TmVRNGJDRmlRV0RfT0h3eEFpX3M5UTRhTnpma0tJcmwzbUVha2hQeHVHZHc4Z1NZT3lXV1h3aUMxTUxyTFBoRmlIRDhNTjBXbHJ3TGVFUWpIajBOUTRvOU5ld1ptVGxUWXpieUEyRzdOellhbllhUkpEVnEwSERNTnJJbGRwWjUzVw?oc=5",
-          "sourceGrade": "B",
-          "publisher": "Unite.AI"
-        }
-      ],
-      "sourceCount": 1,
-      "aggregatedEvent": false,
-      "qualityScore": 84,
-      "qualityType": "technical_update",
-      "qualityLabelZh": "\u6280\u672f\u66f4\u65b0",
-      "qualitySignals": {
-        "technical_update": 3,
-        "feature_update": 1,
-        "application_method": 0
-      },
-      "lowValueSignals": 0,
-      "titleLowValue": false,
-      "qualityReview": {
-        "score": 84,
-        "tier": "top",
-        "isDefaultVisible": true,
-        "isTopEligible": true,
-        "reasons": [
-          "\u5b98\u65b9\u52a8\u6001\uff1a\u4ec5\u4fdd\u7559\u6a21\u578b\u3001\u4ea7\u54c1\u80fd\u529b\u3001API \u6216\u4f01\u4e1a\u5e94\u7528\u76f8\u5173",
-          "\u547d\u4e2d\u9ad8\u4ef7\u503c\u4fe1\u53f7\uff1a\u667a\u80fd\u4f53 / api / \u667a\u80fd\u4f53 / AI",
-          "\u4e3b\u4f53\u660e\u786e\u76f8\u5173\uff1a\u667a\u80fd\u4f53",
-          "\u53ef\u8fdb\u5165 Top/\u65e5\u62a5\u5019\u9009"
-        ],
-        "penalties": [],
-        "reviewer": "content-experience-v1"
-      },
-      "intelligenceBrief": {
-        "whatHappened": "Perplexity Adds Code Mode to \u667a\u80fd\u4f53 API \u9762\u5411 Parallel Tool Calls Perplexity Adds Code Mode to \u667a\u80fd\u4f53 API \u9762\u5411 Parallel Tool Calls \u6765\u81ea Perplexity.",
-        "whyItMatters": "Perplexity Adds Code Mode to \u667a\u80fd\u4f53 API \u9762\u5411 Parallel Tool Calls Perplexity Adds Code Mode to \u667a\u80fd\u4f53 API \u9762\u5411 Parallel Tool Calls \u6765\u81ea Perplexity.",
-        "takeaway": "\u5bf9\u4f01\u4e1a\u7528\u6237\uff0c\u5efa\u8bae\u5173\u6ce8\u5b83\u662f\u5426\u4f1a\u5e26\u6765\u65b0\u7684 API\u3001\u6a21\u578b\u80fd\u529b\u3001\u96c6\u6210\u65b9\u5f0f\u6216\u6210\u672c\u7ed3\u6784\u53d8\u5316\u3002",
-        "audience": "\u4f01\u4e1a\u51b3\u7b56\u8005\u3001\u4ea7\u54c1\u7ecf\u7406\u3001AI \u5e94\u7528\u56e2\u961f",
-        "recommendationReason": "\u4f18\u5148\u9605\u8bfb\uff1a\u6280\u672f\u66f4\u65b0\uff1b\u6765\u81ea\u6838\u5fc3\u8ffd\u8e2a\u6e90\u3002"
-      },
-      "eventId": "adds-code-mode-agent-api-parallel-tool-calls"
     },
     {
       "title": "My recent talks on the state of post-training & open models",
@@ -7853,78 +7706,6 @@
       "eventId": "what-s-new-agent-memory-graph-aware-retrieval-image-memory-enterprise-controls"
     },
     {
-      "title": "Anthropic keeps pushing Claude Code toward autonomous coding with new parallel agent workflows",
-      "titleZh": "\u3010Claude Code\u3011Anthropic keeps pushing Claude Code toward autonomous \u7f16\u7a0b \u7ed3\u5408 new parallel \u667a\u80fd\u4f53 workflows",
-      "summary": "Anthropic keeps pushing Claude Code toward autonomous coding with new parallel agent workflows The Decoder",
-      "summaryZh": "\u6765\u6e90\uff1aClaude Code\u3002\u4e3b\u9898\uff1aClaude Code\u3001\u7f16\u7a0b\u3001\u667a\u80fd\u4f53\u3002\u7cfb\u7edf\u5df2\u4ece\u6807\u9898\u3001\u6458\u8981\u548c\u53ef\u6293\u53d6\u6b63\u6587\u4e2d\u8bc6\u522b\u51fa\u4e3b\u9898\uff0c\u5e76\u7eb3\u5165 2026 \u5e74\u81f3\u4eca AI \u60c5\u62a5\u6d41\u3002\u5efa\u8bae\u5173\u6ce8\u5b83\u5bf9\u4ea7\u54c1\u3001\u4f01\u4e1a\u843d\u5730\u6216\u4e2a\u4eba\u5de5\u4f5c\u6d41\u7684\u542f\u53d1\u3002",
-      "keyPoints": [
-        "Anthropic keeps pushing Claude Code toward autonomous coding with new parallel agent workflows The Decoder"
-      ],
-      "keyPointsZh": [
-        "Anthropic keeps pushing Claude Code toward autonomous \u7f16\u7a0b \u7ed3\u5408 new parallel \u667a\u80fd\u4f53 workflows The Decoder"
-      ],
-      "imageUrl": "",
-      "date": "2026-09-17",
-      "sourceName": "Claude Code",
-      "publisher": "The Decoder",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPcnI1YWpKTHpxZ3hkSkdJakMzSFZSZmJycHkxUzZHVmdMTUpaZHliUm5yZ2U5WENzN0t5XzN4QURxbFpJdnJRV2hRV0xXVlZrNnV0ZHJFN2xSTlBHczVlaVpCSXlUQ3M1R2tiWlRZaWdHdGM5bVlBWWNUTVVoY0RxSU5SVGNOTkNvZ1poS1BIMzBzN2NKcVU4d2ZUb3dNYlU1ZXlyWnEyb2RRTUIyT0ozMlgycDVVdVAtUndv?oc=5",
-      "sourceGrade": "B",
-      "category": "Vibe/Prompt/Agent\u5b9e\u6218",
-      "contentType": "news",
-      "readingScore": 98,
-      "tags": [
-        "Claude Code",
-        "coding",
-        "agent"
-      ],
-      "importance": 4,
-      "rawBody": "Anthropic keeps pushing Claude Code toward autonomous coding with new parallel agent workflows The Decoder",
-      "bodyText": "Anthropic keeps pushing Claude Code toward autonomous coding with new parallel agent workflows The Decoder",
-      "contentFetched": false,
-      "relatedSources": [
-        {
-          "sourceName": "Claude Code",
-          "sourceUrl": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPcnI1YWpKTHpxZ3hkSkdJakMzSFZSZmJycHkxUzZHVmdMTUpaZHliUm5yZ2U5WENzN0t5XzN4QURxbFpJdnJRV2hRV0xXVlZrNnV0ZHJFN2xSTlBHczVlaVpCSXlUQ3M1R2tiWlRZaWdHdGM5bVlBWWNUTVVoY0RxSU5SVGNOTkNvZ1poS1BIMzBzN2NKcVU4d2ZUb3dNYlU1ZXlyWnEyb2RRTUIyT0ozMlgycDVVdVAtUndv?oc=5",
-          "sourceGrade": "B",
-          "publisher": "The Decoder"
-        }
-      ],
-      "sourceCount": 1,
-      "aggregatedEvent": false,
-      "qualityScore": 100,
-      "qualityType": "technical_update",
-      "qualityLabelZh": "\u6280\u672f\u66f4\u65b0",
-      "qualitySignals": {
-        "technical_update": 3,
-        "feature_update": 0,
-        "application_method": 2
-      },
-      "lowValueSignals": 0,
-      "titleLowValue": false,
-      "qualityReview": {
-        "score": 100,
-        "tier": "top",
-        "isDefaultVisible": true,
-        "isTopEligible": true,
-        "reasons": [
-          "\u5b9e\u6218\u65b9\u6cd5\u4f18\u5148\uff1a\u5339\u914d Agent / Prompt / Vibe Coding \u5de5\u4f5c\u6d41\u65b9\u5411",
-          "\u547d\u4e2d\u9ad8\u4ef7\u503c\u4fe1\u53f7\uff1a\u5de5\u4f5c\u6d41 / \u667a\u80fd\u4f53 / \u7f16\u7a0b / \u667a\u80fd\u4f53",
-          "\u4e3b\u4f53\u660e\u786e\u76f8\u5173\uff1aclaude / \u667a\u80fd\u4f53 / anthropic",
-          "\u53ef\u8fdb\u5165 Top/\u65e5\u62a5\u5019\u9009"
-        ],
-        "penalties": [],
-        "reviewer": "content-experience-v1"
-      },
-      "intelligenceBrief": {
-        "whatHappened": "Anthropic keeps pushing Claude Code toward autonomous \u7f16\u7a0b \u7ed3\u5408 new parallel \u667a\u80fd\u4f53 workflows Anthropic keeps pushing Claude Code toward autonomous \u7f16\u7a0b \u7ed3\u5408 new parallel \u667a\u80fd\u4f53 workflows The Decoder Anthropic keeps pu",
-        "whyItMatters": "Anthropic keeps pushing Claude Code toward autonomous \u7f16\u7a0b \u7ed3\u5408 new parallel \u667a\u80fd\u4f53 workflows Anthropic keeps pushing Claude Code toward autonomous \u7f16\u7a0b \u7ed3\u5408 new parallel \u667a\u80fd\u4f53 workflows The Decoder Anthropic keeps pu",
-        "takeaway": "\u5efa\u8bae\u5c06\u5b83\u5f53\u4f5c\u65b9\u6cd5\u8bba\u7d20\u6750\uff1a\u91cd\u70b9\u770b\u5176\u5de5\u4f5c\u6d41\u3001\u63d0\u793a\u8bcd\u3001Agent \u7f16\u6392\u6216\u843d\u5730\u6b65\u9aa4\u662f\u5426\u80fd\u590d\u7528\u3002",
-        "audience": "Prompt / Agent / Vibe Coding \u5b9e\u6218\u7528\u6237",
-        "recommendationReason": "\u4f18\u5148\u9605\u8bfb\uff1a\u6280\u672f\u66f4\u65b0\uff1b\u6765\u81ea\u6838\u5fc3\u8ffd\u8e2a\u6e90\u3002"
-      },
-      "eventId": "anthropic-keeps-pushing-toward-autonomous-coding-new-parallel-agent-workflows"
-    },
-    {
       "title": "Open-Source AI & Open Models Reading List",
       "titleZh": "\u3010Interconnects\u3011\u5f00\u6e90 AI & Open \u6a21\u578b Reading List",
       "summary": "Open-Source AI & Open Models Reading List from Interconnects. Useful for deciding whether the original article deserves a deeper read.",
@@ -7995,77 +7776,6 @@
         "recommendationReason": "\u4f18\u5148\u9605\u8bfb\uff1a\u6280\u672f\u66f4\u65b0\uff1b\u6765\u81ea\u6838\u5fc3\u8ffd\u8e2a\u6e90\u3002"
       },
       "eventId": "open-source-open-models-reading-list"
-    },
-    {
-      "title": "GPT-6 Astra Skills & AGENTS.md Prompting Guide (2026)",
-      "titleZh": "\u3010Andrew Ng\u3011GPT-6 Astra Skills & \u667a\u80fd\u4f53.md Prompting Guide (2026)",
-      "summary": "GPT-6 Astra Skills & AGENTS.md Prompting Guide (2026) from Andrew Ng. Useful for deciding whether the original article deserves a deeper read.",
-      "summaryZh": "\u6765\u6e90\uff1aAndrew Ng\u3002\u4e3b\u9898\uff1aAndrew Ng\u3001\u535a\u4e3b\u89c2\u70b9\u3002\u7cfb\u7edf\u5df2\u4ece\u6807\u9898\u3001\u6458\u8981\u548c\u53ef\u6293\u53d6\u6b63\u6587\u4e2d\u8bc6\u522b\u51fa\u4e3b\u9898\uff0c\u5e76\u7eb3\u5165 2026 \u5e74\u81f3\u4eca AI \u60c5\u62a5\u6d41\u3002\u5efa\u8bae\u5173\u6ce8\u5b83\u5bf9\u4ea7\u54c1\u3001\u4f01\u4e1a\u843d\u5730\u6216\u4e2a\u4eba\u5de5\u4f5c\u6d41\u7684\u542f\u53d1\u3002",
-      "keyPoints": [
-        "GPT-6 Astra Skills & AGENTS.md Prompting Guide (2026) explainx.ai"
-      ],
-      "keyPointsZh": [
-        "GPT-6 Astra Skills & \u667a\u80fd\u4f53.md Prompting Guide (2026) explainx.AI"
-      ],
-      "imageUrl": "",
-      "date": "2026-09-05",
-      "sourceName": "Andrew Ng",
-      "publisher": "explainx.ai",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9Cekh5VjZZbENPTE1lbnpoZmJHUVJFTTlDSHB3WXJUUU9KblFXcWVLU1prTmdXYkdsUDc4TVVOTHdjSE9odlRsTFZFY0JZc2x1VmswaXhqbklEeTJGV3R1ZHp2cXZveTI4VkRsVUZRWTk5dldWSXl5a3lzbG03UWM?oc=5",
-      "sourceGrade": "B",
-      "category": "\u6838\u5fc3AI\u535a\u4e3b",
-      "contentType": "article",
-      "readingScore": 100,
-      "tags": [
-        "Andrew Ng",
-        "creator"
-      ],
-      "importance": 5,
-      "rawBody": "GPT-6 Astra Skills & AGENTS.md Prompting Guide (2026) explainx.ai",
-      "bodyText": "GPT-6 Astra Skills & AGENTS.md Prompting Guide (2026) explainx.ai",
-      "contentFetched": false,
-      "relatedSources": [
-        {
-          "sourceName": "Andrew Ng",
-          "sourceUrl": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9Cekh5VjZZbENPTE1lbnpoZmJHUVJFTTlDSHB3WXJUUU9KblFXcWVLU1prTmdXYkdsUDc4TVVOTHdjSE9odlRsTFZFY0JZc2x1VmswaXhqbklEeTJGV3R1ZHp2cXZveTI4VkRsVUZRWTk5dldWSXl5a3lzbG03UWM?oc=5",
-          "sourceGrade": "B",
-          "publisher": "explainx.ai"
-        }
-      ],
-      "sourceCount": 1,
-      "aggregatedEvent": false,
-      "qualityScore": 100,
-      "qualityType": "application_method",
-      "qualityLabelZh": "AI\u5e94\u7528\u65b9\u6cd5",
-      "qualitySignals": {
-        "technical_update": 2,
-        "feature_update": 0,
-        "application_method": 3
-      },
-      "lowValueSignals": 0,
-      "titleLowValue": false,
-      "qualityReview": {
-        "score": 100,
-        "tier": "top",
-        "isDefaultVisible": true,
-        "isTopEligible": true,
-        "reasons": [
-          "\u6838\u5fc3\u535a\u4e3b\u89c2\u70b9\uff1a\u4ec5\u4fdd\u7559 AI/LLM/Agent/Prompt/Coding \u76f8\u5173\u5185\u5bb9",
-          "\u547d\u4e2d\u9ad8\u4ef7\u503c\u4fe1\u53f7\uff1aguide / \u63d0\u793a\u8bcd / \u667a\u80fd\u4f53 / \u667a\u80fd\u4f53",
-          "\u4e3b\u4f53\u660e\u786e\u76f8\u5173\uff1agpt / \u667a\u80fd\u4f53 / \u667a\u80fd\u4f53",
-          "\u53ef\u8fdb\u5165 Top/\u65e5\u62a5\u5019\u9009"
-        ],
-        "penalties": [],
-        "reviewer": "content-experience-v1"
-      },
-      "intelligenceBrief": {
-        "whatHappened": "GPT-6 Astra Skills & \u667a\u80fd\u4f53.md Prompting Guide (2026) GPT-6 Astra Skills & \u667a\u80fd\u4f53.md Prompting Guide (2026) \u6765\u81ea Andrew Ng.",
-        "whyItMatters": "GPT-6 Astra Skills & \u667a\u80fd\u4f53.md Prompting Guide (2026) GPT-6 Astra Skills & \u667a\u80fd\u4f53.md Prompting Guide (2026) \u6765\u81ea Andrew Ng.",
-        "takeaway": "\u5efa\u8bae\u5c06\u5b83\u5f53\u4f5c\u65b9\u6cd5\u8bba\u7d20\u6750\uff1a\u91cd\u70b9\u770b\u5176\u5de5\u4f5c\u6d41\u3001\u63d0\u793a\u8bcd\u3001Agent \u7f16\u6392\u6216\u843d\u5730\u6b65\u9aa4\u662f\u5426\u80fd\u590d\u7528\u3002",
-        "audience": "AI \u7231\u597d\u8005\u3001\u7814\u53d1\u5de5\u7a0b\u5e08\u3001LLM \u5b9e\u8df5\u8005",
-        "recommendationReason": "\u4f18\u5148\u9605\u8bfb\uff1aAI\u5e94\u7528\u65b9\u6cd5\uff1b\u6765\u81ea\u6838\u5fc3\u8ffd\u8e2a\u6e90\u3002"
-      },
-      "eventId": "gpt-6-astra-skills-agents-md-prompting-guide-2026"
     },
     {
       "title": "Agency and Agents",
@@ -8142,6 +7852,77 @@
         "recommendationReason": "\u4f18\u5148\u9605\u8bfb\uff1a\u6280\u672f\u66f4\u65b0\uff1b\u6765\u81ea\u6838\u5fc3\u8ffd\u8e2a\u6e90\u3002"
       },
       "eventId": "one-useful-thing-agency-agents"
+    },
+    {
+      "title": "Agentic AI Design Patterns: A Practical Field Guide to What Works in Production",
+      "titleZh": "\u3010Jay Alammar\u3011Agentic AI Design Patterns: A Practical Field Guide to What Works in Production",
+      "summary": "Agentic AI Design Patterns: A Practical Field Guide to What Works in Production Medium",
+      "summaryZh": "\u6765\u6e90\uff1aJay Alammar\u3002\u4e3b\u9898\uff1aJay Alammar\u3001\u535a\u4e3b\u89c2\u70b9\u3002\u7cfb\u7edf\u5df2\u4ece\u6807\u9898\u3001\u6458\u8981\u548c\u53ef\u6293\u53d6\u6b63\u6587\u4e2d\u8bc6\u522b\u51fa\u4e3b\u9898\uff0c\u5e76\u7eb3\u5165 2026 \u5e74\u81f3\u4eca AI \u60c5\u62a5\u6d41\u3002\u5efa\u8bae\u5173\u6ce8\u5b83\u5bf9\u4ea7\u54c1\u3001\u4f01\u4e1a\u843d\u5730\u6216\u4e2a\u4eba\u5de5\u4f5c\u6d41\u7684\u542f\u53d1\u3002",
+      "keyPoints": [
+        "Agentic AI Design Patterns: A Practical Field Guide to What Works in Production Medium"
+      ],
+      "keyPointsZh": [
+        "\u4fe1\u606f\u6765\u6e90\u5df2\u7eb3\u5165\u6838\u5fc3\u8ffd\u8e2a\u6e05\u5355\uff0c\u9002\u5408\u4f5c\u4e3a\u8fd1\u671f AI \u52a8\u6001\u89c2\u5bdf\u3002"
+      ],
+      "imageUrl": "",
+      "date": "2026-08-24",
+      "sourceName": "Jay Alammar",
+      "publisher": "Medium",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPNElxdjk2eTRpcmk1bTBkZXBPeWhPbnpVNFFDNmozbklHbERma3VPYk5Tc1pmVmVQdjVnb204Ylh3WFRaVUZEOS1vOVBrUDRybTlrZnZGZlk5RTVsaXVCZXhlQk5QVjc5cGhnS2JzVUJJcmNFUHZhSlNpbk8xNEpXckdKd25jTDNPYVBOTmlSMXpyZ09NZzFwOTV1S3BndGJ2TmRDNjh4RWkxRTAyb09GcTJWdkM2QXBnXzltZFFYZUI?oc=5",
+      "sourceGrade": "B",
+      "category": "\u6838\u5fc3AI\u535a\u4e3b",
+      "contentType": "article",
+      "readingScore": 100,
+      "tags": [
+        "Jay Alammar",
+        "creator"
+      ],
+      "importance": 5,
+      "rawBody": "Agentic AI Design Patterns: A Practical Field Guide to What Works in Production Medium",
+      "bodyText": "Agentic AI Design Patterns: A Practical Field Guide to What Works in Production Medium",
+      "contentFetched": false,
+      "relatedSources": [
+        {
+          "sourceName": "Jay Alammar",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPNElxdjk2eTRpcmk1bTBkZXBPeWhPbnpVNFFDNmozbklHbERma3VPYk5Tc1pmVmVQdjVnb204Ylh3WFRaVUZEOS1vOVBrUDRybTlrZnZGZlk5RTVsaXVCZXhlQk5QVjc5cGhnS2JzVUJJcmNFUHZhSlNpbk8xNEpXckdKd25jTDNPYVBOTmlSMXpyZ09NZzFwOTV1S3BndGJ2TmRDNjh4RWkxRTAyb09GcTJWdkM2QXBnXzltZFFYZUI?oc=5",
+          "sourceGrade": "B",
+          "publisher": "Medium"
+        }
+      ],
+      "sourceCount": 1,
+      "aggregatedEvent": false,
+      "qualityScore": 82,
+      "qualityType": "application_method",
+      "qualityLabelZh": "AI\u5e94\u7528\u65b9\u6cd5",
+      "qualitySignals": {
+        "technical_update": 1,
+        "feature_update": 0,
+        "application_method": 2
+      },
+      "lowValueSignals": 0,
+      "titleLowValue": false,
+      "qualityReview": {
+        "score": 82,
+        "tier": "top",
+        "isDefaultVisible": true,
+        "isTopEligible": true,
+        "reasons": [
+          "\u6838\u5fc3\u535a\u4e3b\u89c2\u70b9\uff1a\u4ec5\u4fdd\u7559 AI/LLM/Agent/Prompt/Coding \u76f8\u5173\u5185\u5bb9",
+          "\u547d\u4e2d\u9ad8\u4ef7\u503c\u4fe1\u53f7\uff1aguide / \u667a\u80fd\u4f53 / \u667a\u80fd\u4f53 / product",
+          "\u4e3b\u4f53\u660e\u786e\u76f8\u5173\uff1a\u667a\u80fd\u4f53",
+          "\u53ef\u8fdb\u5165 Top/\u65e5\u62a5\u5019\u9009"
+        ],
+        "penalties": [],
+        "reviewer": "content-experience-v1"
+      },
+      "intelligenceBrief": {
+        "whatHappened": "Agentic AI Design Patterns: A Practical Field Guide to What Works in Production Agentic AI Design Patterns: A Practical Field Guide to What Works in Production Medium Agentic AI Design Patterns: A Practical Field Guide t",
+        "whyItMatters": "Agentic AI Design Patterns: A Practical Field Guide to What Works in Production Agentic AI Design Patterns: A Practical Field Guide to What Works in Production Medium Agentic AI Design Patterns: A Practical Field Guide t",
+        "takeaway": "\u5efa\u8bae\u5c06\u5b83\u5f53\u4f5c\u65b9\u6cd5\u8bba\u7d20\u6750\uff1a\u91cd\u70b9\u770b\u5176\u5de5\u4f5c\u6d41\u3001\u63d0\u793a\u8bcd\u3001Agent \u7f16\u6392\u6216\u843d\u5730\u6b65\u9aa4\u662f\u5426\u80fd\u590d\u7528\u3002",
+        "audience": "AI \u7231\u597d\u8005\u3001\u7814\u53d1\u5de5\u7a0b\u5e08\u3001LLM \u5b9e\u8df5\u8005",
+        "recommendationReason": "\u4f18\u5148\u9605\u8bfb\uff1aAI\u5e94\u7528\u65b9\u6cd5\uff1b\u6765\u81ea\u6838\u5fc3\u8ffd\u8e2a\u6e90\u3002"
+      },
+      "eventId": "agentic-design-patterns-practical-field-guide-what-works-production"
     },
     {
       "title": "Codex as a Platform \u2014 Open Agent Harness Guide 2026",
@@ -8504,77 +8285,6 @@
       "eventId": "we-keep-renaming-coding-here-s-what-i-d-call-it"
     },
     {
-      "title": "OpenAI and Hugging Face partner to address security incident during model evaluation",
-      "titleZh": "\u3010Hugging Face\u3011OpenAI \u4ee5\u53ca Hugging Face partner to address security incident during \u6a21\u578b evaluation",
-      "summary": "OpenAI and Hugging Face partner to address security incident during model evaluation OpenAI",
-      "summaryZh": "\u6765\u6e90\uff1aHugging Face\u3002\u4e3b\u9898\uff1aHugging Face\u3001\u4f01\u4e1a\u5e94\u7528\u3002\u7cfb\u7edf\u5df2\u4ece\u6807\u9898\u3001\u6458\u8981\u548c\u53ef\u6293\u53d6\u6b63\u6587\u4e2d\u8bc6\u522b\u51fa\u4e3b\u9898\uff0c\u5e76\u7eb3\u5165 2026 \u5e74\u81f3\u4eca AI \u60c5\u62a5\u6d41\u3002\u5efa\u8bae\u5173\u6ce8\u5b83\u5bf9\u4ea7\u54c1\u3001\u4f01\u4e1a\u843d\u5730\u6216\u4e2a\u4eba\u5de5\u4f5c\u6d41\u7684\u542f\u53d1\u3002",
-      "keyPoints": [
-        "OpenAI and Hugging Face partner to address security incident during model evaluation OpenAI"
-      ],
-      "keyPointsZh": [
-        "OpenAI \u4ee5\u53ca Hugging Face partner to address security incident during \u6a21\u578b evaluation OpenAI"
-      ],
-      "imageUrl": "",
-      "date": "2026-07-21",
-      "sourceName": "Hugging Face",
-      "publisher": "OpenAI",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5QM0NxYjlpZlBQVHNUaVZta3E1aGJ5LTZHcTg5bEU5T3JCbVdIc19BUk5pcFBlR0RNaDhoYVhGRm95TjVTMVZMLU9XOE1MeEhNQS02VGI3TDh6bWktZ2VoYU82eWFVcVJTM0NKbkUtWU83a2IzNUdvZFVCeDVzdw?oc=5",
-      "sourceGrade": "B",
-      "category": "\u6838\u5fc3AI\u516c\u53f8\u65b0\u95fb",
-      "contentType": "news",
-      "readingScore": 83,
-      "tags": [
-        "Hugging Face",
-        "enterprise"
-      ],
-      "importance": 5,
-      "rawBody": "OpenAI and Hugging Face partner to address security incident during model evaluation OpenAI",
-      "bodyText": "OpenAI and Hugging Face partner to address security incident during model evaluation OpenAI",
-      "contentFetched": false,
-      "relatedSources": [
-        {
-          "sourceName": "Hugging Face",
-          "sourceUrl": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5QM0NxYjlpZlBQVHNUaVZta3E1aGJ5LTZHcTg5bEU5T3JCbVdIc19BUk5pcFBlR0RNaDhoYVhGRm95TjVTMVZMLU9XOE1MeEhNQS02VGI3TDh6bWktZ2VoYU82eWFVcVJTM0NKbkUtWU83a2IzNUdvZFVCeDVzdw?oc=5",
-          "sourceGrade": "B",
-          "publisher": "OpenAI"
-        }
-      ],
-      "sourceCount": 1,
-      "aggregatedEvent": false,
-      "qualityScore": 66,
-      "qualityType": "technical_update",
-      "qualityLabelZh": "\u6280\u672f\u66f4\u65b0",
-      "qualitySignals": {
-        "technical_update": 3,
-        "feature_update": 0,
-        "application_method": 0
-      },
-      "lowValueSignals": 0,
-      "titleLowValue": false,
-      "qualityReview": {
-        "score": 66,
-        "tier": "default",
-        "isDefaultVisible": true,
-        "isTopEligible": false,
-        "reasons": [
-          "\u5b98\u65b9\u52a8\u6001\uff1a\u4ec5\u4fdd\u7559\u6a21\u578b\u3001\u4ea7\u54c1\u80fd\u529b\u3001API \u6216\u4f01\u4e1a\u5e94\u7528\u76f8\u5173",
-          "\u547d\u4e2d\u9ad8\u4ef7\u503c\u4fe1\u53f7\uff1aevaluation / eval / \u6a21\u578b / AI",
-          "\u4e3b\u4f53\u660e\u786e\u76f8\u5173\uff1a\u6a21\u578b / openai / eval",
-          "\u9ed8\u8ba4\u4fe1\u606f\u6d41\u4fdd\u7559"
-        ],
-        "penalties": [],
-        "reviewer": "content-experience-v1"
-      },
-      "intelligenceBrief": {
-        "whatHappened": "OpenAI \u4ee5\u53ca Hugging Face partner to address security incident during \u6a21\u578b evaluation OpenAI \u4ee5\u53ca Hugging Face partner to address security incident during \u6a21\u578b evaluation OpenAI OpenAI \u4ee5\u53ca Hugging Face partner to address ",
-        "whyItMatters": "OpenAI \u4ee5\u53ca Hugging Face partner to address security incident during \u6a21\u578b evaluation OpenAI \u4ee5\u53ca Hugging Face partner to address security incident during \u6a21\u578b evaluation OpenAI OpenAI \u4ee5\u53ca Hugging Face partner to address ",
-        "takeaway": "\u5bf9\u4f01\u4e1a\u7528\u6237\uff0c\u5efa\u8bae\u5173\u6ce8\u5b83\u662f\u5426\u4f1a\u5e26\u6765\u65b0\u7684 API\u3001\u6a21\u578b\u80fd\u529b\u3001\u96c6\u6210\u65b9\u5f0f\u6216\u6210\u672c\u7ed3\u6784\u53d8\u5316\u3002",
-        "audience": "\u4f01\u4e1a\u51b3\u7b56\u8005\u3001\u4ea7\u54c1\u7ecf\u7406\u3001AI \u5e94\u7528\u56e2\u961f",
-        "recommendationReason": "\u4f18\u5148\u9605\u8bfb\uff1a\u6280\u672f\u66f4\u65b0\uff1b\u6765\u81ea\u6838\u5fc3\u8ffd\u8e2a\u6e90\u3002"
-      },
-      "eventId": "partner-address-security-incident-during-model-evaluation"
-    },
-    {
       "title": "Right-Sizing the Frontier: A Guide to LLM Routing, Workload-to-Model Matching, and Token-per-Dollar\u2026",
       "titleZh": "\u3010Sam Altman\u3011Right-Sizing the Frontier: A Guide to LLM Routing, Workload-to-\u6a21\u578b Matching, \u4ee5\u53ca Token-per-Dollar\u2026",
       "summary": "Right-Sizing the Frontier: A Guide to LLM Routing, Workload-to-Model Matching, and Token-per-Dollar\u2026 Medium",
@@ -8790,6 +8500,77 @@
         "recommendationReason": "\u4f18\u5148\u9605\u8bfb\uff1a\u6280\u672f\u66f4\u65b0\uff1b\u6765\u81ea\u6838\u5fc3\u8ffd\u8e2a\u6e90\u3002"
       },
       "eventId": "nemotron-achieves-benchmark-leading-performance-langchain-deep-agents-harness"
+    },
+    {
+      "title": "Claude Code Loops Guide: /goal, /loop, /schedule (2026)",
+      "titleZh": "\u3010Andrew Ng\u3011Claude Code Loops Guide: /goal, /loop, /schedule (2026)",
+      "summary": "Claude Code Loops Guide: /goal, /loop, /schedule (2026) from Andrew Ng. Useful for deciding whether the original article deserves a deeper read.",
+      "summaryZh": "\u6765\u6e90\uff1aAndrew Ng\u3002\u4e3b\u9898\uff1aAndrew Ng\u3001\u535a\u4e3b\u89c2\u70b9\u3002\u7cfb\u7edf\u5df2\u4ece\u6807\u9898\u3001\u6458\u8981\u548c\u53ef\u6293\u53d6\u6b63\u6587\u4e2d\u8bc6\u522b\u51fa\u4e3b\u9898\uff0c\u5e76\u7eb3\u5165 2026 \u5e74\u81f3\u4eca AI \u60c5\u62a5\u6d41\u3002\u5efa\u8bae\u5173\u6ce8\u5b83\u5bf9\u4ea7\u54c1\u3001\u4f01\u4e1a\u843d\u5730\u6216\u4e2a\u4eba\u5de5\u4f5c\u6d41\u7684\u542f\u53d1\u3002",
+      "keyPoints": [
+        "Claude Code Loops Guide: /goal, /loop, /schedule (2026) explainx.ai"
+      ],
+      "keyPointsZh": [
+        "\u4fe1\u606f\u6765\u6e90\u5df2\u7eb3\u5165\u6838\u5fc3\u8ffd\u8e2a\u6e05\u5355\uff0c\u9002\u5408\u4f5c\u4e3a\u8fd1\u671f AI \u52a8\u6001\u89c2\u5bdf\u3002"
+      ],
+      "imageUrl": "",
+      "date": "2026-07-07",
+      "sourceName": "Andrew Ng",
+      "publisher": "explainx.ai",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPdXZUQTBKWEhNS3hYVnVsYU1HY0YtRmx2MlJBV3FpaTlFMU1VbHpqRlh3NjNfQThyZU0tTm1zbHItX2JCYW9RV1JlQzBXc0loUk93YUdwSi1ob3ZaWnJBaEM0UjNnSmtLTWpaZmFKMzRoTzBuRkVQTV9CV2x3X0dIQTRlV2JDNE9m?oc=5",
+      "sourceGrade": "B",
+      "category": "\u6838\u5fc3AI\u535a\u4e3b",
+      "contentType": "article",
+      "readingScore": 97,
+      "tags": [
+        "Andrew Ng",
+        "creator"
+      ],
+      "importance": 5,
+      "rawBody": "Claude Code Loops Guide: /goal, /loop, /schedule (2026) explainx.ai",
+      "bodyText": "Claude Code Loops Guide: /goal, /loop, /schedule (2026) explainx.ai",
+      "contentFetched": false,
+      "relatedSources": [
+        {
+          "sourceName": "Andrew Ng",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPdXZUQTBKWEhNS3hYVnVsYU1HY0YtRmx2MlJBV3FpaTlFMU1VbHpqRlh3NjNfQThyZU0tTm1zbHItX2JCYW9RV1JlQzBXc0loUk93YUdwSi1ob3ZaWnJBaEM0UjNnSmtLTWpaZmFKMzRoTzBuRkVQTV9CV2x3X0dIQTRlV2JDNE9m?oc=5",
+          "sourceGrade": "B",
+          "publisher": "explainx.ai"
+        }
+      ],
+      "sourceCount": 1,
+      "aggregatedEvent": false,
+      "qualityScore": 64,
+      "qualityType": "technical_update",
+      "qualityLabelZh": "\u6280\u672f\u66f4\u65b0",
+      "qualitySignals": {
+        "technical_update": 1,
+        "feature_update": 0,
+        "application_method": 1
+      },
+      "lowValueSignals": 0,
+      "titleLowValue": false,
+      "qualityReview": {
+        "score": 64,
+        "tier": "default",
+        "isDefaultVisible": true,
+        "isTopEligible": false,
+        "reasons": [
+          "\u6838\u5fc3\u535a\u4e3b\u89c2\u70b9\uff1a\u4ec5\u4fdd\u7559 AI/LLM/Agent/Prompt/Coding \u76f8\u5173\u5185\u5bb9",
+          "\u547d\u4e2d\u9ad8\u4ef7\u503c\u4fe1\u53f7\uff1aguide / AI / claude",
+          "\u4e3b\u4f53\u660e\u786e\u76f8\u5173\uff1aclaude",
+          "\u9ed8\u8ba4\u4fe1\u606f\u6d41\u4fdd\u7559"
+        ],
+        "penalties": [],
+        "reviewer": "content-experience-v1"
+      },
+      "intelligenceBrief": {
+        "whatHappened": "Claude Code Loops Guide: /goal, /loop, /schedule (2026) Claude Code Loops Guide: /goal, /loop, /schedule (2026) \u6765\u81ea Andrew Ng.",
+        "whyItMatters": "Claude Code Loops Guide: /goal, /loop, /schedule (2026) Claude Code Loops Guide: /goal, /loop, /schedule (2026) \u6765\u81ea Andrew Ng.",
+        "takeaway": "\u5bf9 AI \u7231\u597d\u8005\uff0c\u5efa\u8bae\u628a\u5b83\u653e\u5165\u672c\u5468\u8d8b\u52bf\u89c2\u5bdf\uff0c\u770b\u5b83\u662f\u5426\u4ee3\u8868\u65b0\u7684\u5de5\u5177\u7528\u6cd5\u6216\u6280\u672f\u65b9\u5411\u3002",
+        "audience": "AI \u7231\u597d\u8005\u3001\u7814\u53d1\u5de5\u7a0b\u5e08\u3001LLM \u5b9e\u8df5\u8005",
+        "recommendationReason": "\u4f18\u5148\u9605\u8bfb\uff1a\u6280\u672f\u66f4\u65b0\uff1b\u6765\u81ea\u6838\u5fc3\u8ffd\u8e2a\u6e90\u3002"
+      },
+      "eventId": "claude-code-loops-guide-goal-loop-schedule-2026"
     },
     {
       "title": "Harness Engineering for Self-Improvement",
@@ -9906,7 +9687,7 @@
         }
       ],
       "sourceCount": 1,
-      "aggregatedEvent": true,
+      "aggregatedEvent": false,
       "qualityScore": 82,
       "qualityType": "application_method",
       "qualityLabelZh": "AI\u5e94\u7528\u65b9\u6cd5",
@@ -11394,77 +11175,6 @@
       "eventId": "gpu-biology-adrian-veres-sam-sinai-dyno-therapeutics"
     },
     {
-      "title": "Replit buys open-source coding agent Cline, its largest acquisition",
-      "titleZh": "\u3010Character.AI\u3011Replit buys \u5f00\u6e90 \u7f16\u7a0b \u667a\u80fd\u4f53 Cline, its largest acquisition",
-      "summary": "Replit buys open-source coding agent Cline, its largest acquisition from Character.AI. Useful for deciding whether the original article deserves a deeper read.",
-      "summaryZh": "\u6765\u6e90\uff1aCharacter.AI\u3002\u4e3b\u9898\uff1aCharacter.AI\u3001\u4f01\u4e1a\u5e94\u7528\u3002\u7cfb\u7edf\u5df2\u4ece\u6807\u9898\u3001\u6458\u8981\u548c\u53ef\u6293\u53d6\u6b63\u6587\u4e2d\u8bc6\u522b\u51fa\u4e3b\u9898\uff0c\u5e76\u7eb3\u5165 2026 \u5e74\u81f3\u4eca AI \u60c5\u62a5\u6d41\u3002\u5efa\u8bae\u5173\u6ce8\u5b83\u5bf9\u4ea7\u54c1\u3001\u4f01\u4e1a\u843d\u5730\u6216\u4e2a\u4eba\u5de5\u4f5c\u6d41\u7684\u542f\u53d1\u3002",
-      "keyPoints": [
-        "Replit buys open-source coding agent Cline, its largest acquisition MLQ.ai"
-      ],
-      "keyPointsZh": [
-        "Replit buys \u5f00\u6e90 \u7f16\u7a0b \u667a\u80fd\u4f53 Cline, its largest acquisition MLQ.AI"
-      ],
-      "imageUrl": "",
-      "date": "2026-12-16",
-      "sourceName": "Character.AI",
-      "publisher": "MLQ.ai",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQS3Q2TFZlckN0ZnM4MTE4VTRfc3liQm9lcWRhbUhHNm15RHc0OHUxaUZHOFlHb3UyakhJZlNQU0pQcXlzbXktQ25wMVFZejhyU2NHLWUzY0xWcmhDa3hVOERtVktlaElZY3ctUFFZQWNMaXV1UmxnU2l4MzF6cFlRMG9ObTY5UjI0N01DTjFJTWg?oc=5",
-      "sourceGrade": "B",
-      "category": "\u6838\u5fc3AI\u516c\u53f8\u65b0\u95fb",
-      "contentType": "news",
-      "readingScore": 76,
-      "tags": [
-        "Character.AI",
-        "enterprise"
-      ],
-      "importance": 5,
-      "rawBody": "Replit buys open-source coding agent Cline, its largest acquisition MLQ.ai",
-      "bodyText": "Replit buys open-source coding agent Cline, its largest acquisition MLQ.ai",
-      "contentFetched": false,
-      "relatedSources": [
-        {
-          "sourceName": "Character.AI",
-          "sourceUrl": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQS3Q2TFZlckN0ZnM4MTE4VTRfc3liQm9lcWRhbUhHNm15RHc0OHUxaUZHOFlHb3UyakhJZlNQU0pQcXlzbXktQ25wMVFZejhyU2NHLWUzY0xWcmhDa3hVOERtVktlaElZY3ctUFFZQWNMaXV1UmxnU2l4MzF6cFlRMG9ObTY5UjI0N01DTjFJTWg?oc=5",
-          "sourceGrade": "B",
-          "publisher": "MLQ.ai"
-        }
-      ],
-      "sourceCount": 1,
-      "aggregatedEvent": false,
-      "qualityScore": 48,
-      "qualityType": "technical_update",
-      "qualityLabelZh": "\u6280\u672f\u66f4\u65b0",
-      "qualitySignals": {
-        "technical_update": 2,
-        "feature_update": 0,
-        "application_method": 0
-      },
-      "lowValueSignals": 0,
-      "titleLowValue": false,
-      "qualityReview": {
-        "score": 48,
-        "tier": "archive",
-        "isDefaultVisible": false,
-        "isTopEligible": false,
-        "reasons": [
-          "\u5b98\u65b9\u52a8\u6001\uff1a\u4ec5\u4fdd\u7559\u6a21\u578b\u3001\u4ea7\u54c1\u80fd\u529b\u3001API \u6216\u4f01\u4e1a\u5e94\u7528\u76f8\u5173",
-          "\u547d\u4e2d\u9ad8\u4ef7\u503c\u4fe1\u53f7\uff1a\u667a\u80fd\u4f53 / \u7f16\u7a0b / \u667a\u80fd\u4f53 / AI",
-          "\u4e3b\u4f53\u660e\u786e\u76f8\u5173\uff1a\u667a\u80fd\u4f53",
-          "\u4f4e\u4e8e\u9ed8\u8ba4\u9608\u503c\uff0c\u4ec5\u8fdb\u5165\u5f52\u6863"
-        ],
-        "penalties": [],
-        "reviewer": "content-experience-v1"
-      },
-      "intelligenceBrief": {
-        "whatHappened": "Replit buys \u5f00\u6e90 \u7f16\u7a0b \u667a\u80fd\u4f53 Cline, its largest acquisition Replit buys \u5f00\u6e90 \u7f16\u7a0b \u667a\u80fd\u4f53 Cline, its largest acquisition \u6765\u81ea Character.AI.",
-        "whyItMatters": "Replit buys \u5f00\u6e90 \u7f16\u7a0b \u667a\u80fd\u4f53 Cline, its largest acquisition Replit buys \u5f00\u6e90 \u7f16\u7a0b \u667a\u80fd\u4f53 Cline, its largest acquisition \u6765\u81ea Character.AI.",
-        "takeaway": "\u5bf9\u4f01\u4e1a\u7528\u6237\uff0c\u5efa\u8bae\u5173\u6ce8\u5b83\u662f\u5426\u4f1a\u5e26\u6765\u65b0\u7684 API\u3001\u6a21\u578b\u80fd\u529b\u3001\u96c6\u6210\u65b9\u5f0f\u6216\u6210\u672c\u7ed3\u6784\u53d8\u5316\u3002",
-        "audience": "\u4f01\u4e1a\u51b3\u7b56\u8005\u3001\u4ea7\u54c1\u7ecf\u7406\u3001AI \u5e94\u7528\u56e2\u961f",
-        "recommendationReason": "\u4f18\u5148\u9605\u8bfb\uff1a\u6280\u672f\u66f4\u65b0\uff1b\u6765\u81ea\u6838\u5fc3\u8ffd\u8e2a\u6e90\u3002"
-      },
-      "eventId": "replit-buys-open-source-coding-agent-cline-its-largest-acquisition"
-    },
-    {
       "title": "Salesforce Hands Revenue Cloud Setup to Claude Code, Cursor and Codex",
       "titleZh": "\u3010Cursor\u3011Salesforce Hands Revenue Cloud Setup to Claude Code, Cursor \u4ee5\u53ca Codex",
       "summary": "Salesforce Hands Revenue Cloud Setup to Claude Code, Cursor and Codex from Cursor. Useful for deciding whether the original article deserves a deeper read.",
@@ -11979,77 +11689,6 @@
         "recommendationReason": "\u4f18\u5148\u9605\u8bfb\uff1a\u6280\u672f\u66f4\u65b0\uff1b\u6765\u81ea\u6838\u5fc3\u8ffd\u8e2a\u6e90\u3002"
       },
       "eventId": "is-insurance-answer"
-    },
-    {
-      "title": "SAP AI Agents: Joule Studio case studies",
-      "titleZh": "\u3010Oracle AI\u3011SAP AI \u667a\u80fd\u4f53: Joule Studio case studies",
-      "summary": "SAP AI Agents: Joule Studio case studies from Oracle AI. Useful for deciding whether the original article deserves a deeper read.",
-      "summaryZh": "\u6765\u6e90\uff1aOracle AI\u3002\u4e3b\u9898\uff1aOracle AI\u3001\u4f01\u4e1a\u5e94\u7528\u3002\u7cfb\u7edf\u5df2\u4ece\u6807\u9898\u3001\u6458\u8981\u548c\u53ef\u6293\u53d6\u6b63\u6587\u4e2d\u8bc6\u522b\u51fa\u4e3b\u9898\uff0c\u5e76\u7eb3\u5165 2026 \u5e74\u81f3\u4eca AI \u60c5\u62a5\u6d41\u3002\u5efa\u8bae\u5173\u6ce8\u5b83\u5bf9\u4ea7\u54c1\u3001\u4f01\u4e1a\u843d\u5730\u6216\u4e2a\u4eba\u5de5\u4f5c\u6d41\u7684\u542f\u53d1\u3002",
-      "keyPoints": [
-        "SAP AI Agents: Joule Studio case studies AIMultiple"
-      ],
-      "keyPointsZh": [
-        "SAP AI \u667a\u80fd\u4f53: Joule Studio case studies AIMultiple"
-      ],
-      "imageUrl": "",
-      "date": "2026-12-14",
-      "sourceName": "Oracle AI",
-      "publisher": "AIMultiple",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9RMFhuRWpVam9JdE9mTHZLYlRGUjZ0Q1MyZEQ3eHNEd2FiSTNJZ2k2ckxnX0lwaHhudUh5WDRxSDhmWnRnam1QMzZNUVg?oc=5",
-      "sourceGrade": "B",
-      "category": "\u6838\u5fc3AI\u516c\u53f8\u65b0\u95fb",
-      "contentType": "news",
-      "readingScore": 76,
-      "tags": [
-        "Oracle AI",
-        "enterprise"
-      ],
-      "importance": 5,
-      "rawBody": "SAP AI Agents: Joule Studio case studies AIMultiple",
-      "bodyText": "SAP AI Agents: Joule Studio case studies AIMultiple",
-      "contentFetched": false,
-      "relatedSources": [
-        {
-          "sourceName": "Oracle AI",
-          "sourceUrl": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9RMFhuRWpVam9JdE9mTHZLYlRGUjZ0Q1MyZEQ3eHNEd2FiSTNJZ2k2ckxnX0lwaHhudUh5WDRxSDhmWnRnam1QMzZNUVg?oc=5",
-          "sourceGrade": "B",
-          "publisher": "AIMultiple"
-        }
-      ],
-      "sourceCount": 1,
-      "aggregatedEvent": false,
-      "qualityScore": 48,
-      "qualityType": "technical_update",
-      "qualityLabelZh": "\u6280\u672f\u66f4\u65b0",
-      "qualitySignals": {
-        "technical_update": 2,
-        "feature_update": 0,
-        "application_method": 0
-      },
-      "lowValueSignals": 0,
-      "titleLowValue": false,
-      "qualityReview": {
-        "score": 48,
-        "tier": "archive",
-        "isDefaultVisible": false,
-        "isTopEligible": false,
-        "reasons": [
-          "\u5b98\u65b9\u52a8\u6001\uff1a\u4ec5\u4fdd\u7559\u6a21\u578b\u3001\u4ea7\u54c1\u80fd\u529b\u3001API \u6216\u4f01\u4e1a\u5e94\u7528\u76f8\u5173",
-          "\u547d\u4e2d\u9ad8\u4ef7\u503c\u4fe1\u53f7\uff1a\u667a\u80fd\u4f53 / \u667a\u80fd\u4f53 / \u667a\u80fd\u4f53 / AI",
-          "\u4e3b\u4f53\u660e\u786e\u76f8\u5173\uff1a\u667a\u80fd\u4f53 / \u667a\u80fd\u4f53",
-          "\u4f4e\u4e8e\u9ed8\u8ba4\u9608\u503c\uff0c\u4ec5\u8fdb\u5165\u5f52\u6863"
-        ],
-        "penalties": [],
-        "reviewer": "content-experience-v1"
-      },
-      "intelligenceBrief": {
-        "whatHappened": "SAP AI \u667a\u80fd\u4f53: Joule Studio case studies SAP AI \u667a\u80fd\u4f53: Joule Studio case studies \u6765\u81ea Oracle AI.",
-        "whyItMatters": "SAP AI \u667a\u80fd\u4f53: Joule Studio case studies SAP AI \u667a\u80fd\u4f53: Joule Studio case studies \u6765\u81ea Oracle AI.",
-        "takeaway": "\u5bf9\u4f01\u4e1a\u7528\u6237\uff0c\u5efa\u8bae\u5173\u6ce8\u5b83\u662f\u5426\u4f1a\u5e26\u6765\u65b0\u7684 API\u3001\u6a21\u578b\u80fd\u529b\u3001\u96c6\u6210\u65b9\u5f0f\u6216\u6210\u672c\u7ed3\u6784\u53d8\u5316\u3002",
-        "audience": "\u4f01\u4e1a\u51b3\u7b56\u8005\u3001\u4ea7\u54c1\u7ecf\u7406\u3001AI \u5e94\u7528\u56e2\u961f",
-        "recommendationReason": "\u4f18\u5148\u9605\u8bfb\uff1a\u6280\u672f\u66f4\u65b0\uff1b\u6765\u81ea\u6838\u5fc3\u8ffd\u8e2a\u6e90\u3002"
-      },
-      "eventId": "sap-agents-joule-studio-case-studies"
     },
     {
       "title": "DeepSeek Releases V4.1-Flash-1214 with Computer Use Support",
@@ -13568,6 +13207,77 @@
       "eventId": "adds-video-generation-revamped-image-tools-its-api"
     },
     {
+      "title": "The 20 Best Local LLMs of 2026: A Complete Guide for Enterprises and Power Users",
+      "titleZh": "\u3010Hugging Face\u3011The 20 Best Local LLMs of 2026: A Complete Guide \u9762\u5411 Enterprises \u4ee5\u53ca Power Users",
+      "summary": "The 20 Best Local LLMs of 2026: A Complete Guide for Enterprises and Power Users HackerNoon",
+      "summaryZh": "\u6765\u6e90\uff1aHugging Face\u3002\u4e3b\u9898\uff1aHugging Face\u3001\u4f01\u4e1a\u5e94\u7528\u3002\u7cfb\u7edf\u5df2\u4ece\u6807\u9898\u3001\u6458\u8981\u548c\u53ef\u6293\u53d6\u6b63\u6587\u4e2d\u8bc6\u522b\u51fa\u4e3b\u9898\uff0c\u5e76\u7eb3\u5165 2026 \u5e74\u81f3\u4eca AI \u60c5\u62a5\u6d41\u3002\u5efa\u8bae\u5173\u6ce8\u5b83\u5bf9\u4ea7\u54c1\u3001\u4f01\u4e1a\u843d\u5730\u6216\u4e2a\u4eba\u5de5\u4f5c\u6d41\u7684\u542f\u53d1\u3002",
+      "keyPoints": [
+        "The 20 Best Local LLMs of 2026: A Complete Guide for Enterprises and Power Users HackerNoon"
+      ],
+      "keyPointsZh": [
+        "The 20 Best Local LLMs of 2026: A Complete Guide \u9762\u5411 Enterprises \u4ee5\u53ca Power Users HackerNoon"
+      ],
+      "imageUrl": "",
+      "date": "2026-11-26",
+      "sourceName": "Hugging Face",
+      "publisher": "HackerNoon",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQQWZSbTZHWWtiQ09QQnlwcVBmRzdKOGxCaGY4WV90bkczOG16SVBwVDYzYnBveWlLUW1BTkNfNi15WTF1RHZxLXVXcm9YaTdicG1MYjNLZTZjU2ZDZXVsM3I4cXRHS0JiSWV3eFJEVTB3SUVFX1FfRzFmS0lOOEJEd3JjTm91UUFzUWJYeEF6OXRkWEpJcWR2TURGN3ZVNGZpRklmZw?oc=5",
+      "sourceGrade": "B",
+      "category": "\u6838\u5fc3AI\u516c\u53f8\u65b0\u95fb",
+      "contentType": "news",
+      "readingScore": 76,
+      "tags": [
+        "Hugging Face",
+        "enterprise"
+      ],
+      "importance": 5,
+      "rawBody": "The 20 Best Local LLMs of 2026: A Complete Guide for Enterprises and Power Users HackerNoon",
+      "bodyText": "The 20 Best Local LLMs of 2026: A Complete Guide for Enterprises and Power Users HackerNoon",
+      "contentFetched": false,
+      "relatedSources": [
+        {
+          "sourceName": "Hugging Face",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQQWZSbTZHWWtiQ09QQnlwcVBmRzdKOGxCaGY4WV90bkczOG16SVBwVDYzYnBveWlLUW1BTkNfNi15WTF1RHZxLXVXcm9YaTdicG1MYjNLZTZjU2ZDZXVsM3I4cXRHS0JiSWV3eFJEVTB3SUVFX1FfRzFmS0lOOEJEd3JjTm91UUFzUWJYeEF6OXRkWEpJcWR2TURGN3ZVNGZpRklmZw?oc=5",
+          "sourceGrade": "B",
+          "publisher": "HackerNoon"
+        }
+      ],
+      "sourceCount": 1,
+      "aggregatedEvent": false,
+      "qualityScore": 48,
+      "qualityType": "feature_update",
+      "qualityLabelZh": "\u91cd\u8981\u529f\u80fd\u66f4\u65b0",
+      "qualitySignals": {
+        "technical_update": 0,
+        "feature_update": 1,
+        "application_method": 1
+      },
+      "lowValueSignals": 0,
+      "titleLowValue": false,
+      "qualityReview": {
+        "score": 48,
+        "tier": "archive",
+        "isDefaultVisible": false,
+        "isTopEligible": false,
+        "reasons": [
+          "\u5b98\u65b9\u52a8\u6001\uff1a\u4ec5\u4fdd\u7559\u6a21\u578b\u3001\u4ea7\u54c1\u80fd\u529b\u3001API \u6216\u4f01\u4e1a\u5e94\u7528\u76f8\u5173",
+          "\u547d\u4e2d\u9ad8\u4ef7\u503c\u4fe1\u53f7\uff1aguide / llm / \u4f01\u4e1a\u5e94\u7528 / llm",
+          "\u4e3b\u4f53\u660e\u786e\u76f8\u5173\uff1allm",
+          "\u4f4e\u4e8e\u9ed8\u8ba4\u9608\u503c\uff0c\u4ec5\u8fdb\u5165\u5f52\u6863"
+        ],
+        "penalties": [],
+        "reviewer": "content-experience-v1"
+      },
+      "intelligenceBrief": {
+        "whatHappened": "The 20 Best Local LLMs of 2026: A Complete Guide \u9762\u5411 Enterprises \u4ee5\u53ca Power Users The 20 Best Local LLMs of 2026: A Complete Guide \u9762\u5411 Enterprises \u4ee5\u53ca Power Users HackerNoon The 20 Best Local LLMs of 2026: A Complete Guid",
+        "whyItMatters": "The 20 Best Local LLMs of 2026: A Complete Guide \u9762\u5411 Enterprises \u4ee5\u53ca Power Users The 20 Best Local LLMs of 2026: A Complete Guide \u9762\u5411 Enterprises \u4ee5\u53ca Power Users HackerNoon The 20 Best Local LLMs of 2026: A Complete Guid",
+        "takeaway": "\u5bf9\u4f01\u4e1a\u7528\u6237\uff0c\u5efa\u8bae\u5173\u6ce8\u5b83\u662f\u5426\u4f1a\u5e26\u6765\u65b0\u7684 API\u3001\u6a21\u578b\u80fd\u529b\u3001\u96c6\u6210\u65b9\u5f0f\u6216\u6210\u672c\u7ed3\u6784\u53d8\u5316\u3002",
+        "audience": "\u4f01\u4e1a\u51b3\u7b56\u8005\u3001\u4ea7\u54c1\u7ecf\u7406\u3001AI \u5e94\u7528\u56e2\u961f",
+        "recommendationReason": "\u4f18\u5148\u9605\u8bfb\uff1a\u91cd\u8981\u529f\u80fd\u66f4\u65b0\uff1b\u6765\u81ea\u6838\u5fc3\u8ffd\u8e2a\u6e90\u3002"
+      },
+      "eventId": "20-best-local-llms-2026-complete-guide-enterprises-power-users"
+    },
+    {
       "title": "Hill-climbing Inkling 2 Mini inference on one RTX PRO 6000",
       "titleZh": "\u3010Hugging Face\u3011Hill-climbing Inkling 2 Mini \u63a8\u7406 on one RTX PRO 6000",
       "summary": "Hill-climbing Inkling 2 Mini inference on one RTX PRO 6000 from Hugging Face. Included for AI tracking; open the original article to verify details.",
@@ -13642,77 +13352,6 @@
         "recommendationReason": "\u4f18\u5148\u9605\u8bfb\uff1a\u6280\u672f\u66f4\u65b0\uff1b\u6765\u81ea\u6838\u5fc3\u8ffd\u8e2a\u6e90\u3002"
       },
       "eventId": "hill-climbing-inkling-2-mini-inference-one-rtx-pro-6000"
-    },
-    {
-      "title": "The 20 Best Local LLMs of 2026: A Complete Guide for Enterprises and Power Users",
-      "titleZh": "\u3010Mistral AI\u3011The 20 Best Local LLMs of 2026: A Complete Guide \u9762\u5411 Enterprises \u4ee5\u53ca Power Users",
-      "summary": "The 20 Best Local LLMs of 2026: A Complete Guide for Enterprises and Power Users HackerNoon",
-      "summaryZh": "\u6765\u6e90\uff1aMistral AI\u3002\u4e3b\u9898\uff1aMistral AI\u3001\u4f01\u4e1a\u5e94\u7528\u3002\u7cfb\u7edf\u5df2\u4ece\u6807\u9898\u3001\u6458\u8981\u548c\u53ef\u6293\u53d6\u6b63\u6587\u4e2d\u8bc6\u522b\u51fa\u4e3b\u9898\uff0c\u5e76\u7eb3\u5165 2026 \u5e74\u81f3\u4eca AI \u60c5\u62a5\u6d41\u3002\u5efa\u8bae\u5173\u6ce8\u5b83\u5bf9\u4ea7\u54c1\u3001\u4f01\u4e1a\u843d\u5730\u6216\u4e2a\u4eba\u5de5\u4f5c\u6d41\u7684\u542f\u53d1\u3002",
-      "keyPoints": [
-        "The 20 Best Local LLMs of 2026: A Complete Guide for Enterprises and Power Users HackerNoon"
-      ],
-      "keyPointsZh": [
-        "The 20 Best Local LLMs of 2026: A Complete Guide \u9762\u5411 Enterprises \u4ee5\u53ca Power Users HackerNoon"
-      ],
-      "imageUrl": "",
-      "date": "2026-11-25",
-      "sourceName": "Mistral AI",
-      "publisher": "HackerNoon",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQQWZSbTZHWWtiQ09QQnlwcVBmRzdKOGxCaGY4WV90bkczOG16SVBwVDYzYnBveWlLUW1BTkNfNi15WTF1RHZxLXVXcm9YaTdicG1MYjNLZTZjU2ZDZXVsM3I4cXRHS0JiSWV3eFJEVTB3SUVFX1FfRzFmS0lOOEJEd3JjTm91UUFzUWJYeEF6OXRkWEpJcWR2TURGN3ZVNGZpRklmZw?oc=5",
-      "sourceGrade": "B",
-      "category": "\u6838\u5fc3AI\u516c\u53f8\u65b0\u95fb",
-      "contentType": "news",
-      "readingScore": 76,
-      "tags": [
-        "Mistral AI",
-        "enterprise"
-      ],
-      "importance": 5,
-      "rawBody": "The 20 Best Local LLMs of 2026: A Complete Guide for Enterprises and Power Users HackerNoon",
-      "bodyText": "The 20 Best Local LLMs of 2026: A Complete Guide for Enterprises and Power Users HackerNoon",
-      "contentFetched": false,
-      "relatedSources": [
-        {
-          "sourceName": "Mistral AI",
-          "sourceUrl": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQQWZSbTZHWWtiQ09QQnlwcVBmRzdKOGxCaGY4WV90bkczOG16SVBwVDYzYnBveWlLUW1BTkNfNi15WTF1RHZxLXVXcm9YaTdicG1MYjNLZTZjU2ZDZXVsM3I4cXRHS0JiSWV3eFJEVTB3SUVFX1FfRzFmS0lOOEJEd3JjTm91UUFzUWJYeEF6OXRkWEpJcWR2TURGN3ZVNGZpRklmZw?oc=5",
-          "sourceGrade": "B",
-          "publisher": "HackerNoon"
-        }
-      ],
-      "sourceCount": 1,
-      "aggregatedEvent": true,
-      "qualityScore": 48,
-      "qualityType": "feature_update",
-      "qualityLabelZh": "\u91cd\u8981\u529f\u80fd\u66f4\u65b0",
-      "qualitySignals": {
-        "technical_update": 0,
-        "feature_update": 1,
-        "application_method": 1
-      },
-      "lowValueSignals": 0,
-      "titleLowValue": false,
-      "qualityReview": {
-        "score": 48,
-        "tier": "archive",
-        "isDefaultVisible": false,
-        "isTopEligible": false,
-        "reasons": [
-          "\u5b98\u65b9\u52a8\u6001\uff1a\u4ec5\u4fdd\u7559\u6a21\u578b\u3001\u4ea7\u54c1\u80fd\u529b\u3001API \u6216\u4f01\u4e1a\u5e94\u7528\u76f8\u5173",
-          "\u547d\u4e2d\u9ad8\u4ef7\u503c\u4fe1\u53f7\uff1aguide / llm / \u4f01\u4e1a\u5e94\u7528 / llm",
-          "\u4e3b\u4f53\u660e\u786e\u76f8\u5173\uff1allm",
-          "\u4f4e\u4e8e\u9ed8\u8ba4\u9608\u503c\uff0c\u4ec5\u8fdb\u5165\u5f52\u6863"
-        ],
-        "penalties": [],
-        "reviewer": "content-experience-v1"
-      },
-      "intelligenceBrief": {
-        "whatHappened": "The 20 Best Local LLMs of 2026: A Complete Guide \u9762\u5411 Enterprises \u4ee5\u53ca Power Users The 20 Best Local LLMs of 2026: A Complete Guide \u9762\u5411 Enterprises \u4ee5\u53ca Power Users HackerNoon The 20 Best Local LLMs of 2026: A Complete Guid",
-        "whyItMatters": "The 20 Best Local LLMs of 2026: A Complete Guide \u9762\u5411 Enterprises \u4ee5\u53ca Power Users The 20 Best Local LLMs of 2026: A Complete Guide \u9762\u5411 Enterprises \u4ee5\u53ca Power Users HackerNoon The 20 Best Local LLMs of 2026: A Complete Guid",
-        "takeaway": "\u5bf9\u4f01\u4e1a\u7528\u6237\uff0c\u5efa\u8bae\u5173\u6ce8\u5b83\u662f\u5426\u4f1a\u5e26\u6765\u65b0\u7684 API\u3001\u6a21\u578b\u80fd\u529b\u3001\u96c6\u6210\u65b9\u5f0f\u6216\u6210\u672c\u7ed3\u6784\u53d8\u5316\u3002",
-        "audience": "\u4f01\u4e1a\u51b3\u7b56\u8005\u3001\u4ea7\u54c1\u7ecf\u7406\u3001AI \u5e94\u7528\u56e2\u961f",
-        "recommendationReason": "\u4f18\u5148\u9605\u8bfb\uff1a\u91cd\u8981\u529f\u80fd\u66f4\u65b0\uff1b\u6765\u81ea\u6838\u5fc3\u8ffd\u8e2a\u6e90\u3002"
-      },
-      "eventId": "20-best-local-llms-2026-complete-guide-enterprises-power-users"
     },
     {
       "title": "Introducing harness adapters: adapt your favorite model to your harness to improve performance and cost",
@@ -14614,7 +14253,7 @@
         "Elon Musk Opens Grok Bot to Claude Opus 5.5 \u2014 Free Access Strategy Ignites Battle \u9762\u5411 Super-\u667a\u80fd\u4f53 Entry Points BigGo Finance"
       ],
       "imageUrl": "",
-      "date": "2026-10-08",
+      "date": "2026-10-07",
       "sourceName": "Midjourney",
       "publisher": "BigGo Finance",
       "sourceUrl": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1kbXF6ZjNvcWlBOHlrM1MzT2JiMnVvVDVIMUk0YUJ5eDBGNkJnU0szOWVKMkFJNFNuSzZJZVlfRzQ2b3BQLXBpZG4tMWk2Z2ZSWWl1S1hRM3dfLUlKX3ZNWlpnMTdCMEo2Q1hVOVZxUk04ZjBicVE?oc=5",
@@ -14743,6 +14382,78 @@
         "recommendationReason": "\u4f18\u5148\u9605\u8bfb\uff1a\u6280\u672f\u66f4\u65b0\uff1b\u6765\u81ea\u6838\u5fc3\u8ffd\u8e2a\u6e90\u3002"
       },
       "eventId": "embed-5-what-are-frontier-embedding-models"
+    },
+    {
+      "title": "GitLab and Claude Code: Fast, compliant AI",
+      "titleZh": "\u3010Claude Code\u3011GitLab \u4ee5\u53ca Claude Code: Fast, compliant AI",
+      "summary": "GitLab and Claude Code: Fast, compliant AI from Claude Code. Useful for deciding whether the original article deserves a deeper read.",
+      "summaryZh": "\u6765\u6e90\uff1aClaude Code\u3002\u4e3b\u9898\uff1aClaude Code\u3001\u7f16\u7a0b\u3001\u667a\u80fd\u4f53\u3002\u7cfb\u7edf\u5df2\u4ece\u6807\u9898\u3001\u6458\u8981\u548c\u53ef\u6293\u53d6\u6b63\u6587\u4e2d\u8bc6\u522b\u51fa\u4e3b\u9898\uff0c\u5e76\u7eb3\u5165 2026 \u5e74\u81f3\u4eca AI \u60c5\u62a5\u6d41\u3002\u5efa\u8bae\u5173\u6ce8\u5b83\u5bf9\u4ea7\u54c1\u3001\u4f01\u4e1a\u843d\u5730\u6216\u4e2a\u4eba\u5de5\u4f5c\u6d41\u7684\u542f\u53d1\u3002",
+      "keyPoints": [
+        "GitLab and Claude Code: Fast, compliant AI GitLab"
+      ],
+      "keyPointsZh": [
+        "GitLab \u4ee5\u53ca Claude Code: Fast, compliant AI GitLab"
+      ],
+      "imageUrl": "",
+      "date": "2026-09-29",
+      "sourceName": "Claude Code",
+      "publisher": "GitLab",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1tSW52aUlmZWk0dUR5QkJ6dGJEdndXNVRhZHJCY0FqWDBfbjMyYzF3aUlJN3Y4dmJIanFUbDJoeC11VWlFNjE4ZVV5VjI0ZXlYNHVGWHQxZ1FxeVR6Q1BJOVNWTGxsODV5LWNVb0l6Z0I0WHlqUWJ1VXZZUQ?oc=5",
+      "sourceGrade": "B",
+      "category": "Vibe/Prompt/Agent\u5b9e\u6218",
+      "contentType": "news",
+      "readingScore": 77,
+      "tags": [
+        "Claude Code",
+        "coding",
+        "agent"
+      ],
+      "importance": 4,
+      "rawBody": "GitLab and Claude Code: Fast, compliant AI GitLab",
+      "bodyText": "GitLab and Claude Code: Fast, compliant AI GitLab",
+      "contentFetched": false,
+      "relatedSources": [
+        {
+          "sourceName": "Claude Code",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1tSW52aUlmZWk0dUR5QkJ6dGJEdndXNVRhZHJCY0FqWDBfbjMyYzF3aUlJN3Y4dmJIanFUbDJoeC11VWlFNjE4ZVV5VjI0ZXlYNHVGWHQxZ1FxeVR6Q1BJOVNWTGxsODV5LWNVb0l6Z0I0WHlqUWJ1VXZZUQ?oc=5",
+          "sourceGrade": "B",
+          "publisher": "GitLab"
+        }
+      ],
+      "sourceCount": 1,
+      "aggregatedEvent": false,
+      "qualityScore": 42,
+      "qualityType": "technical_update",
+      "qualityLabelZh": "\u6280\u672f\u66f4\u65b0",
+      "qualitySignals": {
+        "technical_update": 1,
+        "feature_update": 0,
+        "application_method": 0
+      },
+      "lowValueSignals": 0,
+      "titleLowValue": false,
+      "qualityReview": {
+        "score": 42,
+        "tier": "archive",
+        "isDefaultVisible": false,
+        "isTopEligible": false,
+        "reasons": [
+          "\u5b9e\u6218\u65b9\u6cd5\u4f18\u5148\uff1a\u5339\u914d Agent / Prompt / Vibe Coding \u5de5\u4f5c\u6d41\u65b9\u5411",
+          "\u547d\u4e2d\u9ad8\u4ef7\u503c\u4fe1\u53f7\uff1aAI / claude",
+          "\u4e3b\u4f53\u660e\u786e\u76f8\u5173\uff1aclaude",
+          "\u4f4e\u4e8e\u9ed8\u8ba4\u9608\u503c\uff0c\u4ec5\u8fdb\u5165\u5f52\u6863"
+        ],
+        "penalties": [],
+        "reviewer": "content-experience-v1"
+      },
+      "intelligenceBrief": {
+        "whatHappened": "GitLab \u4ee5\u53ca Claude Code: Fast, compliant AI GitLab \u4ee5\u53ca Claude Code: Fast, compliant AI \u6765\u81ea Claude Code.",
+        "whyItMatters": "GitLab \u4ee5\u53ca Claude Code: Fast, compliant AI GitLab \u4ee5\u53ca Claude Code: Fast, compliant AI \u6765\u81ea Claude Code.",
+        "takeaway": "\u5efa\u8bae\u5c06\u5b83\u5f53\u4f5c\u65b9\u6cd5\u8bba\u7d20\u6750\uff1a\u91cd\u70b9\u770b\u5176\u5de5\u4f5c\u6d41\u3001\u63d0\u793a\u8bcd\u3001Agent \u7f16\u6392\u6216\u843d\u5730\u6b65\u9aa4\u662f\u5426\u80fd\u590d\u7528\u3002",
+        "audience": "Prompt / Agent / Vibe Coding \u5b9e\u6218\u7528\u6237",
+        "recommendationReason": "\u4f18\u5148\u9605\u8bfb\uff1a\u6280\u672f\u66f4\u65b0\uff1b\u6765\u81ea\u6838\u5fc3\u8ffd\u8e2a\u6e90\u3002"
+      },
+      "eventId": "claude-code-fast-compliant"
     },
     {
       "title": "The current balance of power in open models",
@@ -15247,9 +14958,9 @@
     },
     {
       "title": "5 Books That Will Deepen Your Understanding of Large Language Models",
-      "titleZh": "\u3010Jay Alammar\u30115 Books That Will Deepen Your Understanding of Large Language \u6a21\u578b",
-      "summary": "5 Books That Will Deepen Your Understanding of Large Language Models from Jay Alammar. Useful for deciding whether the original article deserves a deeper read.",
-      "summaryZh": "\u6765\u6e90\uff1aJay Alammar\u3002\u4e3b\u9898\uff1aJay Alammar\u3001\u535a\u4e3b\u89c2\u70b9\u3002\u7cfb\u7edf\u5df2\u4ece\u6807\u9898\u3001\u6458\u8981\u548c\u53ef\u6293\u53d6\u6b63\u6587\u4e2d\u8bc6\u522b\u51fa\u4e3b\u9898\uff0c\u5e76\u7eb3\u5165 2026 \u5e74\u81f3\u4eca AI \u60c5\u62a5\u6d41\u3002\u5efa\u8bae\u5173\u6ce8\u5b83\u5bf9\u4ea7\u54c1\u3001\u4f01\u4e1a\u843d\u5730\u6216\u4e2a\u4eba\u5de5\u4f5c\u6d41\u7684\u542f\u53d1\u3002",
+      "titleZh": "\u3010Sebastian Raschka\u30115 Books That Will Deepen Your Understanding of Large Language \u6a21\u578b",
+      "summary": "5 Books That Will Deepen Your Understanding of Large Language Models from Sebastian Raschka. Useful for deciding whether the original article deserves a deeper read.",
+      "summaryZh": "\u6765\u6e90\uff1aSebastian Raschka\u3002\u4e3b\u9898\uff1aSebastian Raschka\u3001\u535a\u4e3b\u89c2\u70b9\u3002\u7cfb\u7edf\u5df2\u4ece\u6807\u9898\u3001\u6458\u8981\u548c\u53ef\u6293\u53d6\u6b63\u6587\u4e2d\u8bc6\u522b\u51fa\u4e3b\u9898\uff0c\u5e76\u7eb3\u5165 2026 \u5e74\u81f3\u4eca AI \u60c5\u62a5\u6d41\u3002\u5efa\u8bae\u5173\u6ce8\u5b83\u5bf9\u4ea7\u54c1\u3001\u4f01\u4e1a\u843d\u5730\u6216\u4e2a\u4eba\u5de5\u4f5c\u6d41\u7684\u542f\u53d1\u3002",
       "keyPoints": [
         "5 Books That Will Deepen Your Understanding of Large Language Models KDnuggets"
       ],
@@ -15258,7 +14969,7 @@
       ],
       "imageUrl": "",
       "date": "2026-07-31",
-      "sourceName": "Jay Alammar",
+      "sourceName": "Sebastian Raschka",
       "publisher": "KDnuggets",
       "sourceUrl": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPd0VNczREckE5WlhZS1BmZjQyMlpTVUMtc3NhdThDQTFpdklCVXd5YkJRcEVtdlNTOG5nSzVzanVyaGNQLXBQblBYOUMtWnYtWEZVSWF0bEhYTjVUYWd5TXM3ZUM5MW9wZkdDQ3dJVEI2VlpWZktHaFdOaklOa214TlBtVENnQmNSTGxxdWJsOXZVRUxMaklBcmx3?oc=5",
       "sourceGrade": "B",
@@ -15266,7 +14977,7 @@
       "contentType": "article",
       "readingScore": 86,
       "tags": [
-        "Jay Alammar",
+        "Sebastian Raschka",
         "creator"
       ],
       "importance": 5,
@@ -15275,7 +14986,7 @@
       "contentFetched": false,
       "relatedSources": [
         {
-          "sourceName": "Jay Alammar",
+          "sourceName": "Sebastian Raschka",
           "sourceUrl": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPd0VNczREckE5WlhZS1BmZjQyMlpTVUMtc3NhdThDQTFpdklCVXd5YkJRcEVtdlNTOG5nSzVzanVyaGNQLXBQblBYOUMtWnYtWEZVSWF0bEhYTjVUYWd5TXM3ZUM5MW9wZkdDQ3dJVEI2VlpWZktHaFdOaklOa214TlBtVENnQmNSTGxxdWJsOXZVRUxMaklBcmx3?oc=5",
           "sourceGrade": "B",
           "publisher": "KDnuggets"
@@ -15308,13 +15019,84 @@
         "reviewer": "content-experience-v1"
       },
       "intelligenceBrief": {
-        "whatHappened": "5 Books That Will Deepen Your Understanding of Large Language \u6a21\u578b 5 Books That Will Deepen Your Understanding of Large Language \u6a21\u578b \u6765\u81ea Jay Alammar.",
-        "whyItMatters": "5 Books That Will Deepen Your Understanding of Large Language \u6a21\u578b 5 Books That Will Deepen Your Understanding of Large Language \u6a21\u578b \u6765\u81ea Jay Alammar.",
+        "whatHappened": "5 Books That Will Deepen Your Understanding of Large Language \u6a21\u578b 5 Books That Will Deepen Your Understanding of Large Language \u6a21\u578b \u6765\u81ea Sebastian Raschka.",
+        "whyItMatters": "5 Books That Will Deepen Your Understanding of Large Language \u6a21\u578b 5 Books That Will Deepen Your Understanding of Large Language \u6a21\u578b \u6765\u81ea Sebastian Raschka.",
         "takeaway": "\u5bf9 AI \u7231\u597d\u8005\uff0c\u5efa\u8bae\u628a\u5b83\u653e\u5165\u672c\u5468\u8d8b\u52bf\u89c2\u5bdf\uff0c\u770b\u5b83\u662f\u5426\u4ee3\u8868\u65b0\u7684\u5de5\u5177\u7528\u6cd5\u6216\u6280\u672f\u65b9\u5411\u3002",
         "audience": "AI \u7231\u597d\u8005\u3001\u7814\u53d1\u5de5\u7a0b\u5e08\u3001LLM \u5b9e\u8df5\u8005",
         "recommendationReason": "\u4f18\u5148\u9605\u8bfb\uff1a\u6280\u672f\u66f4\u65b0\uff1b\u6765\u81ea\u6838\u5fc3\u8ffd\u8e2a\u6e90\u3002"
       },
       "eventId": "5-books-that-will-deepen-your-understanding-large-language-models"
+    },
+    {
+      "title": "Agent 365 Enhanced With Granular Controls for AI Agents Running Locally",
+      "titleZh": "\u3010Microsoft AI\u3011\u667a\u80fd\u4f53 365 Enhanced \u7ed3\u5408 Granular Controls \u9762\u5411 AI \u667a\u80fd\u4f53 Running Locally",
+      "summary": "Agent 365 Enhanced With Granular Controls for AI Agents Running Locally Cloud Wars",
+      "summaryZh": "\u6765\u6e90\uff1aMicrosoft AI\u3002\u4e3b\u9898\uff1aMicrosoft AI\u3001\u4f01\u4e1a\u5e94\u7528\u3002\u7cfb\u7edf\u5df2\u4ece\u6807\u9898\u3001\u6458\u8981\u548c\u53ef\u6293\u53d6\u6b63\u6587\u4e2d\u8bc6\u522b\u51fa\u4e3b\u9898\uff0c\u5e76\u7eb3\u5165 2026 \u5e74\u81f3\u4eca AI \u60c5\u62a5\u6d41\u3002\u5efa\u8bae\u5173\u6ce8\u5b83\u5bf9\u4ea7\u54c1\u3001\u4f01\u4e1a\u843d\u5730\u6216\u4e2a\u4eba\u5de5\u4f5c\u6d41\u7684\u542f\u53d1\u3002",
+      "keyPoints": [
+        "Agent 365 Enhanced With Granular Controls for AI Agents Running Locally Cloud Wars"
+      ],
+      "keyPointsZh": [
+        "\u667a\u80fd\u4f53 365 Enhanced \u7ed3\u5408 Granular Controls \u9762\u5411 AI \u667a\u80fd\u4f53 Running Locally Cloud Wars"
+      ],
+      "imageUrl": "",
+      "date": "2026-07-21",
+      "sourceName": "Microsoft AI",
+      "publisher": "Cloud Wars",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQQS12NWF0cXc3WjNuZV95bGR6Qk5TaE1SR3ozbi12bWhXN3pla19LdS1NVW4xa0pGTlQ4U2pjQmN0QW9pMlhXQWtOT2NYc1liRHJmaWloQmV2aUp1Wnd4cURNZlVLakk5S0dxV2pyTGJIRm9WZVM5OXRUQV96X2xMWkpFSHF6V0RIV3ExQ2xkMXVZVllkUFhvbllyVjFiZWY1MTR4SXBhbERMNmlsVU85djV3?oc=5",
+      "sourceGrade": "B",
+      "category": "\u6838\u5fc3AI\u516c\u53f8\u65b0\u95fb",
+      "contentType": "news",
+      "readingScore": 76,
+      "tags": [
+        "Microsoft AI",
+        "enterprise"
+      ],
+      "importance": 5,
+      "rawBody": "Agent 365 Enhanced With Granular Controls for AI Agents Running Locally Cloud Wars",
+      "bodyText": "Agent 365 Enhanced With Granular Controls for AI Agents Running Locally Cloud Wars",
+      "contentFetched": false,
+      "relatedSources": [
+        {
+          "sourceName": "Microsoft AI",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQQS12NWF0cXc3WjNuZV95bGR6Qk5TaE1SR3ozbi12bWhXN3pla19LdS1NVW4xa0pGTlQ4U2pjQmN0QW9pMlhXQWtOT2NYc1liRHJmaWloQmV2aUp1Wnd4cURNZlVLakk5S0dxV2pyTGJIRm9WZVM5OXRUQV96X2xMWkpFSHF6V0RIV3ExQ2xkMXVZVllkUFhvbllyVjFiZWY1MTR4SXBhbERMNmlsVU85djV3?oc=5",
+          "sourceGrade": "B",
+          "publisher": "Cloud Wars"
+        }
+      ],
+      "sourceCount": 1,
+      "aggregatedEvent": false,
+      "qualityScore": 48,
+      "qualityType": "technical_update",
+      "qualityLabelZh": "\u6280\u672f\u66f4\u65b0",
+      "qualitySignals": {
+        "technical_update": 2,
+        "feature_update": 0,
+        "application_method": 0
+      },
+      "lowValueSignals": 0,
+      "titleLowValue": false,
+      "qualityReview": {
+        "score": 48,
+        "tier": "archive",
+        "isDefaultVisible": false,
+        "isTopEligible": false,
+        "reasons": [
+          "\u5b98\u65b9\u52a8\u6001\uff1a\u4ec5\u4fdd\u7559\u6a21\u578b\u3001\u4ea7\u54c1\u80fd\u529b\u3001API \u6216\u4f01\u4e1a\u5e94\u7528\u76f8\u5173",
+          "\u547d\u4e2d\u9ad8\u4ef7\u503c\u4fe1\u53f7\uff1a\u667a\u80fd\u4f53 / \u667a\u80fd\u4f53 / \u667a\u80fd\u4f53 / AI",
+          "\u4e3b\u4f53\u660e\u786e\u76f8\u5173\uff1a\u667a\u80fd\u4f53 / \u667a\u80fd\u4f53",
+          "\u4f4e\u4e8e\u9ed8\u8ba4\u9608\u503c\uff0c\u4ec5\u8fdb\u5165\u5f52\u6863"
+        ],
+        "penalties": [],
+        "reviewer": "content-experience-v1"
+      },
+      "intelligenceBrief": {
+        "whatHappened": "\u667a\u80fd\u4f53 365 Enhanced \u7ed3\u5408 Granular Controls \u9762\u5411 AI \u667a\u80fd\u4f53 Running Locally \u667a\u80fd\u4f53 365 Enhanced \u7ed3\u5408 Granular Controls \u9762\u5411 AI \u667a\u80fd\u4f53 Running Locally Cloud Wars \u667a\u80fd\u4f53 365 Enhanced \u7ed3\u5408 Granular Controls \u9762\u5411 AI \u667a\u80fd\u4f53 Running L",
+        "whyItMatters": "\u667a\u80fd\u4f53 365 Enhanced \u7ed3\u5408 Granular Controls \u9762\u5411 AI \u667a\u80fd\u4f53 Running Locally \u667a\u80fd\u4f53 365 Enhanced \u7ed3\u5408 Granular Controls \u9762\u5411 AI \u667a\u80fd\u4f53 Running Locally Cloud Wars \u667a\u80fd\u4f53 365 Enhanced \u7ed3\u5408 Granular Controls \u9762\u5411 AI \u667a\u80fd\u4f53 Running L",
+        "takeaway": "\u5bf9\u4f01\u4e1a\u7528\u6237\uff0c\u5efa\u8bae\u5173\u6ce8\u5b83\u662f\u5426\u4f1a\u5e26\u6765\u65b0\u7684 API\u3001\u6a21\u578b\u80fd\u529b\u3001\u96c6\u6210\u65b9\u5f0f\u6216\u6210\u672c\u7ed3\u6784\u53d8\u5316\u3002",
+        "audience": "\u4f01\u4e1a\u51b3\u7b56\u8005\u3001\u4ea7\u54c1\u7ecf\u7406\u3001AI \u5e94\u7528\u56e2\u961f",
+        "recommendationReason": "\u4f18\u5148\u9605\u8bfb\uff1a\u6280\u672f\u66f4\u65b0\uff1b\u6765\u81ea\u6838\u5fc3\u8ffd\u8e2a\u6e90\u3002"
+      },
+      "eventId": "agent-365-enhanced-granular-controls-agents-running-locally"
     },
     {
       "title": "Graphs vs. Loops: The Agentic AI Orchestration Debate, Explained",
@@ -15529,6 +15311,77 @@
       "eventId": "meta-steps-up-enterprise-ambitions-muse-spark-launch"
     },
     {
+      "title": "What's New in Oracle AI Agent Memory: Custom Extraction, Hybrid Search, and More Control",
+      "titleZh": "\u3010Oracle AI\u3011What's New in Oracle AI \u667a\u80fd\u4f53 Memory: Custom Extraction, Hybrid \u641c\u7d22, \u4ee5\u53ca More Control",
+      "summary": "What's New in Oracle AI Agent Memory: Custom Extraction, Hybrid Search, and More Control Oracle Blogs",
+      "summaryZh": "\u6765\u6e90\uff1aOracle AI\u3002\u4e3b\u9898\uff1aOracle AI\u3001\u4f01\u4e1a\u5e94\u7528\u3002\u7cfb\u7edf\u5df2\u4ece\u6807\u9898\u3001\u6458\u8981\u548c\u53ef\u6293\u53d6\u6b63\u6587\u4e2d\u8bc6\u522b\u51fa\u4e3b\u9898\uff0c\u5e76\u7eb3\u5165 2026 \u5e74\u81f3\u4eca AI \u60c5\u62a5\u6d41\u3002\u5efa\u8bae\u5173\u6ce8\u5b83\u5bf9\u4ea7\u54c1\u3001\u4f01\u4e1a\u843d\u5730\u6216\u4e2a\u4eba\u5de5\u4f5c\u6d41\u7684\u542f\u53d1\u3002",
+      "keyPoints": [
+        "What's New in Oracle AI Agent Memory: Custom Extraction, Hybrid Search, and More Control Oracle Blogs"
+      ],
+      "keyPointsZh": [
+        "What's New in Oracle AI \u667a\u80fd\u4f53 Memory: Custom Extraction, Hybrid \u641c\u7d22, \u4ee5\u53ca More Control Oracle Blogs"
+      ],
+      "imageUrl": "",
+      "date": "2026-07-07",
+      "sourceName": "Oracle AI",
+      "publisher": "Oracle Blogs",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOcWVPc3RvQ2piUi03SlYtdXJ4UTBqTDJtWUpOaEs3NDZCNG5VWWFVU0hzcHhjcXVndHFZcHV0Qnc4bndkYl9sOThzVEZjTWpxODJDYy1NUTNKdXJsSUNWV0syWE0zVjdHNHYxUnF0Y3hvcFlyNDZLNUxEbWk3T0JfUThORTZOdTdmMi1YVENSNVBKQUxYSHpERjBpRTZaUHAybk84bElpa0w0N1RyS0x3M2tWN29xdUs5YTllag?oc=5",
+      "sourceGrade": "B",
+      "category": "\u6838\u5fc3AI\u516c\u53f8\u65b0\u95fb",
+      "contentType": "news",
+      "readingScore": 76,
+      "tags": [
+        "Oracle AI",
+        "enterprise"
+      ],
+      "importance": 5,
+      "rawBody": "What's New in Oracle AI Agent Memory: Custom Extraction, Hybrid Search, and More Control Oracle Blogs",
+      "bodyText": "What's New in Oracle AI Agent Memory: Custom Extraction, Hybrid Search, and More Control Oracle Blogs",
+      "contentFetched": false,
+      "relatedSources": [
+        {
+          "sourceName": "Oracle AI",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOcWVPc3RvQ2piUi03SlYtdXJ4UTBqTDJtWUpOaEs3NDZCNG5VWWFVU0hzcHhjcXVndHFZcHV0Qnc4bndkYl9sOThzVEZjTWpxODJDYy1NUTNKdXJsSUNWV0syWE0zVjdHNHYxUnF0Y3hvcFlyNDZLNUxEbWk3T0JfUThORTZOdTdmMi1YVENSNVBKQUxYSHpERjBpRTZaUHAybk84bElpa0w0N1RyS0x3M2tWN29xdUs5YTllag?oc=5",
+          "sourceGrade": "B",
+          "publisher": "Oracle Blogs"
+        }
+      ],
+      "sourceCount": 1,
+      "aggregatedEvent": false,
+      "qualityScore": 48,
+      "qualityType": "technical_update",
+      "qualityLabelZh": "\u6280\u672f\u66f4\u65b0",
+      "qualitySignals": {
+        "technical_update": 2,
+        "feature_update": 0,
+        "application_method": 0
+      },
+      "lowValueSignals": 0,
+      "titleLowValue": false,
+      "qualityReview": {
+        "score": 48,
+        "tier": "archive",
+        "isDefaultVisible": false,
+        "isTopEligible": false,
+        "reasons": [
+          "\u5b98\u65b9\u52a8\u6001\uff1a\u4ec5\u4fdd\u7559\u6a21\u578b\u3001\u4ea7\u54c1\u80fd\u529b\u3001API \u6216\u4f01\u4e1a\u5e94\u7528\u76f8\u5173",
+          "\u547d\u4e2d\u9ad8\u4ef7\u503c\u4fe1\u53f7\uff1a\u667a\u80fd\u4f53 / \u667a\u80fd\u4f53 / AI / \u667a\u80fd\u4f53",
+          "\u4e3b\u4f53\u660e\u786e\u76f8\u5173\uff1a\u667a\u80fd\u4f53",
+          "\u4f4e\u4e8e\u9ed8\u8ba4\u9608\u503c\uff0c\u4ec5\u8fdb\u5165\u5f52\u6863"
+        ],
+        "penalties": [],
+        "reviewer": "content-experience-v1"
+      },
+      "intelligenceBrief": {
+        "whatHappened": "What's New in Oracle AI \u667a\u80fd\u4f53 Memory: Custom Extraction, Hybrid \u641c\u7d22, \u4ee5\u53ca More Control What's New in Oracle AI \u667a\u80fd\u4f53 Memory: Custom Extraction, Hybrid \u641c\u7d22, \u4ee5\u53ca More Control Oracle Blogs What's New in Oracle AI \u667a\u80fd\u4f53",
+        "whyItMatters": "What's New in Oracle AI \u667a\u80fd\u4f53 Memory: Custom Extraction, Hybrid \u641c\u7d22, \u4ee5\u53ca More Control What's New in Oracle AI \u667a\u80fd\u4f53 Memory: Custom Extraction, Hybrid \u641c\u7d22, \u4ee5\u53ca More Control Oracle Blogs What's New in Oracle AI \u667a\u80fd\u4f53",
+        "takeaway": "\u5bf9\u4f01\u4e1a\u7528\u6237\uff0c\u5efa\u8bae\u5173\u6ce8\u5b83\u662f\u5426\u4f1a\u5e26\u6765\u65b0\u7684 API\u3001\u6a21\u578b\u80fd\u529b\u3001\u96c6\u6210\u65b9\u5f0f\u6216\u6210\u672c\u7ed3\u6784\u53d8\u5316\u3002",
+        "audience": "\u4f01\u4e1a\u51b3\u7b56\u8005\u3001\u4ea7\u54c1\u7ecf\u7406\u3001AI \u5e94\u7528\u56e2\u961f",
+        "recommendationReason": "\u4f18\u5148\u9605\u8bfb\uff1a\u6280\u672f\u66f4\u65b0\uff1b\u6765\u81ea\u6838\u5fc3\u8ffd\u8e2a\u6e90\u3002"
+      },
+      "eventId": "what-s-new-agent-memory-custom-extraction-hybrid-search-more-control"
+    },
+    {
       "title": "What is LangChain? A guide to the LLM framework",
       "titleZh": "\u3010Harrison Chase\u3011What is LangChain? A guide to the LLM framework",
       "summary": "What is LangChain? A guide to the LLM framework from Harrison Chase. Useful for deciding whether the original article deserves a deeper read.",
@@ -15668,6 +15521,148 @@
         "recommendationReason": "\u4f18\u5148\u9605\u8bfb\uff1a\u91cd\u8981\u529f\u80fd\u66f4\u65b0\uff1b\u6765\u81ea\u6838\u5fc3\u8ffd\u8e2a\u6e90\u3002"
       },
       "eventId": "mistral-launches-ocr-4-turning-document-extraction-into-full-enterprise-play"
+    },
+    {
+      "title": "Stop hand-tuning kernels: How Neuron Agentic Development accelerates AWS Trainium optimizations",
+      "titleZh": "\u3010The Neuron\u3011Stop hand-tuning kernels: How Neuron Agentic Development accelerates AWS Trainium optimizations",
+      "summary": "Stop hand-tuning kernels: How Neuron Agentic Development accelerates AWS Trainium optimizations Amazon Web Services (AWS)",
+      "summaryZh": "\u6765\u6e90\uff1aThe Neuron\u3002\u4e3b\u9898\uff1aThe Neuron\u3001\u535a\u4e3b\u89c2\u70b9\u3002\u7cfb\u7edf\u5df2\u4ece\u6807\u9898\u3001\u6458\u8981\u548c\u53ef\u6293\u53d6\u6b63\u6587\u4e2d\u8bc6\u522b\u51fa\u4e3b\u9898\uff0c\u5e76\u7eb3\u5165 2026 \u5e74\u81f3\u4eca AI \u60c5\u62a5\u6d41\u3002\u5efa\u8bae\u5173\u6ce8\u5b83\u5bf9\u4ea7\u54c1\u3001\u4f01\u4e1a\u843d\u5730\u6216\u4e2a\u4eba\u5de5\u4f5c\u6d41\u7684\u542f\u53d1\u3002",
+      "keyPoints": [
+        "Stop hand-tuning kernels: How Neuron Agentic Development accelerates AWS Trainium optimizations Amazon Web Services (AWS)"
+      ],
+      "keyPointsZh": [
+        "\u4fe1\u606f\u6765\u6e90\u5df2\u7eb3\u5165\u6838\u5fc3\u8ffd\u8e2a\u6e05\u5355\uff0c\u9002\u5408\u4f5c\u4e3a\u8fd1\u671f AI \u52a8\u6001\u89c2\u5bdf\u3002"
+      ],
+      "imageUrl": "",
+      "date": "2026-06-10",
+      "sourceName": "The Neuron",
+      "publisher": "Amazon Web Services (AWS)",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQTmkxSDF0WVo5MFNkZXppNlJqYTM4V2EzT3ptdnVRenRPZDdIb2JueXBOZnJ3UkhLaXdjeW9RRmpBMW93WHU1bjQ1LU5qcDQ3MHBKYnBnekhUMm9fN2UxS01iWFRHRURhdWxRd3BXM0dYMy1xRVBwenVkbkFOeFZlRHRXUkt0TnJKYWhmRzJZVFc3cVhERElOclQ4eFY5czg0X3QtZmUzcWZsUUlIUHFqb0k1SXlKZzlHQVlQaFJYbzY1amlScUpQRV9YX1NfU2J6XzF5cHpxUHM?oc=5",
+      "sourceGrade": "B",
+      "category": "\u6838\u5fc3AI\u535a\u4e3b",
+      "contentType": "article",
+      "readingScore": 91,
+      "tags": [
+        "The Neuron",
+        "creator"
+      ],
+      "importance": 5,
+      "rawBody": "Stop hand-tuning kernels: How Neuron Agentic Development accelerates AWS Trainium optimizations Amazon Web Services (AWS)",
+      "bodyText": "Stop hand-tuning kernels: How Neuron Agentic Development accelerates AWS Trainium optimizations Amazon Web Services (AWS)",
+      "contentFetched": false,
+      "relatedSources": [
+        {
+          "sourceName": "The Neuron",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQTmkxSDF0WVo5MFNkZXppNlJqYTM4V2EzT3ptdnVRenRPZDdIb2JueXBOZnJ3UkhLaXdjeW9RRmpBMW93WHU1bjQ1LU5qcDQ3MHBKYnBnekhUMm9fN2UxS01iWFRHRURhdWxRd3BXM0dYMy1xRVBwenVkbkFOeFZlRHRXUkt0TnJKYWhmRzJZVFc3cVhERElOclQ4eFY5czg0X3QtZmUzcWZsUUlIUHFqb0k1SXlKZzlHQVlQaFJYbzY1amlScUpQRV9YX1NfU2J6XzF5cHpxUHM?oc=5",
+          "sourceGrade": "B",
+          "publisher": "Amazon Web Services (AWS)"
+        }
+      ],
+      "sourceCount": 1,
+      "aggregatedEvent": false,
+      "qualityScore": 46,
+      "qualityType": "technical_update",
+      "qualityLabelZh": "\u6280\u672f\u66f4\u65b0",
+      "qualitySignals": {
+        "technical_update": 1,
+        "feature_update": 0,
+        "application_method": 0
+      },
+      "lowValueSignals": 0,
+      "titleLowValue": false,
+      "qualityReview": {
+        "score": 46,
+        "tier": "archive",
+        "isDefaultVisible": false,
+        "isTopEligible": false,
+        "reasons": [
+          "\u6838\u5fc3\u535a\u4e3b\u89c2\u70b9\uff1a\u4ec5\u4fdd\u7559 AI/LLM/Agent/Prompt/Coding \u76f8\u5173\u5185\u5bb9",
+          "\u547d\u4e2d\u9ad8\u4ef7\u503c\u4fe1\u53f7\uff1a\u667a\u80fd\u4f53 / \u667a\u80fd\u4f53 / AI / \u667a\u80fd\u4f53",
+          "\u4e3b\u4f53\u660e\u786e\u76f8\u5173\uff1a\u667a\u80fd\u4f53",
+          "\u4f4e\u4e8e\u9ed8\u8ba4\u9608\u503c\uff0c\u4ec5\u8fdb\u5165\u5f52\u6863"
+        ],
+        "penalties": [],
+        "reviewer": "content-experience-v1"
+      },
+      "intelligenceBrief": {
+        "whatHappened": "Stop hand-tuning kernels: How Neuron Agentic Development accelerates AWS Trainium optimizations Stop hand-tuning kernels: How Neuron Agentic Development accelerates AWS Trainium optimizations Amazon Web Services (AWS) St",
+        "whyItMatters": "Stop hand-tuning kernels: How Neuron Agentic Development accelerates AWS Trainium optimizations Stop hand-tuning kernels: How Neuron Agentic Development accelerates AWS Trainium optimizations Amazon Web Services (AWS) St",
+        "takeaway": "\u5bf9 AI \u7231\u597d\u8005\uff0c\u5efa\u8bae\u628a\u5b83\u653e\u5165\u672c\u5468\u8d8b\u52bf\u89c2\u5bdf\uff0c\u770b\u5b83\u662f\u5426\u4ee3\u8868\u65b0\u7684\u5de5\u5177\u7528\u6cd5\u6216\u6280\u672f\u65b9\u5411\u3002",
+        "audience": "AI \u7231\u597d\u8005\u3001\u7814\u53d1\u5de5\u7a0b\u5e08\u3001LLM \u5b9e\u8df5\u8005",
+        "recommendationReason": "\u4f18\u5148\u9605\u8bfb\uff1a\u6280\u672f\u66f4\u65b0\uff1b\u6765\u81ea\u6838\u5fc3\u8ffd\u8e2a\u6e90\u3002"
+      },
+      "eventId": "stop-hand-tuning-kernels-how-neuron-agentic-development-accelerates-aws-trainium"
+    },
+    {
+      "title": "Build 2026: Microsoft Makes Windows an Agent Platform for AI Developers",
+      "titleZh": "\u3010Microsoft AI\u3011Build 2026: Microsoft Makes Windows an \u667a\u80fd\u4f53 Platform \u9762\u5411 AI Developers",
+      "summary": "Build 2026: Microsoft Makes Windows an Agent Platform for AI Developers Windows Forum",
+      "summaryZh": "\u6765\u6e90\uff1aMicrosoft AI\u3002\u4e3b\u9898\uff1aMicrosoft AI\u3001\u4f01\u4e1a\u5e94\u7528\u3002\u7cfb\u7edf\u5df2\u4ece\u6807\u9898\u3001\u6458\u8981\u548c\u53ef\u6293\u53d6\u6b63\u6587\u4e2d\u8bc6\u522b\u51fa\u4e3b\u9898\uff0c\u5e76\u7eb3\u5165 2026 \u5e74\u81f3\u4eca AI \u60c5\u62a5\u6d41\u3002\u5efa\u8bae\u5173\u6ce8\u5b83\u5bf9\u4ea7\u54c1\u3001\u4f01\u4e1a\u843d\u5730\u6216\u4e2a\u4eba\u5de5\u4f5c\u6d41\u7684\u542f\u53d1\u3002",
+      "keyPoints": [
+        "Build 2026: Microsoft Makes Windows an Agent Platform for AI Developers Windows Forum"
+      ],
+      "keyPointsZh": [
+        "Build 2026: Microsoft Makes Windows an \u667a\u80fd\u4f53 Platform \u9762\u5411 AI Developers Windows Forum"
+      ],
+      "imageUrl": "",
+      "date": "2026-05-28",
+      "sourceName": "Microsoft AI",
+      "publisher": "Windows Forum",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNaFV2b3lqaHZzZno0YXZYMnl6WFUtY1VuT2w4NkdMaFFrdG1xS3RiLWRCbW1mTzJBVzRVaHozd2xjQWNnOE1mbzFRbzBfSnlPQ0JxbkQtajk1R1hXUW16NEZUd09OaFZ3cUpkcHpFLWtTdmw1a3ZyX2J1cXVWQWNsZHBUbzZ0dnk1Y2M2cDVqalo2bUJnMzdkLUZtQWdiQ3RnV3ZZalYwZldseWV1?oc=5",
+      "sourceGrade": "B",
+      "category": "\u6838\u5fc3AI\u516c\u53f8\u65b0\u95fb",
+      "contentType": "news",
+      "readingScore": 76,
+      "tags": [
+        "Microsoft AI",
+        "enterprise"
+      ],
+      "importance": 5,
+      "rawBody": "Build 2026: Microsoft Makes Windows an Agent Platform for AI Developers Windows Forum",
+      "bodyText": "Build 2026: Microsoft Makes Windows an Agent Platform for AI Developers Windows Forum",
+      "contentFetched": false,
+      "relatedSources": [
+        {
+          "sourceName": "Microsoft AI",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNaFV2b3lqaHZzZno0YXZYMnl6WFUtY1VuT2w4NkdMaFFrdG1xS3RiLWRCbW1mTzJBVzRVaHozd2xjQWNnOE1mbzFRbzBfSnlPQ0JxbkQtajk1R1hXUW16NEZUd09OaFZ3cUpkcHpFLWtTdmw1a3ZyX2J1cXVWQWNsZHBUbzZ0dnk1Y2M2cDVqalo2bUJnMzdkLUZtQWdiQ3RnV3ZZalYwZldseWV1?oc=5",
+          "sourceGrade": "B",
+          "publisher": "Windows Forum"
+        }
+      ],
+      "sourceCount": 1,
+      "aggregatedEvent": false,
+      "qualityScore": 48,
+      "qualityType": "technical_update",
+      "qualityLabelZh": "\u6280\u672f\u66f4\u65b0",
+      "qualitySignals": {
+        "technical_update": 1,
+        "feature_update": 0,
+        "application_method": 1
+      },
+      "lowValueSignals": 0,
+      "titleLowValue": false,
+      "qualityReview": {
+        "score": 48,
+        "tier": "archive",
+        "isDefaultVisible": false,
+        "isTopEligible": false,
+        "reasons": [
+          "\u5b98\u65b9\u52a8\u6001\uff1a\u4ec5\u4fdd\u7559\u6a21\u578b\u3001\u4ea7\u54c1\u80fd\u529b\u3001API \u6216\u4f01\u4e1a\u5e94\u7528\u76f8\u5173",
+          "\u547d\u4e2d\u9ad8\u4ef7\u503c\u4fe1\u53f7\uff1a\u667a\u80fd\u4f53 / \u667a\u80fd\u4f53 / AI / \u667a\u80fd\u4f53",
+          "\u4e3b\u4f53\u660e\u786e\u76f8\u5173\uff1a\u667a\u80fd\u4f53",
+          "\u4f4e\u4e8e\u9ed8\u8ba4\u9608\u503c\uff0c\u4ec5\u8fdb\u5165\u5f52\u6863"
+        ],
+        "penalties": [],
+        "reviewer": "content-experience-v1"
+      },
+      "intelligenceBrief": {
+        "whatHappened": "Build 2026: Microsoft Makes Windows an \u667a\u80fd\u4f53 Platform \u9762\u5411 AI Developers Build 2026: Microsoft Makes Windows an \u667a\u80fd\u4f53 Platform \u9762\u5411 AI Developers Windows Forum Build 2026: Microsoft Makes Windows an \u667a\u80fd\u4f53 Platform \u9762\u5411 AI D",
+        "whyItMatters": "Build 2026: Microsoft Makes Windows an \u667a\u80fd\u4f53 Platform \u9762\u5411 AI Developers Build 2026: Microsoft Makes Windows an \u667a\u80fd\u4f53 Platform \u9762\u5411 AI Developers Windows Forum Build 2026: Microsoft Makes Windows an \u667a\u80fd\u4f53 Platform \u9762\u5411 AI D",
+        "takeaway": "\u5bf9\u4f01\u4e1a\u7528\u6237\uff0c\u5efa\u8bae\u5173\u6ce8\u5b83\u662f\u5426\u4f1a\u5e26\u6765\u65b0\u7684 API\u3001\u6a21\u578b\u80fd\u529b\u3001\u96c6\u6210\u65b9\u5f0f\u6216\u6210\u672c\u7ed3\u6784\u53d8\u5316\u3002",
+        "audience": "\u4f01\u4e1a\u51b3\u7b56\u8005\u3001\u4ea7\u54c1\u7ecf\u7406\u3001AI \u5e94\u7528\u56e2\u961f",
+        "recommendationReason": "\u4f18\u5148\u9605\u8bfb\uff1a\u6280\u672f\u66f4\u65b0\uff1b\u6765\u81ea\u6838\u5fc3\u8ffd\u8e2a\u6e90\u3002"
+      },
+      "eventId": "build-2026-microsoft-makes-windows-agent-platform-developers"
     },
     {
       "title": "Stability AI launches new audio models that can generate 6-minute music tracks",
@@ -16023,77 +16018,6 @@
         "recommendationReason": "\u4f18\u5148\u9605\u8bfb\uff1a\u6280\u672f\u66f4\u65b0\uff1b\u6765\u81ea\u6838\u5fc3\u8ffd\u8e2a\u6e90\u3002"
       },
       "eventId": "agent-bricks-governed-enterprise-agent-platform"
-    },
-    {
-      "title": "What\u2019s new in Copilot Studio: Updates to multi-agent systems | Microsoft Copilot Blog",
-      "titleZh": "\u3010xAI\u3011What\u2019s new in Copilot Studio: Updates to multi-\u667a\u80fd\u4f53 systems | Microsoft Copilot Blog",
-      "summary": "What\u2019s new in Copilot Studio: Updates to multi-agent systems | Microsoft Copilot Blog Microsoft",
-      "summaryZh": "\u6765\u6e90\uff1axAI\u3002\u4e3b\u9898\uff1axAI\u3001\u4f01\u4e1a\u5e94\u7528\u3002\u7cfb\u7edf\u5df2\u4ece\u6807\u9898\u3001\u6458\u8981\u548c\u53ef\u6293\u53d6\u6b63\u6587\u4e2d\u8bc6\u522b\u51fa\u4e3b\u9898\uff0c\u5e76\u7eb3\u5165 2026 \u5e74\u81f3\u4eca AI \u60c5\u62a5\u6d41\u3002\u5efa\u8bae\u5173\u6ce8\u5b83\u5bf9\u4ea7\u54c1\u3001\u4f01\u4e1a\u843d\u5730\u6216\u4e2a\u4eba\u5de5\u4f5c\u6d41\u7684\u542f\u53d1\u3002",
-      "keyPoints": [
-        "What\u2019s new in Copilot Studio: Updates to multi-agent systems | Microsoft Copilot Blog Microsoft"
-      ],
-      "keyPointsZh": [
-        "What\u2019s new in Copilot Studio: Updates to multi-\u667a\u80fd\u4f53 systems | Microsoft Copilot Blog Microsoft"
-      ],
-      "imageUrl": "",
-      "date": "2026-04-01",
-      "sourceName": "xAI",
-      "publisher": "Microsoft",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNWHFyeS1fUHFwTWM0SUhpbDFKcVVjYTRHanZuU1ZHYWllSGc1VHBqUkd2NWxmZk1EUHJKb3I0aUkwc01lenVrZ0dXMzF3R3U4OVpneTZGQkhaOEE4bXU2RzhqUk9hZzQyQmVkZXdLdkV1MTJFekE1aW04VVREYVkzQXJLTlYwQmZRNjVWMzhXYnBmNFhMSGxqVUx0VXk0em9EV0hodGtHdXJTVHJxcE4yT2I2Y1lWSnVTVTZTWnlzaEpSNTYwSHdxekw1aTRmYlhIMTY3MDNLdDg2Q3pMSmE2M1I4M0xrM0Vx?oc=5",
-      "sourceGrade": "B",
-      "category": "\u6838\u5fc3AI\u516c\u53f8\u65b0\u95fb",
-      "contentType": "news",
-      "readingScore": 76,
-      "tags": [
-        "xAI",
-        "enterprise"
-      ],
-      "importance": 5,
-      "rawBody": "What\u2019s new in Copilot Studio: Updates to multi-agent systems | Microsoft Copilot Blog Microsoft",
-      "bodyText": "What\u2019s new in Copilot Studio: Updates to multi-agent systems | Microsoft Copilot Blog Microsoft",
-      "contentFetched": false,
-      "relatedSources": [
-        {
-          "sourceName": "xAI",
-          "sourceUrl": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNWHFyeS1fUHFwTWM0SUhpbDFKcVVjYTRHanZuU1ZHYWllSGc1VHBqUkd2NWxmZk1EUHJKb3I0aUkwc01lenVrZ0dXMzF3R3U4OVpneTZGQkhaOEE4bXU2RzhqUk9hZzQyQmVkZXdLdkV1MTJFekE1aW04VVREYVkzQXJLTlYwQmZRNjVWMzhXYnBmNFhMSGxqVUx0VXk0em9EV0hodGtHdXJTVHJxcE4yT2I2Y1lWSnVTVTZTWnlzaEpSNTYwSHdxekw1aTRmYlhIMTY3MDNLdDg2Q3pMSmE2M1I4M0xrM0Vx?oc=5",
-          "sourceGrade": "B",
-          "publisher": "Microsoft"
-        }
-      ],
-      "sourceCount": 1,
-      "aggregatedEvent": false,
-      "qualityScore": 48,
-      "qualityType": "technical_update",
-      "qualityLabelZh": "\u6280\u672f\u66f4\u65b0",
-      "qualitySignals": {
-        "technical_update": 1,
-        "feature_update": 1,
-        "application_method": 0
-      },
-      "lowValueSignals": 0,
-      "titleLowValue": false,
-      "qualityReview": {
-        "score": 48,
-        "tier": "archive",
-        "isDefaultVisible": false,
-        "isTopEligible": false,
-        "reasons": [
-          "\u5b98\u65b9\u52a8\u6001\uff1a\u4ec5\u4fdd\u7559\u6a21\u578b\u3001\u4ea7\u54c1\u80fd\u529b\u3001API \u6216\u4f01\u4e1a\u5e94\u7528\u76f8\u5173",
-          "\u547d\u4e2d\u9ad8\u4ef7\u503c\u4fe1\u53f7\uff1a\u667a\u80fd\u4f53 / \u667a\u80fd\u4f53 / \u667a\u80fd\u4f53",
-          "\u4e3b\u4f53\u660e\u786e\u76f8\u5173\uff1a\u667a\u80fd\u4f53",
-          "\u4f4e\u4e8e\u9ed8\u8ba4\u9608\u503c\uff0c\u4ec5\u8fdb\u5165\u5f52\u6863"
-        ],
-        "penalties": [],
-        "reviewer": "content-experience-v1"
-      },
-      "intelligenceBrief": {
-        "whatHappened": "What\u2019s new in Copilot Studio: Updates to multi-\u667a\u80fd\u4f53 systems | Microsoft Copilot Blog What\u2019s new in Copilot Studio: Updates to multi-\u667a\u80fd\u4f53 systems | Microsoft Copilot Blog Microsoft What\u2019s new in Copilot Studio: Updates ",
-        "whyItMatters": "What\u2019s new in Copilot Studio: Updates to multi-\u667a\u80fd\u4f53 systems | Microsoft Copilot Blog What\u2019s new in Copilot Studio: Updates to multi-\u667a\u80fd\u4f53 systems | Microsoft Copilot Blog Microsoft What\u2019s new in Copilot Studio: Updates ",
-        "takeaway": "\u5bf9\u4f01\u4e1a\u7528\u6237\uff0c\u5efa\u8bae\u5173\u6ce8\u5b83\u662f\u5426\u4f1a\u5e26\u6765\u65b0\u7684 API\u3001\u6a21\u578b\u80fd\u529b\u3001\u96c6\u6210\u65b9\u5f0f\u6216\u6210\u672c\u7ed3\u6784\u53d8\u5316\u3002",
-        "audience": "\u4f01\u4e1a\u51b3\u7b56\u8005\u3001\u4ea7\u54c1\u7ecf\u7406\u3001AI \u5e94\u7528\u56e2\u961f",
-        "recommendationReason": "\u4f18\u5148\u9605\u8bfb\uff1a\u6280\u672f\u66f4\u65b0\uff1b\u6765\u81ea\u6838\u5fc3\u8ffd\u8e2a\u6e90\u3002"
-      },
-      "eventId": "what-s-new-copilot-studio-updates-multi-agent-systems-copilot-blog"
     },
     {
       "title": "monday.com Welcomes AI Agents to Its Platform, Marking a Shift in How Work Gets Done - monday.com",
@@ -16452,13 +16376,13 @@
       "eventId": "rubin-platform-open-models-autonomous-driving-presents-blueprint-future-at-ces"
     }
   ],
-  "allItemsCount": 196,
+  "allItemsCount": 195,
   "digestArchive": {
-    "date": "2026-12-20",
-    "path": "data/digests/2026-12-20.md",
-    "itemCount": 121,
+    "date": "2026-12-21",
+    "path": "data/digests/2026-12-21.md",
+    "itemCount": 118,
     "topStoryCount": 10,
-    "generatedAt": "2026-12-20T17:05:16.735854+00:00",
+    "generatedAt": "2026-12-21T04:57:36.281142+00:00",
     "latestPath": "data/digests/latest.md"
   }
 }
