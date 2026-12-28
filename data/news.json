@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T05:43:48.470055+00:00",
+  "updatedAt": "2026-12-28T22:13:26.838506+00:00",
   "yearStart": "2026-01-01",
   "coverageWindow": "YTD",
   "qualityPolicy": {
@@ -54,14 +54,14 @@
     "dedupeStrategy": "same-date normalized event title; related sources are merged into one event card",
     "topStoryCount": 10,
     "defaultVisibleCount": 128,
-    "archiveCount": 62
+    "archiveCount": 58
   },
   "sourceHealth": {
     "total": 71,
     "ok": 43,
     "empty": 26,
     "failed": 2,
-    "fallback": 32,
+    "fallback": 33,
     "curated": 2
   },
   "sourceHealthDetails": [
@@ -258,9 +258,9 @@
       "status": "ok",
       "statusLabelZh": "\u6b63\u5e38",
       "rssItems": 0,
-      "googleItems": 3,
+      "googleItems": 2,
       "curatedItems": 0,
-      "totalItems": 3,
+      "totalItems": 2,
       "rss": ""
     },
     {
@@ -313,9 +313,9 @@
       "status": "ok",
       "statusLabelZh": "\u6b63\u5e38",
       "rssItems": 0,
-      "googleItems": 3,
+      "googleItems": 2,
       "curatedItems": 0,
-      "totalItems": 3,
+      "totalItems": 2,
       "rss": ""
     },
     {
@@ -346,9 +346,9 @@
       "status": "failed: HTTP Error 403: Forbidden",
       "statusLabelZh": "\u5931\u8d25",
       "rssItems": 0,
-      "googleItems": 0,
+      "googleItems": 1,
       "curatedItems": 0,
-      "totalItems": 0,
+      "totalItems": 1,
       "rss": "https://blogs.microsoft.com/ai/feed/"
     },
     {
@@ -368,9 +368,9 @@
       "status": "ok",
       "statusLabelZh": "\u6b63\u5e38",
       "rssItems": 0,
-      "googleItems": 4,
+      "googleItems": 3,
       "curatedItems": 0,
-      "totalItems": 4,
+      "totalItems": 3,
       "rss": ""
     },
     {
@@ -643,9 +643,9 @@
       "status": "ok",
       "statusLabelZh": "\u6b63\u5e38",
       "rssItems": 0,
-      "googleItems": 1,
+      "googleItems": 2,
       "curatedItems": 0,
-      "totalItems": 1,
+      "totalItems": 2,
       "rss": ""
     },
     {
@@ -753,9 +753,9 @@
       "status": "ok",
       "statusLabelZh": "\u6b63\u5e38",
       "rssItems": 0,
-      "googleItems": 3,
+      "googleItems": 2,
       "curatedItems": 0,
-      "totalItems": 3,
+      "totalItems": 2,
       "rss": ""
     },
     {
@@ -869,7 +869,7 @@
     "Microsoft AI": {
       "rss": "https://blogs.microsoft.com/ai/feed/",
       "rssItems": 0,
-      "googleItems": 0,
+      "googleItems": 1,
       "status": "failed: HTTP Error 403: Forbidden"
     },
     "Andrej Karpathy": {
@@ -923,7 +923,7 @@
     "Anthropic": {
       "rss": "",
       "rssItems": 0,
-      "googleItems": 3,
+      "googleItems": 2,
       "status": "ok"
     },
     "Google DeepMind": {
@@ -959,7 +959,7 @@
     "Mistral AI": {
       "rss": "",
       "rssItems": 0,
-      "googleItems": 4,
+      "googleItems": 3,
       "status": "ok"
     },
     "Cohere": {
@@ -1031,7 +1031,7 @@
     "DeepSeek": {
       "rss": "",
       "rssItems": 0,
-      "googleItems": 3,
+      "googleItems": 2,
       "status": "ok"
     },
     "\u963f\u91cc\u4e91\u901a\u4e49": {
@@ -1097,7 +1097,7 @@
     "Sam Altman": {
       "rss": "",
       "rssItems": 0,
-      "googleItems": 3,
+      "googleItems": 2,
       "status": "ok"
     },
     "Dario Amodei": {
@@ -1109,7 +1109,7 @@
     "Ethan Mollick": {
       "rss": "",
       "rssItems": 0,
-      "googleItems": 1,
+      "googleItems": 2,
       "status": "ok"
     },
     "swyx": {
@@ -1281,19 +1281,19 @@
     "windowDays": 7,
     "startDate": "2026-12-22",
     "endDate": "2026-12-28",
-    "itemCount": 25,
+    "itemCount": 27,
     "companies": [
       {
         "name": "OpenAI",
-        "count": 8
+        "count": 7
       },
       {
         "name": "Anthropic",
-        "count": 5
+        "count": 4
       },
       {
         "name": "xAI",
-        "count": 1
+        "count": 2
       }
     ],
     "models": [
@@ -1313,7 +1313,7 @@
     "topics": [
       {
         "name": "Agent",
-        "count": 23
+        "count": 24
       },
       {
         "name": "Vibe Coding",
@@ -1325,11 +1325,15 @@
       },
       {
         "name": "\u4f01\u4e1a\u5e94\u7528",
-        "count": 2
+        "count": 3
       },
       {
         "name": "\u591a\u6a21\u6001",
-        "count": 2
+        "count": 3
+      },
+      {
+        "name": "Prompt",
+        "count": 1
       }
     ],
     "qualityTypes": [
@@ -1339,7 +1343,11 @@
       },
       {
         "name": "\u91cd\u8981\u529f\u80fd\u66f4\u65b0",
-        "count": 2
+        "count": 3
+      },
+      {
+        "name": "AI\u5e94\u7528\u65b9\u6cd5",
+        "count": 1
       }
     ]
   },
@@ -3147,78 +3155,6 @@
       "eventId": "coding-assistant-market-share-2026-who-really-leads"
     },
     {
-      "title": "Best of 2026: SpaceXAI\u2019s Grok 4.5 Undercuts Anthropic and OpenAI on Coding Agent Pricing",
-      "titleZh": "\u3010Cursor\u3011Best of 2026: SpaceXAI\u2019s Grok 4.5 Undercuts Anthropic \u4ee5\u53ca OpenAI on \u7f16\u7a0b \u667a\u80fd\u4f53 Pricing",
-      "summary": "Best of 2026: SpaceXAI\u2019s Grok 4.5 Undercuts Anthropic and OpenAI on Coding Agent Pricing DevOps.com",
-      "summaryZh": "\u6765\u6e90\uff1aCursor\u3002\u4e3b\u9898\uff1aCursor\u3001\u7f16\u7a0b\u3001\u667a\u80fd\u4f53\u3002\u7cfb\u7edf\u5df2\u4ece\u6807\u9898\u3001\u6458\u8981\u548c\u53ef\u6293\u53d6\u6b63\u6587\u4e2d\u8bc6\u522b\u51fa\u4e3b\u9898\uff0c\u5e76\u7eb3\u5165 2026 \u5e74\u81f3\u4eca AI \u60c5\u62a5\u6d41\u3002\u5efa\u8bae\u5173\u6ce8\u5b83\u5bf9\u4ea7\u54c1\u3001\u4f01\u4e1a\u843d\u5730\u6216\u4e2a\u4eba\u5de5\u4f5c\u6d41\u7684\u542f\u53d1\u3002",
-      "keyPoints": [
-        "Best of 2026: SpaceXAI\u2019s Grok 4.5 Undercuts Anthropic and OpenAI on Coding Agent Pricing DevOps.com"
-      ],
-      "keyPointsZh": [
-        "Best of 2026: SpaceXAI\u2019s Grok 4.5 Undercuts Anthropic \u4ee5\u53ca OpenAI on \u7f16\u7a0b \u667a\u80fd\u4f53 Pricing DevOps.com"
-      ],
-      "imageUrl": "",
-      "date": "2026-12-27",
-      "sourceName": "Cursor",
-      "publisher": "DevOps.com",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNcFBYZEZhQW11bUNtTlVUbUowRVFrSUdjYkFhX2huNVRxOUI0YnMybXVza0RVMlc2ZWZPZTFFcnFrWXFUWXdKcFVZYURWdHhOZ3dlTjN6Wl9hVDN0UWJyX2wwR3RxZFY1bUE0MW5lbHFiOFlucE9CNDV1YUo4bDdUQi16ZW11ODVZdFZIUmFkeGJ2Um14cUFNbXVXM3h2OUpXeHFnbGhrZTE?oc=5",
-      "sourceGrade": "B",
-      "category": "Vibe/Prompt/Agent\u5b9e\u6218",
-      "contentType": "news",
-      "readingScore": 88,
-      "tags": [
-        "Cursor",
-        "coding",
-        "agent"
-      ],
-      "importance": 4,
-      "rawBody": "Best of 2026: SpaceXAI\u2019s Grok 4.5 Undercuts Anthropic and OpenAI on Coding Agent Pricing DevOps.com",
-      "bodyText": "Best of 2026: SpaceXAI\u2019s Grok 4.5 Undercuts Anthropic and OpenAI on Coding Agent Pricing DevOps.com",
-      "contentFetched": false,
-      "relatedSources": [
-        {
-          "sourceName": "Cursor",
-          "sourceUrl": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNcFBYZEZhQW11bUNtTlVUbUowRVFrSUdjYkFhX2huNVRxOUI0YnMybXVza0RVMlc2ZWZPZTFFcnFrWXFUWXdKcFVZYURWdHhOZ3dlTjN6Wl9hVDN0UWJyX2wwR3RxZFY1bUE0MW5lbHFiOFlucE9CNDV1YUo4bDdUQi16ZW11ODVZdFZIUmFkeGJ2Um14cUFNbXVXM3h2OUpXeHFnbGhrZTE?oc=5",
-          "sourceGrade": "B",
-          "publisher": "DevOps.com"
-        }
-      ],
-      "sourceCount": 1,
-      "aggregatedEvent": false,
-      "qualityScore": 72,
-      "qualityType": "technical_update",
-      "qualityLabelZh": "\u6280\u672f\u66f4\u65b0",
-      "qualitySignals": {
-        "technical_update": 2,
-        "feature_update": 0,
-        "application_method": 0
-      },
-      "lowValueSignals": 0,
-      "titleLowValue": false,
-      "qualityReview": {
-        "score": 72,
-        "tier": "default",
-        "isDefaultVisible": true,
-        "isTopEligible": false,
-        "reasons": [
-          "\u5b9e\u6218\u65b9\u6cd5\u4f18\u5148\uff1a\u5339\u914d Agent / Prompt / Vibe Coding \u5de5\u4f5c\u6d41\u65b9\u5411",
-          "\u547d\u4e2d\u9ad8\u4ef7\u503c\u4fe1\u53f7\uff1a\u667a\u80fd\u4f53 / \u7f16\u7a0b / \u667a\u80fd\u4f53 / AI",
-          "\u4e3b\u4f53\u660e\u786e\u76f8\u5173\uff1agrok / \u667a\u80fd\u4f53 / openai",
-          "\u9ed8\u8ba4\u4fe1\u606f\u6d41\u4fdd\u7559"
-        ],
-        "penalties": [],
-        "reviewer": "content-experience-v1"
-      },
-      "intelligenceBrief": {
-        "whatHappened": "Best of 2026: SpaceXAI\u2019s Grok 4.5 Undercuts Anthropic \u4ee5\u53ca OpenAI on \u7f16\u7a0b \u667a\u80fd\u4f53 Pricing Best of 2026: SpaceXAI\u2019s Grok 4.5 Undercuts Anthropic \u4ee5\u53ca OpenAI on \u7f16\u7a0b \u667a\u80fd\u4f53 Pricing DevOps.com Best of 2026: SpaceXAI\u2019s Grok 4",
-        "whyItMatters": "Best of 2026: SpaceXAI\u2019s Grok 4.5 Undercuts Anthropic \u4ee5\u53ca OpenAI on \u7f16\u7a0b \u667a\u80fd\u4f53 Pricing Best of 2026: SpaceXAI\u2019s Grok 4.5 Undercuts Anthropic \u4ee5\u53ca OpenAI on \u7f16\u7a0b \u667a\u80fd\u4f53 Pricing DevOps.com Best of 2026: SpaceXAI\u2019s Grok 4",
-        "takeaway": "\u5efa\u8bae\u5c06\u5b83\u5f53\u4f5c\u65b9\u6cd5\u8bba\u7d20\u6750\uff1a\u91cd\u70b9\u770b\u5176\u5de5\u4f5c\u6d41\u3001\u63d0\u793a\u8bcd\u3001Agent \u7f16\u6392\u6216\u843d\u5730\u6b65\u9aa4\u662f\u5426\u80fd\u590d\u7528\u3002",
-        "audience": "Prompt / Agent / Vibe Coding \u5b9e\u6218\u7528\u6237",
-        "recommendationReason": "\u4f18\u5148\u9605\u8bfb\uff1a\u6280\u672f\u66f4\u65b0\uff1b\u6765\u81ea\u6838\u5fc3\u8ffd\u8e2a\u6e90\u3002"
-      },
-      "eventId": "best-2026-spacexai-s-grok-4-5-undercuts-anthropic-openai-coding-agent-pricing"
-    },
-    {
       "title": "Do AI Models Know When They\u2019re Cheating? \u2014 Daniel Balsam, Goodfire CTO",
       "titleZh": "\u3010Latent.Space\u3011Do AI \u6a21\u578b Know When They\u2019re Cheating? \u2014 Daniel Balsam, Goodfire CTO",
       "summary": "Watch the annotated video on YouTube for the replay chart, the Mountain Car demo and the attention experiment. \u201cModels actually know when they\u2019re cheating.\u201d \u2014 Daniel Balsam A coding agent recognizes a b...",
@@ -3291,6 +3227,78 @@
         "recommendationReason": "\u4f18\u5148\u9605\u8bfb\uff1a\u6280\u672f\u66f4\u65b0\uff1b\u6765\u81ea\u6838\u5fc3\u8ffd\u8e2a\u6e90\u3002"
       },
       "eventId": "do-models-know-when-they-re-cheating-daniel-balsam-goodfire-cto"
+    },
+    {
+      "title": "Epic Opens Fortnite\u2019s UEFN Editor to Outside AI Assistants",
+      "titleZh": "\u3010Cursor\u3011Epic Opens Fortnite\u2019s UEFN Editor to Outside AI Assistants",
+      "summary": "Epic Opens Fortnite\u2019s UEFN Editor to Outside AI Assistants from Cursor. Useful for deciding whether the original article deserves a deeper read.",
+      "summaryZh": "\u6765\u6e90\uff1aCursor\u3002\u4e3b\u9898\uff1aCursor\u3001\u7f16\u7a0b\u3001\u667a\u80fd\u4f53\u3002\u7cfb\u7edf\u5df2\u4ece\u6807\u9898\u3001\u6458\u8981\u548c\u53ef\u6293\u53d6\u6b63\u6587\u4e2d\u8bc6\u522b\u51fa\u4e3b\u9898\uff0c\u5e76\u7eb3\u5165 2026 \u5e74\u81f3\u4eca AI \u60c5\u62a5\u6d41\u3002\u5efa\u8bae\u5173\u6ce8\u5b83\u5bf9\u4ea7\u54c1\u3001\u4f01\u4e1a\u843d\u5730\u6216\u4e2a\u4eba\u5de5\u4f5c\u6d41\u7684\u542f\u53d1\u3002",
+      "keyPoints": [
+        "Epic Opens Fortnite\u2019s UEFN Editor to Outside AI Assistants GamesHub"
+      ],
+      "keyPointsZh": [
+        "\u4fe1\u606f\u6765\u6e90\u5df2\u7eb3\u5165\u6838\u5fc3\u8ffd\u8e2a\u6e05\u5355\uff0c\u9002\u5408\u4f5c\u4e3a\u8fd1\u671f AI \u52a8\u6001\u89c2\u5bdf\u3002"
+      ],
+      "imageUrl": "",
+      "date": "2026-12-26",
+      "sourceName": "Cursor",
+      "publisher": "GamesHub",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNQTB5U0JqZmxpQ2p6Y05QV2tFY0t2MWszRmNUQktIWnkyNmZzOWJ2Wnd4Z3VNNDk3bHdtODcwbm1SSHBqRGNYaHBvdFFBNWlfbkNXOUlVS044bnd0UzRqY1QzTUZEMFJQMHk3clgyaWx0NzRReVEzVEdDU216cmhEbmNTN2FDc282YXBXTzFOcGo?oc=5",
+      "sourceGrade": "B",
+      "category": "Vibe/Prompt/Agent\u5b9e\u6218",
+      "contentType": "news",
+      "readingScore": 84,
+      "tags": [
+        "Cursor",
+        "coding",
+        "agent"
+      ],
+      "importance": 4,
+      "rawBody": "Epic Opens Fortnite\u2019s UEFN Editor to Outside AI Assistants GamesHub",
+      "bodyText": "Epic Opens Fortnite\u2019s UEFN Editor to Outside AI Assistants GamesHub",
+      "contentFetched": false,
+      "relatedSources": [
+        {
+          "sourceName": "Cursor",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNQTB5U0JqZmxpQ2p6Y05QV2tFY0t2MWszRmNUQktIWnkyNmZzOWJ2Wnd4Z3VNNDk3bHdtODcwbm1SSHBqRGNYaHBvdFFBNWlfbkNXOUlVS044bnd0UzRqY1QzTUZEMFJQMHk3clgyaWx0NzRReVEzVEdDU216cmhEbmNTN2FDc282YXBXTzFOcGo?oc=5",
+          "sourceGrade": "B",
+          "publisher": "GamesHub"
+        }
+      ],
+      "sourceCount": 1,
+      "aggregatedEvent": false,
+      "qualityScore": 60,
+      "qualityType": "feature_update",
+      "qualityLabelZh": "\u91cd\u8981\u529f\u80fd\u66f4\u65b0",
+      "qualitySignals": {
+        "technical_update": 0,
+        "feature_update": 2,
+        "application_method": 0
+      },
+      "lowValueSignals": 0,
+      "titleLowValue": false,
+      "qualityReview": {
+        "score": 60,
+        "tier": "default",
+        "isDefaultVisible": true,
+        "isTopEligible": false,
+        "reasons": [
+          "\u5b9e\u6218\u65b9\u6cd5\u4f18\u5148\uff1a\u5339\u914d Agent / Prompt / Vibe Coding \u5de5\u4f5c\u6d41\u65b9\u5411",
+          "\u547d\u4e2d\u9ad8\u4ef7\u503c\u4fe1\u53f7\uff1aAI / cursor",
+          "\u4e3b\u4f53\u660e\u786e\u76f8\u5173\uff1acursor",
+          "\u9ed8\u8ba4\u4fe1\u606f\u6d41\u4fdd\u7559"
+        ],
+        "penalties": [],
+        "reviewer": "content-experience-v1"
+      },
+      "intelligenceBrief": {
+        "whatHappened": "Epic Opens Fortnite\u2019s UEFN Editor to Outside AI Assistants Epic Opens Fortnite\u2019s UEFN Editor to Outside AI Assistants \u6765\u81ea Cursor.",
+        "whyItMatters": "Epic Opens Fortnite\u2019s UEFN Editor to Outside AI Assistants Epic Opens Fortnite\u2019s UEFN Editor to Outside AI Assistants \u6765\u81ea Cursor.",
+        "takeaway": "\u5efa\u8bae\u5c06\u5b83\u5f53\u4f5c\u65b9\u6cd5\u8bba\u7d20\u6750\uff1a\u91cd\u70b9\u770b\u5176\u5de5\u4f5c\u6d41\u3001\u63d0\u793a\u8bcd\u3001Agent \u7f16\u6392\u6216\u843d\u5730\u6b65\u9aa4\u662f\u5426\u80fd\u590d\u7528\u3002",
+        "audience": "Prompt / Agent / Vibe Coding \u5b9e\u6218\u7528\u6237",
+        "recommendationReason": "\u4f18\u5148\u9605\u8bfb\uff1a\u91cd\u8981\u529f\u80fd\u66f4\u65b0\uff1b\u6765\u81ea\u6838\u5fc3\u8ffd\u8e2a\u6e90\u3002"
+      },
+      "eventId": "epic-opens-fortnite-s-uefn-editor-outside-assistants"
     },
     {
       "title": "[AINews] Agent Oversight at OpenAI (EIM-1), Anthropic and Thinking Machines",
@@ -3652,6 +3660,78 @@
         "recommendationReason": "\u4f18\u5148\u9605\u8bfb\uff1a\u6280\u672f\u66f4\u65b0\uff1b\u6765\u81ea\u6838\u5fc3\u8ffd\u8e2a\u6e90\u3002"
       },
       "eventId": "sonnet-another-machine"
+    },
+    {
+      "title": "Vibe Coding Security: You Can't Revert a Leaked Key",
+      "titleZh": "\u3010Vibe Coding\u3011Vibe \u7f16\u7a0b Security: You Can't Revert a Leaked Key",
+      "summary": "Vibe Coding Security: You Can't Revert a Leaked Key from Vibe Coding. Useful for deciding whether the original article deserves a deeper read.",
+      "summaryZh": "\u6765\u6e90\uff1aVibe Coding\u3002\u4e3b\u9898\uff1aVibe Coding\u3001\u63d0\u793a\u8bcd\u3001\u667a\u80fd\u4f53\u3002\u7cfb\u7edf\u5df2\u4ece\u6807\u9898\u3001\u6458\u8981\u548c\u53ef\u6293\u53d6\u6b63\u6587\u4e2d\u8bc6\u522b\u51fa\u4e3b\u9898\uff0c\u5e76\u7eb3\u5165 2026 \u5e74\u81f3\u4eca AI \u60c5\u62a5\u6d41\u3002\u5efa\u8bae\u5173\u6ce8\u5b83\u5bf9\u4ea7\u54c1\u3001\u4f01\u4e1a\u843d\u5730\u6216\u4e2a\u4eba\u5de5\u4f5c\u6d41\u7684\u542f\u53d1\u3002",
+      "keyPoints": [
+        "Vibe Coding Security: You Can't Revert a Leaked Key GitGuardian Blog"
+      ],
+      "keyPointsZh": [
+        "Vibe \u7f16\u7a0b Security: You Can't Revert a Leaked Key GitGuardian Blog"
+      ],
+      "imageUrl": "",
+      "date": "2026-12-22",
+      "sourceName": "Vibe Coding",
+      "publisher": "GitGuardian Blog",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBYVTZjNWl2ajdwTjBjeTJzVWQzanZPMEZkaGpjbXZZVFlSR01iaXZQSjRRV2s0ZFE1ZkR2NmlKOXFmc25lTzIwdHZHM3RadE93di1pa0xaaGZnY0hrYWxV?oc=5",
+      "sourceGrade": "B",
+      "category": "Vibe/Prompt/Agent\u5b9e\u6218",
+      "contentType": "news",
+      "readingScore": 100,
+      "tags": [
+        "vibecoding",
+        "prompt",
+        "agent"
+      ],
+      "importance": 5,
+      "rawBody": "Vibe Coding Security: You Can't Revert a Leaked Key GitGuardian Blog",
+      "bodyText": "Vibe Coding Security: You Can't Revert a Leaked Key GitGuardian Blog",
+      "contentFetched": false,
+      "relatedSources": [
+        {
+          "sourceName": "Vibe Coding",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBYVTZjNWl2ajdwTjBjeTJzVWQzanZPMEZkaGpjbXZZVFlSR01iaXZQSjRRV2s0ZFE1ZkR2NmlKOXFmc25lTzIwdHZHM3RadE93di1pa0xaaGZnY0hrYWxV?oc=5",
+          "sourceGrade": "B",
+          "publisher": "GitGuardian Blog"
+        }
+      ],
+      "sourceCount": 1,
+      "aggregatedEvent": false,
+      "qualityScore": 72,
+      "qualityType": "technical_update",
+      "qualityLabelZh": "\u6280\u672f\u66f4\u65b0",
+      "qualitySignals": {
+        "technical_update": 1,
+        "feature_update": 0,
+        "application_method": 1
+      },
+      "lowValueSignals": 0,
+      "titleLowValue": false,
+      "qualityReview": {
+        "score": 72,
+        "tier": "default",
+        "isDefaultVisible": true,
+        "isTopEligible": false,
+        "reasons": [
+          "\u5b9e\u6218\u65b9\u6cd5\u4f18\u5148\uff1a\u5339\u914d Agent / Prompt / Vibe Coding \u5de5\u4f5c\u6d41\u65b9\u5411",
+          "\u547d\u4e2d\u9ad8\u4ef7\u503c\u4fe1\u53f7\uff1avibe coding / \u7f16\u7a0b / vibe coding",
+          "\u4e3b\u4f53\u660e\u786e\u76f8\u5173\uff1avibe coding",
+          "\u9ed8\u8ba4\u4fe1\u606f\u6d41\u4fdd\u7559"
+        ],
+        "penalties": [],
+        "reviewer": "content-experience-v1"
+      },
+      "intelligenceBrief": {
+        "whatHappened": "Vibe \u7f16\u7a0b Security: You Can't Revert a Leaked Key Vibe \u7f16\u7a0b Security: You Can't Revert a Leaked Key \u6765\u81ea Vibe \u7f16\u7a0b.",
+        "whyItMatters": "Vibe \u7f16\u7a0b Security: You Can't Revert a Leaked Key Vibe \u7f16\u7a0b Security: You Can't Revert a Leaked Key \u6765\u81ea Vibe \u7f16\u7a0b.",
+        "takeaway": "\u5efa\u8bae\u5c06\u5b83\u5f53\u4f5c\u65b9\u6cd5\u8bba\u7d20\u6750\uff1a\u91cd\u70b9\u770b\u5176\u5de5\u4f5c\u6d41\u3001\u63d0\u793a\u8bcd\u3001Agent \u7f16\u6392\u6216\u843d\u5730\u6b65\u9aa4\u662f\u5426\u80fd\u590d\u7528\u3002",
+        "audience": "Prompt / Agent / Vibe Coding \u5b9e\u6218\u7528\u6237",
+        "recommendationReason": "\u4f18\u5148\u9605\u8bfb\uff1a\u6280\u672f\u66f4\u65b0\uff1b\u6765\u81ea\u6838\u5fc3\u8ffd\u8e2a\u6e90\u3002"
+      },
+      "eventId": "security-you-can-t-revert-leaked-key"
     },
     {
       "title": "How Y Combinator Reinvented Itself for AI | Jared Friedman, Y Combinator",
@@ -4826,19 +4906,19 @@
     {
       "title": "Signal House Launches SMS Plugin for Cursor and Grok Build AI Coding Agents",
       "titleZh": "\u3010Cursor\u3011Signal House Launches SMS Plugin \u9762\u5411 Cursor \u4ee5\u53ca Grok Build AI \u7f16\u7a0b \u667a\u80fd\u4f53",
-      "summary": "Signal House Launches SMS Plugin for Cursor and Grok Build AI Coding Agents Courier & Press",
+      "summary": "Signal House Launches SMS Plugin for Cursor and Grok Build AI Coding Agents Detroit Free Press",
       "summaryZh": "\u6765\u6e90\uff1aCursor\u3002\u4e3b\u9898\uff1aCursor\u3001\u7f16\u7a0b\u3001\u667a\u80fd\u4f53\u3002\u7cfb\u7edf\u5df2\u4ece\u6807\u9898\u3001\u6458\u8981\u548c\u53ef\u6293\u53d6\u6b63\u6587\u4e2d\u8bc6\u522b\u51fa\u4e3b\u9898\uff0c\u5e76\u7eb3\u5165 2026 \u5e74\u81f3\u4eca AI \u60c5\u62a5\u6d41\u3002\u5efa\u8bae\u5173\u6ce8\u5b83\u5bf9\u4ea7\u54c1\u3001\u4f01\u4e1a\u843d\u5730\u6216\u4e2a\u4eba\u5de5\u4f5c\u6d41\u7684\u542f\u53d1\u3002",
       "keyPoints": [
-        "Signal House Launches SMS Plugin for Cursor and Grok Build AI Coding Agents Courier & Press"
+        "Signal House Launches SMS Plugin for Cursor and Grok Build AI Coding Agents Detroit Free Press"
       ],
       "keyPointsZh": [
-        "Signal House Launches SMS Plugin \u9762\u5411 Cursor \u4ee5\u53ca Grok Build AI \u7f16\u7a0b \u667a\u80fd\u4f53 Courier & Press"
+        "Signal House Launches SMS Plugin \u9762\u5411 Cursor \u4ee5\u53ca Grok Build AI \u7f16\u7a0b \u667a\u80fd\u4f53 Detroit Free Press"
       ],
       "imageUrl": "",
       "date": "2026-12-15",
       "sourceName": "Cursor",
-      "publisher": "Courier & Press",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOQUxVazNHQzRYTXJaMndnUi14aEZLNGVIdTdlOHBSdG1TQ2JXTGR0b05nWGF0RUJtWHBOOVYwbHdyZVpTeWNwdjJDN2I4SWdZZDgzekNtbkloenR2bnRya2pPUXlzX0E2eF9fdzA5Z1o2OFM5bGNHRVo5ZmdLWXI2eHZDNlYwNHp2OFhMUW9oOVVXOWh0YVVpTkJhUzR6QUJjcDd0MjZQYnI0dTBPWTA4TnBKRklTWjUtd2ZYS0ViQkJBNzNIWXZrei1YUzc?oc=5",
+      "publisher": "Detroit Free Press",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPaGNEczBmUFZhamU1QWlhaEtJcy1MM2pMVTJWaUVDVmNEVndqX194YzJlelRrd3A2RXNjUGVKVUl2YnlDN3JjX0p0MXptLUlhR1p1SnAyWVh1UE1ncHZNQkN4RXZrRmlkRjZWa3RSSDV2VXY5dXNhM3FJVUlTc29jSlJXcDhaeUJfc2dpaGVZOV8yUGEtUVkxT1AtLXZISUZZSG51azhFTW1WbS1nMFZKbUVwNkM3LVo4Q3hEaVhoS2hWUmM?oc=5",
       "sourceGrade": "B",
       "category": "Vibe/Prompt/Agent\u5b9e\u6218",
       "contentType": "news",
@@ -4849,15 +4929,15 @@
         "agent"
       ],
       "importance": 4,
-      "rawBody": "Signal House Launches SMS Plugin for Cursor and Grok Build AI Coding Agents Courier & Press",
-      "bodyText": "Signal House Launches SMS Plugin for Cursor and Grok Build AI Coding Agents Courier & Press",
+      "rawBody": "Signal House Launches SMS Plugin for Cursor and Grok Build AI Coding Agents Detroit Free Press",
+      "bodyText": "Signal House Launches SMS Plugin for Cursor and Grok Build AI Coding Agents Detroit Free Press",
       "contentFetched": false,
       "relatedSources": [
         {
           "sourceName": "Cursor",
-          "sourceUrl": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOQUxVazNHQzRYTXJaMndnUi14aEZLNGVIdTdlOHBSdG1TQ2JXTGR0b05nWGF0RUJtWHBOOVYwbHdyZVpTeWNwdjJDN2I4SWdZZDgzekNtbkloenR2bnRya2pPUXlzX0E2eF9fdzA5Z1o2OFM5bGNHRVo5ZmdLWXI2eHZDNlYwNHp2OFhMUW9oOVVXOWh0YVVpTkJhUzR6QUJjcDd0MjZQYnI0dTBPWTA4TnBKRklTWjUtd2ZYS0ViQkJBNzNIWXZrei1YUzc?oc=5",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPaGNEczBmUFZhamU1QWlhaEtJcy1MM2pMVTJWaUVDVmNEVndqX194YzJlelRrd3A2RXNjUGVKVUl2YnlDN3JjX0p0MXptLUlhR1p1SnAyWVh1UE1ncHZNQkN4RXZrRmlkRjZWa3RSSDV2VXY5dXNhM3FJVUlTc29jSlJXcDhaeUJfc2dpaGVZOV8yUGEtUVkxT1AtLXZISUZZSG51azhFTW1WbS1nMFZKbUVwNkM3LVo4Q3hEaVhoS2hWUmM?oc=5",
           "sourceGrade": "B",
-          "publisher": "Courier & Press"
+          "publisher": "Detroit Free Press"
         }
       ],
       "sourceCount": 1,
@@ -4887,8 +4967,8 @@
         "reviewer": "content-experience-v1"
       },
       "intelligenceBrief": {
-        "whatHappened": "Signal House Launches SMS Plugin \u9762\u5411 Cursor \u4ee5\u53ca Grok Build AI \u7f16\u7a0b \u667a\u80fd\u4f53 Signal House Launches SMS Plugin \u9762\u5411 Cursor \u4ee5\u53ca Grok Build AI \u7f16\u7a0b \u667a\u80fd\u4f53 Courier & Press Signal House Launches SMS Plugin \u9762\u5411 Cursor \u4ee5\u53ca Grok",
-        "whyItMatters": "Signal House Launches SMS Plugin \u9762\u5411 Cursor \u4ee5\u53ca Grok Build AI \u7f16\u7a0b \u667a\u80fd\u4f53 Signal House Launches SMS Plugin \u9762\u5411 Cursor \u4ee5\u53ca Grok Build AI \u7f16\u7a0b \u667a\u80fd\u4f53 Courier & Press Signal House Launches SMS Plugin \u9762\u5411 Cursor \u4ee5\u53ca Grok",
+        "whatHappened": "Signal House Launches SMS Plugin \u9762\u5411 Cursor \u4ee5\u53ca Grok Build AI \u7f16\u7a0b \u667a\u80fd\u4f53 Signal House Launches SMS Plugin \u9762\u5411 Cursor \u4ee5\u53ca Grok Build AI \u7f16\u7a0b \u667a\u80fd\u4f53 Detroit Free Press Signal House Launches SMS Plugin \u9762\u5411 Cursor \u4ee5\u53ca G",
+        "whyItMatters": "Signal House Launches SMS Plugin \u9762\u5411 Cursor \u4ee5\u53ca Grok Build AI \u7f16\u7a0b \u667a\u80fd\u4f53 Signal House Launches SMS Plugin \u9762\u5411 Cursor \u4ee5\u53ca Grok Build AI \u7f16\u7a0b \u667a\u80fd\u4f53 Detroit Free Press Signal House Launches SMS Plugin \u9762\u5411 Cursor \u4ee5\u53ca G",
         "takeaway": "\u5efa\u8bae\u5c06\u5b83\u5f53\u4f5c\u65b9\u6cd5\u8bba\u7d20\u6750\uff1a\u91cd\u70b9\u770b\u5176\u5de5\u4f5c\u6d41\u3001\u63d0\u793a\u8bcd\u3001Agent \u7f16\u6392\u6216\u843d\u5730\u6b65\u9aa4\u662f\u5426\u80fd\u590d\u7528\u3002",
         "audience": "Prompt / Agent / Vibe Coding \u5b9e\u6218\u7528\u6237",
         "recommendationReason": "\u4f18\u5148\u9605\u8bfb\uff1a\u6280\u672f\u66f4\u65b0\uff1b\u6765\u81ea\u6838\u5fc3\u8ffd\u8e2a\u6e90\u3002"
@@ -5482,78 +5562,6 @@
         "recommendationReason": "\u4f18\u5148\u9605\u8bfb\uff1a\u6280\u672f\u66f4\u65b0\uff1b\u6765\u81ea\u6838\u5fc3\u8ffd\u8e2a\u6e90\u3002"
       },
       "eventId": "this-is-free-open-source-coding-agent-i-use-instead"
-    },
-    {
-      "title": "[AINews] GPT-6.3 Astra: OpenAI's 11th Birthday gift is smarter, 3x cheaper cost per task, native audio/video, incredible at 3D rendering, persistent mode",
-      "titleZh": "\u3010Latent.Space\u3011[AINews] GPT-6.3 Astra: OpenAI's 11th Birthday gift is smarter, 3x cheaper cost per task, native audio/\u89c6\u9891, incredible at 3D rendering, persistent mode",
-      "summary": "December 11, 2026 \u2014 When is it worth giving Codex the whole day? OpenAI\u2019s kernel benchmark makes a good case.",
-      "summaryZh": "\u6765\u6e90\uff1aLatent.Space\u3002\u4e3b\u9898\uff1aswyx\u3001\u667a\u80fd\u4f53\u3001\u535a\u4e3b\u89c2\u70b9\u3002\u7cfb\u7edf\u5df2\u4ece\u6807\u9898\u3001\u6458\u8981\u548c\u53ef\u6293\u53d6\u6b63\u6587\u4e2d\u8bc6\u522b\u51fa\u4e3b\u9898\uff0c\u5e76\u7eb3\u5165 2026 \u5e74\u81f3\u4eca AI \u60c5\u62a5\u6d41\u3002\u5efa\u8bae\u5173\u6ce8\u5b83\u5bf9\u4ea7\u54c1\u3001\u4f01\u4e1a\u843d\u5730\u6216\u4e2a\u4eba\u5de5\u4f5c\u6d41\u7684\u542f\u53d1\u3002",
-      "keyPoints": [
-        "OpenAI\u2019s kernel benchmark makes a good case."
-      ],
-      "keyPointsZh": [
-        "\u4fe1\u606f\u6765\u6e90\u5df2\u7eb3\u5165\u6838\u5fc3\u8ffd\u8e2a\u6e05\u5355\uff0c\u9002\u5408\u4f5c\u4e3a\u8fd1\u671f AI \u52a8\u6001\u89c2\u5bdf\u3002"
-      ],
-      "imageUrl": "",
-      "date": "2026-12-12",
-      "sourceName": "Latent.Space",
-      "publisher": "",
-      "sourceUrl": "https://latent.space/p/ainews-template-substack-style-c0d3c3f9f64c1b07/",
-      "sourceGrade": "A",
-      "category": "\u6838\u5fc3AI\u535a\u4e3b",
-      "contentType": "article",
-      "readingScore": 100,
-      "tags": [
-        "swyx",
-        "agent",
-        "creator"
-      ],
-      "importance": 5,
-      "rawBody": "December 11, 2026 \u2014 When is it worth giving Codex the whole day? OpenAI\u2019s kernel benchmark makes a good case.",
-      "bodyText": "December 11, 2026 \u2014 When is it worth giving Codex the whole day? OpenAI\u2019s kernel benchmark makes a good case.",
-      "contentFetched": false,
-      "relatedSources": [
-        {
-          "sourceName": "Latent.Space",
-          "sourceUrl": "https://latent.space/p/ainews-template-substack-style-c0d3c3f9f64c1b07/",
-          "sourceGrade": "A",
-          "publisher": ""
-        }
-      ],
-      "sourceCount": 1,
-      "aggregatedEvent": false,
-      "qualityScore": 72,
-      "qualityType": "technical_update",
-      "qualityLabelZh": "\u6280\u672f\u66f4\u65b0",
-      "qualitySignals": {
-        "technical_update": 2,
-        "feature_update": 0,
-        "application_method": 0
-      },
-      "lowValueSignals": 0,
-      "titleLowValue": false,
-      "qualityReview": {
-        "score": 72,
-        "tier": "default",
-        "isDefaultVisible": true,
-        "isTopEligible": false,
-        "reasons": [
-          "\u6838\u5fc3\u535a\u4e3b\u89c2\u70b9\uff1a\u4ec5\u4fdd\u7559 AI/LLM/Agent/Prompt/Coding \u76f8\u5173\u5185\u5bb9",
-          "\u547d\u4e2d\u9ad8\u4ef7\u503c\u4fe1\u53f7\uff1abenchmark / codex / AI / gpt",
-          "\u4e3b\u4f53\u660e\u786e\u76f8\u5173\uff1agpt / codex / openai",
-          "\u4e00\u624b/\u6838\u5fc3\u6765\u6e90\u52a0\u6743"
-        ],
-        "penalties": [],
-        "reviewer": "content-experience-v1"
-      },
-      "intelligenceBrief": {
-        "whatHappened": "OpenAI\u2019s kernel benchmark makes a good case.",
-        "whyItMatters": "[AINews] GPT-6.3 Astra: OpenAI's 11th Birthday gift is smarter, 3x cheaper cost per task, native audio/\u89c6\u9891, incredible at 3D rendering, persistent mode December 11, 2026 \u2014 When is it worth giving Codex the whole day?",
-        "takeaway": "\u5bf9 AI \u7231\u597d\u8005\uff0c\u5efa\u8bae\u628a\u5b83\u653e\u5165\u672c\u5468\u8d8b\u52bf\u89c2\u5bdf\uff0c\u770b\u5b83\u662f\u5426\u4ee3\u8868\u65b0\u7684\u5de5\u5177\u7528\u6cd5\u6216\u6280\u672f\u65b9\u5411\u3002",
-        "audience": "AI \u7231\u597d\u8005\u3001\u7814\u53d1\u5de5\u7a0b\u5e08\u3001LLM \u5b9e\u8df5\u8005",
-        "recommendationReason": "\u4f18\u5148\u9605\u8bfb\uff1a\u6280\u672f\u66f4\u65b0\uff1b\u6765\u81ea\u6838\u5fc3\u8ffd\u8e2a\u6e90\u3002"
-      },
-      "eventId": "ainews-gpt-6-3-astra-openai-s-11th-birthday-gift-is-smarter-3x-cheaper-cost-per-"
     },
     {
       "title": "Perplexity Adds Browser to Agent API, Closing the Web Interaction Gap",
@@ -8544,6 +8552,77 @@
       "eventId": "agentic-design-patterns-practical-field-guide-what-works-production"
     },
     {
+      "title": "Enterprise AI agents are only as reliable as the messiest documents behind them",
+      "titleZh": "\u3010Midjourney\u3011\u4f01\u4e1a\u5e94\u7528 AI \u667a\u80fd\u4f53 are only as reliable as the messiest documents behind them",
+      "summary": "Enterprise AI agents are only as reliable as the messiest documents behind them VentureBeat",
+      "summaryZh": "\u6765\u6e90\uff1aMidjourney\u3002\u4e3b\u9898\uff1aMidjourney\u3001\u4f01\u4e1a\u5e94\u7528\u3002\u7cfb\u7edf\u5df2\u4ece\u6807\u9898\u3001\u6458\u8981\u548c\u53ef\u6293\u53d6\u6b63\u6587\u4e2d\u8bc6\u522b\u51fa\u4e3b\u9898\uff0c\u5e76\u7eb3\u5165 2026 \u5e74\u81f3\u4eca AI \u60c5\u62a5\u6d41\u3002\u5efa\u8bae\u5173\u6ce8\u5b83\u5bf9\u4ea7\u54c1\u3001\u4f01\u4e1a\u843d\u5730\u6216\u4e2a\u4eba\u5de5\u4f5c\u6d41\u7684\u542f\u53d1\u3002",
+      "keyPoints": [
+        "Enterprise AI agents are only as reliable as the messiest documents behind them VentureBeat"
+      ],
+      "keyPointsZh": [
+        "\u4f01\u4e1a\u5e94\u7528 AI \u667a\u80fd\u4f53 are only as reliable as the messiest documents behind them VentureBeat"
+      ],
+      "imageUrl": "",
+      "date": "2026-08-23",
+      "sourceName": "Midjourney",
+      "publisher": "VentureBeat",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOYWpfMGY0V0NOZEdaRzZXRHJQWUg3U0drSDRESzR3SFBoT2piWHVxbWZLWWZOcUhmYnBjUVhmZU5QUDNDWTUtX2M2Y0xQSXV3RGNxY0FRcEVvYVdtTnRfb3BxdGtkSjBDZVVlRmtsTXVhdVA3U3pqTERMT1lHZXFrWjgxX2t0R291R0UxWFd3NGJsaklrMUpaU1dxWV9pSmI3Wkp3cHAybTFQMXBLb05vNUdUZ1ppVy0x?oc=5",
+      "sourceGrade": "B",
+      "category": "\u6838\u5fc3AI\u516c\u53f8\u65b0\u95fb",
+      "contentType": "news",
+      "readingScore": 83,
+      "tags": [
+        "Midjourney",
+        "enterprise"
+      ],
+      "importance": 5,
+      "rawBody": "Enterprise AI agents are only as reliable as the messiest documents behind them VentureBeat",
+      "bodyText": "Enterprise AI agents are only as reliable as the messiest documents behind them VentureBeat",
+      "contentFetched": false,
+      "relatedSources": [
+        {
+          "sourceName": "Midjourney",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOYWpfMGY0V0NOZEdaRzZXRHJQWUg3U0drSDRESzR3SFBoT2piWHVxbWZLWWZOcUhmYnBjUVhmZU5QUDNDWTUtX2M2Y0xQSXV3RGNxY0FRcEVvYVdtTnRfb3BxdGtkSjBDZVVlRmtsTXVhdVA3U3pqTERMT1lHZXFrWjgxX2t0R291R0UxWFd3NGJsaklrMUpaU1dxWV9pSmI3Wkp3cHAybTFQMXBLb05vNUdUZ1ppVy0x?oc=5",
+          "sourceGrade": "B",
+          "publisher": "VentureBeat"
+        }
+      ],
+      "sourceCount": 1,
+      "aggregatedEvent": false,
+      "qualityScore": 66,
+      "qualityType": "technical_update",
+      "qualityLabelZh": "\u6280\u672f\u66f4\u65b0",
+      "qualitySignals": {
+        "technical_update": 2,
+        "feature_update": 1,
+        "application_method": 0
+      },
+      "lowValueSignals": 0,
+      "titleLowValue": false,
+      "qualityReview": {
+        "score": 66,
+        "tier": "default",
+        "isDefaultVisible": true,
+        "isTopEligible": false,
+        "reasons": [
+          "\u5b98\u65b9\u52a8\u6001\uff1a\u4ec5\u4fdd\u7559\u6a21\u578b\u3001\u4ea7\u54c1\u80fd\u529b\u3001API \u6216\u4f01\u4e1a\u5e94\u7528\u76f8\u5173",
+          "\u547d\u4e2d\u9ad8\u4ef7\u503c\u4fe1\u53f7\uff1a\u667a\u80fd\u4f53 / \u667a\u80fd\u4f53 / \u667a\u80fd\u4f53 / \u4f01\u4e1a\u5e94\u7528",
+          "\u4e3b\u4f53\u660e\u786e\u76f8\u5173\uff1a\u667a\u80fd\u4f53 / \u667a\u80fd\u4f53",
+          "\u9ed8\u8ba4\u4fe1\u606f\u6d41\u4fdd\u7559"
+        ],
+        "penalties": [],
+        "reviewer": "content-experience-v1"
+      },
+      "intelligenceBrief": {
+        "whatHappened": "\u4f01\u4e1a\u5e94\u7528 AI \u667a\u80fd\u4f53 are only as reliable as the messiest documents behind them \u4f01\u4e1a\u5e94\u7528 AI \u667a\u80fd\u4f53 are only as reliable as the messiest documents behind them VentureBeat \u4f01\u4e1a\u5e94\u7528 AI \u667a\u80fd\u4f53 are only as reliable as the",
+        "whyItMatters": "\u4f01\u4e1a\u5e94\u7528 AI \u667a\u80fd\u4f53 are only as reliable as the messiest documents behind them \u4f01\u4e1a\u5e94\u7528 AI \u667a\u80fd\u4f53 are only as reliable as the messiest documents behind them VentureBeat \u4f01\u4e1a\u5e94\u7528 AI \u667a\u80fd\u4f53 are only as reliable as the",
+        "takeaway": "\u5bf9\u4f01\u4e1a\u7528\u6237\uff0c\u5efa\u8bae\u5173\u6ce8\u5b83\u662f\u5426\u4f1a\u5e26\u6765\u65b0\u7684 API\u3001\u6a21\u578b\u80fd\u529b\u3001\u96c6\u6210\u65b9\u5f0f\u6216\u6210\u672c\u7ed3\u6784\u53d8\u5316\u3002",
+        "audience": "\u4f01\u4e1a\u51b3\u7b56\u8005\u3001\u4ea7\u54c1\u7ecf\u7406\u3001AI \u5e94\u7528\u56e2\u961f",
+        "recommendationReason": "\u4f18\u5148\u9605\u8bfb\uff1a\u6280\u672f\u66f4\u65b0\uff1b\u6765\u81ea\u6838\u5fc3\u8ffd\u8e2a\u6e90\u3002"
+      },
+      "eventId": "enterprise-agents-are-only-as-reliable-as-messiest-documents-behind-them"
+    },
+    {
       "title": "Introducing Slack Code: Agentic Coding for Teams",
       "titleZh": "\u3010Salesforce AI\u3011Introducing Slack Code: Agentic \u7f16\u7a0b \u9762\u5411 Teams",
       "summary": "Introducing Slack Code: Agentic Coding for Teams from Salesforce AI. Useful for deciding whether the original article deserves a deeper read.",
@@ -8757,82 +8836,6 @@
       "eventId": "route-agents-across-models-nemo-switchyard-technical-blog"
     },
     {
-      "title": "We Keep Renaming AI Coding. Here\u2019s What I\u2019d Call It.",
-      "titleZh": "\u3010Vibe Coding\u3011We Keep Renaming AI \u7f16\u7a0b. Here\u2019s What I\u2019d Call It.",
-      "summary": "We Keep Renaming AI Coding. Here\u2019s What I\u2019d Call It. from Vibe Coding. Useful for deciding whether the original article deserves a deeper read.",
-      "summaryZh": "\u6765\u6e90\uff1aVibe Coding\u3002\u4e3b\u9898\uff1aVibe Coding\u3001\u63d0\u793a\u8bcd\u3001\u667a\u80fd\u4f53\u3002\u7cfb\u7edf\u5df2\u4ece\u6807\u9898\u3001\u6458\u8981\u548c\u53ef\u6293\u53d6\u6b63\u6587\u4e2d\u8bc6\u522b\u51fa\u4e3b\u9898\uff0c\u5e76\u7eb3\u5165 2026 \u5e74\u81f3\u4eca AI \u60c5\u62a5\u6d41\u3002\u5efa\u8bae\u5173\u6ce8\u5b83\u5bf9\u4ea7\u54c1\u3001\u4f01\u4e1a\u843d\u5730\u6216\u4e2a\u4eba\u5de5\u4f5c\u6d41\u7684\u542f\u53d1\u3002",
-      "keyPoints": [
-        "Focus: vibecoding, prompt, agent",
-        "Worth reading for practical context and source details.",
-        "Open the original article for full evidence and nuance."
-      ],
-      "keyPointsZh": [
-        "Focus: Vibe \u7f16\u7a0b, \u63d0\u793a\u8bcd, \u667a\u80fd\u4f53",
-        "Worth reading \u9762\u5411 practical context \u4ee5\u53ca source details.",
-        "Open the original article \u9762\u5411 full evidence \u4ee5\u53ca nuance."
-      ],
-      "imageUrl": "",
-      "date": "2026-08-03",
-      "sourceName": "Vibe Coding",
-      "publisher": "O'Reilly Learning Platform",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQenpyQnBfUDM2OGlvamFlaHVSTjNtZ2R4Ymg1NTIwazlIVVFoV1U4cWFFWGxDSkxRaDVoU0g1dnVMUDJ0SkxoVDNZN0FDb2RLSFdLZ21WZXo3Ym53WUdDa0R0NGd4MTdsZ1h0LWhLVjVvY1BfeXpPSjhESHBJc2ExQXB0cmpldw?oc=5",
-      "sourceGrade": "B",
-      "category": "Vibe/Prompt/Agent\u5b9e\u6218",
-      "contentType": "news",
-      "readingScore": 100,
-      "tags": [
-        "vibecoding",
-        "prompt",
-        "agent"
-      ],
-      "importance": 5,
-      "rawBody": "We Keep Renaming AI Coding. Here\u2019s What I\u2019d Call It. O'Reilly Learning Platform",
-      "bodyText": "We Keep Renaming AI Coding. Here\u2019s What I\u2019d Call It. O'Reilly Learning Platform",
-      "contentFetched": false,
-      "relatedSources": [
-        {
-          "sourceName": "Vibe Coding",
-          "sourceUrl": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQenpyQnBfUDM2OGlvamFlaHVSTjNtZ2R4Ymg1NTIwazlIVVFoV1U4cWFFWGxDSkxRaDVoU0g1dnVMUDJ0SkxoVDNZN0FDb2RLSFdLZ21WZXo3Ym53WUdDa0R0NGd4MTdsZ1h0LWhLVjVvY1BfeXpPSjhESHBJc2ExQXB0cmpldw?oc=5",
-          "sourceGrade": "B",
-          "publisher": "O'Reilly Learning Platform"
-        }
-      ],
-      "sourceCount": 1,
-      "aggregatedEvent": false,
-      "qualityScore": 72,
-      "qualityType": "technical_update",
-      "qualityLabelZh": "\u6280\u672f\u66f4\u65b0",
-      "qualitySignals": {
-        "technical_update": 1,
-        "feature_update": 0,
-        "application_method": 1
-      },
-      "lowValueSignals": 0,
-      "titleLowValue": false,
-      "qualityReview": {
-        "score": 72,
-        "tier": "default",
-        "isDefaultVisible": true,
-        "isTopEligible": false,
-        "reasons": [
-          "\u5b9e\u6218\u65b9\u6cd5\u4f18\u5148\uff1a\u5339\u914d Agent / Prompt / Vibe Coding \u5de5\u4f5c\u6d41\u65b9\u5411",
-          "\u547d\u4e2d\u9ad8\u4ef7\u503c\u4fe1\u53f7\uff1avibe coding / \u7f16\u7a0b / AI / vibe coding",
-          "\u4e3b\u4f53\u660e\u786e\u76f8\u5173\uff1avibe coding",
-          "\u9ed8\u8ba4\u4fe1\u606f\u6d41\u4fdd\u7559"
-        ],
-        "penalties": [],
-        "reviewer": "content-experience-v1"
-      },
-      "intelligenceBrief": {
-        "whatHappened": "Useful \u9762\u5411 deciding whether the original article deserves a deeper read.",
-        "whyItMatters": "Useful \u9762\u5411 deciding whether the original article deserves a deeper read.",
-        "takeaway": "\u5efa\u8bae\u5c06\u5b83\u5f53\u4f5c\u65b9\u6cd5\u8bba\u7d20\u6750\uff1a\u91cd\u70b9\u770b\u5176\u5de5\u4f5c\u6d41\u3001\u63d0\u793a\u8bcd\u3001Agent \u7f16\u6392\u6216\u843d\u5730\u6b65\u9aa4\u662f\u5426\u80fd\u590d\u7528\u3002",
-        "audience": "Prompt / Agent / Vibe Coding \u5b9e\u6218\u7528\u6237",
-        "recommendationReason": "\u4f18\u5148\u9605\u8bfb\uff1a\u6280\u672f\u66f4\u65b0\uff1b\u6765\u81ea\u6838\u5fc3\u8ffd\u8e2a\u6e90\u3002"
-      },
-      "eventId": "we-keep-renaming-coding-here-s-what-i-d-call-it"
-    },
-    {
       "title": "Amazon just killed 20 AWS AI services it launched two years ago to chase enterprise deployment",
       "titleZh": "\u3010Amazon AI\u3011Amazon just killed 20 AWS AI services it launched two years ago to chase \u4f01\u4e1a\u5e94\u7528 \u90e8\u7f72",
       "summary": "Amazon just killed 20 AWS AI services it launched two years ago to chase enterprise deployment Startup Fortune",
@@ -9043,6 +9046,77 @@
         "recommendationReason": "\u4f18\u5148\u9605\u8bfb\uff1a\u6280\u672f\u66f4\u65b0\uff1b\u6765\u81ea\u6838\u5fc3\u8ffd\u8e2a\u6e90\u3002"
       },
       "eventId": "right-sizing-frontier-guide-routing-workload-model-matching-token-per-dollar"
+    },
+    {
+      "title": "Agentic vision: Building visual intelligence with Amazon Bedrock and MCP servers",
+      "titleZh": "\u3010Amazon AI\u3011Agentic vision: Building visual intelligence \u7ed3\u5408 Amazon Bedrock \u4ee5\u53ca MCP servers",
+      "summary": "Agentic vision: Building visual intelligence with Amazon Bedrock and MCP servers Amazon Web Services",
+      "summaryZh": "\u6765\u6e90\uff1aAmazon AI\u3002\u4e3b\u9898\uff1aAmazon AI\u3001\u4f01\u4e1a\u5e94\u7528\u3002\u7cfb\u7edf\u5df2\u4ece\u6807\u9898\u3001\u6458\u8981\u548c\u53ef\u6293\u53d6\u6b63\u6587\u4e2d\u8bc6\u522b\u51fa\u4e3b\u9898\uff0c\u5e76\u7eb3\u5165 2026 \u5e74\u81f3\u4eca AI \u60c5\u62a5\u6d41\u3002\u5efa\u8bae\u5173\u6ce8\u5b83\u5bf9\u4ea7\u54c1\u3001\u4f01\u4e1a\u843d\u5730\u6216\u4e2a\u4eba\u5de5\u4f5c\u6d41\u7684\u542f\u53d1\u3002",
+      "keyPoints": [
+        "Agentic vision: Building visual intelligence with Amazon Bedrock and MCP servers Amazon Web Services"
+      ],
+      "keyPointsZh": [
+        "Agentic vision: Building visual intelligence \u7ed3\u5408 Amazon Bedrock \u4ee5\u53ca MCP servers Amazon Web Services"
+      ],
+      "imageUrl": "",
+      "date": "2026-07-15",
+      "sourceName": "Amazon AI",
+      "publisher": "Amazon Web Services",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNdERNRmdkOTNUaWNHRE5tcXl5cXRSNDl4eElySzNKQnBkc0luempRdFNBeGE4anltTW85QmRYVVlfcHc3dWFvOUdPR25VYXp0QkE5RTNadm5zZ1JMM3V0V3lpQlZnRzdmSEw4Vl9SNzE2VDR5YkpoazVSbWp1Tk0xNW84MkpJQzd6TWdVU19BaG5iUVIwSXJac3NQVUhic2xlaUNQZlR0azRndElSLS1tRHlodklrUERDcFREYzd0VXBmZUti?oc=5",
+      "sourceGrade": "B",
+      "category": "\u6838\u5fc3AI\u516c\u53f8\u65b0\u95fb",
+      "contentType": "news",
+      "readingScore": 83,
+      "tags": [
+        "Amazon AI",
+        "enterprise"
+      ],
+      "importance": 5,
+      "rawBody": "Agentic vision: Building visual intelligence with Amazon Bedrock and MCP servers Amazon Web Services",
+      "bodyText": "Agentic vision: Building visual intelligence with Amazon Bedrock and MCP servers Amazon Web Services",
+      "contentFetched": false,
+      "relatedSources": [
+        {
+          "sourceName": "Amazon AI",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNdERNRmdkOTNUaWNHRE5tcXl5cXRSNDl4eElySzNKQnBkc0luempRdFNBeGE4anltTW85QmRYVVlfcHc3dWFvOUdPR25VYXp0QkE5RTNadm5zZ1JMM3V0V3lpQlZnRzdmSEw4Vl9SNzE2VDR5YkpoazVSbWp1Tk0xNW84MkpJQzd6TWdVU19BaG5iUVIwSXJac3NQVUhic2xlaUNQZlR0azRndElSLS1tRHlodklrUERDcFREYzd0VXBmZUti?oc=5",
+          "sourceGrade": "B",
+          "publisher": "Amazon Web Services"
+        }
+      ],
+      "sourceCount": 1,
+      "aggregatedEvent": false,
+      "qualityScore": 66,
+      "qualityType": "application_method",
+      "qualityLabelZh": "AI\u5e94\u7528\u65b9\u6cd5",
+      "qualitySignals": {
+        "technical_update": 1,
+        "feature_update": 0,
+        "application_method": 2
+      },
+      "lowValueSignals": 0,
+      "titleLowValue": false,
+      "qualityReview": {
+        "score": 66,
+        "tier": "default",
+        "isDefaultVisible": true,
+        "isTopEligible": false,
+        "reasons": [
+          "\u5b98\u65b9\u52a8\u6001\uff1a\u4ec5\u4fdd\u7559\u6a21\u578b\u3001\u4ea7\u54c1\u80fd\u529b\u3001API \u6216\u4f01\u4e1a\u5e94\u7528\u76f8\u5173",
+          "\u547d\u4e2d\u9ad8\u4ef7\u503c\u4fe1\u53f7\uff1a\u667a\u80fd\u4f53 / \u667a\u80fd\u4f53 / \u667a\u80fd\u4f53",
+          "\u4e3b\u4f53\u660e\u786e\u76f8\u5173\uff1a\u667a\u80fd\u4f53",
+          "\u9ed8\u8ba4\u4fe1\u606f\u6d41\u4fdd\u7559"
+        ],
+        "penalties": [],
+        "reviewer": "content-experience-v1"
+      },
+      "intelligenceBrief": {
+        "whatHappened": "Agentic vision: Building visual intelligence \u7ed3\u5408 Amazon Bedrock \u4ee5\u53ca MCP servers Agentic vision: Building visual intelligence \u7ed3\u5408 Amazon Bedrock \u4ee5\u53ca MCP servers Amazon Web Services Agentic vision: Building visual intell",
+        "whyItMatters": "Agentic vision: Building visual intelligence \u7ed3\u5408 Amazon Bedrock \u4ee5\u53ca MCP servers Agentic vision: Building visual intelligence \u7ed3\u5408 Amazon Bedrock \u4ee5\u53ca MCP servers Amazon Web Services Agentic vision: Building visual intell",
+        "takeaway": "\u5efa\u8bae\u5c06\u5b83\u5f53\u4f5c\u65b9\u6cd5\u8bba\u7d20\u6750\uff1a\u91cd\u70b9\u770b\u5176\u5de5\u4f5c\u6d41\u3001\u63d0\u793a\u8bcd\u3001Agent \u7f16\u6392\u6216\u843d\u5730\u6b65\u9aa4\u662f\u5426\u80fd\u590d\u7528\u3002",
+        "audience": "\u4f01\u4e1a\u51b3\u7b56\u8005\u3001\u4ea7\u54c1\u7ecf\u7406\u3001AI \u5e94\u7528\u56e2\u961f",
+        "recommendationReason": "\u4f18\u5148\u9605\u8bfb\uff1aAI\u5e94\u7528\u65b9\u6cd5\uff1b\u6765\u81ea\u6838\u5fc3\u8ffd\u8e2a\u6e90\u3002"
+      },
+      "eventId": "agentic-vision-building-visual-intelligence-amazon-bedrock-mcp-servers"
     },
     {
       "title": "What is LLM evaluation? A developer's primer on evals",
@@ -9484,6 +9558,77 @@
       "eventId": "scaling-laws-carefully"
     },
     {
+      "title": "Microsoft Copilot Cowork Adds Metered Pricing for Agent Tasks\u2014Seats to Cloud Consumption",
+      "titleZh": "\u3010Microsoft AI\u3011Microsoft Copilot Cowork Adds Metered Pricing \u9762\u5411 \u667a\u80fd\u4f53 Tasks\u2014Seats to Cloud Consumption",
+      "summary": "Microsoft Copilot Cowork Adds Metered Pricing for Agent Tasks\u2014Seats to Cloud Consumption Windows Forum",
+      "summaryZh": "\u6765\u6e90\uff1aMicrosoft AI\u3002\u4e3b\u9898\uff1aMicrosoft AI\u3001\u4f01\u4e1a\u5e94\u7528\u3002\u7cfb\u7edf\u5df2\u4ece\u6807\u9898\u3001\u6458\u8981\u548c\u53ef\u6293\u53d6\u6b63\u6587\u4e2d\u8bc6\u522b\u51fa\u4e3b\u9898\uff0c\u5e76\u7eb3\u5165 2026 \u5e74\u81f3\u4eca AI \u60c5\u62a5\u6d41\u3002\u5efa\u8bae\u5173\u6ce8\u5b83\u5bf9\u4ea7\u54c1\u3001\u4f01\u4e1a\u843d\u5730\u6216\u4e2a\u4eba\u5de5\u4f5c\u6d41\u7684\u542f\u53d1\u3002",
+      "keyPoints": [
+        "Microsoft Copilot Cowork Adds Metered Pricing for Agent Tasks\u2014Seats to Cloud Consumption Windows Forum"
+      ],
+      "keyPointsZh": [
+        "Microsoft Copilot Cowork Adds Metered Pricing \u9762\u5411 \u667a\u80fd\u4f53 Tasks\u2014Seats to Cloud Consumption Windows Forum"
+      ],
+      "imageUrl": "",
+      "date": "2026-06-17",
+      "sourceName": "Microsoft AI",
+      "publisher": "Windows Forum",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNaWhlVGZ1Q0hiSHRBamJRTmJxWTNraEFhX1phcXk4VGpmSTZmWDhlcWctVExobm9BTWVPWXA3UGRNcWc4ejFPalZaNFJmdlNPLXp5cHFFQ2RRTDJJZEpIT2h6YlJiZ2pUSWM5dTM5cTBveVN6bnpaQlpqOWpEdkh6cTgtMkhrNnQ3NnQ3QXRpd2NkZ2xXZkhOckNUTWZIc1dQaDY5UHZXcUtuaFkyd3VWZEo1NEljVHhCUDdWTmRuUmhwZVBS?oc=5",
+      "sourceGrade": "B",
+      "category": "\u6838\u5fc3AI\u516c\u53f8\u65b0\u95fb",
+      "contentType": "news",
+      "readingScore": 83,
+      "tags": [
+        "Microsoft AI",
+        "enterprise"
+      ],
+      "importance": 5,
+      "rawBody": "Microsoft Copilot Cowork Adds Metered Pricing for Agent Tasks\u2014Seats to Cloud Consumption Windows Forum",
+      "bodyText": "Microsoft Copilot Cowork Adds Metered Pricing for Agent Tasks\u2014Seats to Cloud Consumption Windows Forum",
+      "contentFetched": false,
+      "relatedSources": [
+        {
+          "sourceName": "Microsoft AI",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNaWhlVGZ1Q0hiSHRBamJRTmJxWTNraEFhX1phcXk4VGpmSTZmWDhlcWctVExobm9BTWVPWXA3UGRNcWc4ejFPalZaNFJmdlNPLXp5cHFFQ2RRTDJJZEpIT2h6YlJiZ2pUSWM5dTM5cTBveVN6bnpaQlpqOWpEdkh6cTgtMkhrNnQ3NnQ3QXRpd2NkZ2xXZkhOckNUTWZIc1dQaDY5UHZXcUtuaFkyd3VWZEo1NEljVHhCUDdWTmRuUmhwZVBS?oc=5",
+          "sourceGrade": "B",
+          "publisher": "Windows Forum"
+        }
+      ],
+      "sourceCount": 1,
+      "aggregatedEvent": false,
+      "qualityScore": 66,
+      "qualityType": "feature_update",
+      "qualityLabelZh": "\u91cd\u8981\u529f\u80fd\u66f4\u65b0",
+      "qualitySignals": {
+        "technical_update": 1,
+        "feature_update": 2,
+        "application_method": 0
+      },
+      "lowValueSignals": 0,
+      "titleLowValue": false,
+      "qualityReview": {
+        "score": 66,
+        "tier": "default",
+        "isDefaultVisible": true,
+        "isTopEligible": false,
+        "reasons": [
+          "\u5b98\u65b9\u52a8\u6001\uff1a\u4ec5\u4fdd\u7559\u6a21\u578b\u3001\u4ea7\u54c1\u80fd\u529b\u3001API \u6216\u4f01\u4e1a\u5e94\u7528\u76f8\u5173",
+          "\u547d\u4e2d\u9ad8\u4ef7\u503c\u4fe1\u53f7\uff1a\u667a\u80fd\u4f53 / \u667a\u80fd\u4f53 / \u667a\u80fd\u4f53",
+          "\u4e3b\u4f53\u660e\u786e\u76f8\u5173\uff1a\u667a\u80fd\u4f53",
+          "\u9ed8\u8ba4\u4fe1\u606f\u6d41\u4fdd\u7559"
+        ],
+        "penalties": [],
+        "reviewer": "content-experience-v1"
+      },
+      "intelligenceBrief": {
+        "whatHappened": "Microsoft Copilot Cowork Adds Metered Pricing \u9762\u5411 \u667a\u80fd\u4f53 Tasks\u2014Seats to Cloud Consumption Microsoft Copilot Cowork Adds Metered Pricing \u9762\u5411 \u667a\u80fd\u4f53 Tasks\u2014Seats to Cloud Consumption Windows Forum Microsoft Copilot Cowork Add",
+        "whyItMatters": "Microsoft Copilot Cowork Adds Metered Pricing \u9762\u5411 \u667a\u80fd\u4f53 Tasks\u2014Seats to Cloud Consumption Microsoft Copilot Cowork Adds Metered Pricing \u9762\u5411 \u667a\u80fd\u4f53 Tasks\u2014Seats to Cloud Consumption Windows Forum Microsoft Copilot Cowork Add",
+        "takeaway": "\u5bf9\u4f01\u4e1a\u7528\u6237\uff0c\u5efa\u8bae\u5173\u6ce8\u5b83\u662f\u5426\u4f1a\u5e26\u6765\u65b0\u7684 API\u3001\u6a21\u578b\u80fd\u529b\u3001\u96c6\u6210\u65b9\u5f0f\u6216\u6210\u672c\u7ed3\u6784\u53d8\u5316\u3002",
+        "audience": "\u4f01\u4e1a\u51b3\u7b56\u8005\u3001\u4ea7\u54c1\u7ecf\u7406\u3001AI \u5e94\u7528\u56e2\u961f",
+        "recommendationReason": "\u4f18\u5148\u9605\u8bfb\uff1a\u91cd\u8981\u529f\u80fd\u66f4\u65b0\uff1b\u6765\u81ea\u6838\u5fc3\u8ffd\u8e2a\u6e90\u3002"
+      },
+      "eventId": "microsoft-copilot-cowork-adds-metered-pricing-agent-tasks-seats-cloud-consumptio"
+    },
+    {
       "title": "Cohere sold sovereign AI to enterprises, now it's targeting developers with its first coding model",
       "titleZh": "\u3010Cohere\u3011Cohere sold sovereign AI to enterprises, now it's targeting developers \u7ed3\u5408 its first \u7f16\u7a0b \u6a21\u578b",
       "summary": "Cohere sold sovereign AI to enterprises, now it's targeting developers with its first coding model The New Stack",
@@ -9698,9 +9843,9 @@
     },
     {
       "title": "\ud83d\ude3a New Codex, Copilot, Hermes, and Microsoft Build 2026 AI updates",
-      "titleZh": "\u3010Demis Hassabis\u3011\ud83d\ude3a New Codex, Copilot, Hermes, \u4ee5\u53ca Microsoft Build 2026 AI updates",
-      "summary": "\ud83d\ude3a New Codex, Copilot, Hermes, and Microsoft Build 2026 AI updates from Demis Hassabis. Useful for deciding whether the original article deserves a deeper read.",
-      "summaryZh": "\u6765\u6e90\uff1aDemis Hassabis\u3002\u4e3b\u9898\uff1aDemis Hassabis\u3001\u535a\u4e3b\u89c2\u70b9\u3002\u7cfb\u7edf\u5df2\u4ece\u6807\u9898\u3001\u6458\u8981\u548c\u53ef\u6293\u53d6\u6b63\u6587\u4e2d\u8bc6\u522b\u51fa\u4e3b\u9898\uff0c\u5e76\u7eb3\u5165 2026 \u5e74\u81f3\u4eca AI \u60c5\u62a5\u6d41\u3002\u5efa\u8bae\u5173\u6ce8\u5b83\u5bf9\u4ea7\u54c1\u3001\u4f01\u4e1a\u843d\u5730\u6216\u4e2a\u4eba\u5de5\u4f5c\u6d41\u7684\u542f\u53d1\u3002",
+      "titleZh": "\u3010Ethan Mollick\u3011\ud83d\ude3a New Codex, Copilot, Hermes, \u4ee5\u53ca Microsoft Build 2026 AI updates",
+      "summary": "\ud83d\ude3a New Codex, Copilot, Hermes, and Microsoft Build 2026 AI updates from Ethan Mollick. Useful for deciding whether the original article deserves a deeper read.",
+      "summaryZh": "\u6765\u6e90\uff1aEthan Mollick\u3002\u4e3b\u9898\uff1aEthan Mollick\u3001\u535a\u4e3b\u89c2\u70b9\u3002\u7cfb\u7edf\u5df2\u4ece\u6807\u9898\u3001\u6458\u8981\u548c\u53ef\u6293\u53d6\u6b63\u6587\u4e2d\u8bc6\u522b\u51fa\u4e3b\u9898\uff0c\u5e76\u7eb3\u5165 2026 \u5e74\u81f3\u4eca AI \u60c5\u62a5\u6d41\u3002\u5efa\u8bae\u5173\u6ce8\u5b83\u5bf9\u4ea7\u54c1\u3001\u4f01\u4e1a\u843d\u5730\u6216\u4e2a\u4eba\u5de5\u4f5c\u6d41\u7684\u542f\u53d1\u3002",
       "keyPoints": [
         "\ud83d\ude3a New Codex, Copilot, Hermes, and Microsoft Build 2026 AI updates The Neuron"
       ],
@@ -9709,7 +9854,7 @@
       ],
       "imageUrl": "",
       "date": "2026-06-03",
-      "sourceName": "Demis Hassabis",
+      "sourceName": "Ethan Mollick",
       "publisher": "The Neuron",
       "sourceUrl": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNMkNJQW9IRVhSWVJpRUt3YmVYby1XUE5lZUYwTlZBMXdPQjBjYXQxaWdCcEJoVU9SeVRTdldCTktnLUlhemRZNnlCdlZLZ0RtSW1OX2diTXJXZjI4enU4WjAzLVdjZkpFNXB6NnoxXzE1MEZqTUR1aHRDS2lBM1YxWkZwdzJ1NC1LTXZhQm5Hb1QzTVZ5QXc?oc=5",
       "sourceGrade": "B",
@@ -9717,7 +9862,7 @@
       "contentType": "article",
       "readingScore": 99,
       "tags": [
-        "Demis Hassabis",
+        "Ethan Mollick",
         "creator"
       ],
       "importance": 5,
@@ -9726,7 +9871,7 @@
       "contentFetched": false,
       "relatedSources": [
         {
-          "sourceName": "Demis Hassabis",
+          "sourceName": "Ethan Mollick",
           "sourceUrl": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNMkNJQW9IRVhSWVJpRUt3YmVYby1XUE5lZUYwTlZBMXdPQjBjYXQxaWdCcEJoVU9SeVRTdldCTktnLUlhemRZNnlCdlZLZ0RtSW1OX2diTXJXZjI4enU4WjAzLVdjZkpFNXB6NnoxXzE1MEZqTUR1aHRDS2lBM1YxWkZwdzJ1NC1LTXZhQm5Hb1QzTVZ5QXc?oc=5",
           "sourceGrade": "B",
           "publisher": "The Neuron"
@@ -9759,8 +9904,8 @@
         "reviewer": "content-experience-v1"
       },
       "intelligenceBrief": {
-        "whatHappened": "\ud83d\ude3a New Codex, Copilot, Hermes, \u4ee5\u53ca Microsoft Build 2026 AI updates \ud83d\ude3a New Codex, Copilot, Hermes, \u4ee5\u53ca Microsoft Build 2026 AI updates \u6765\u81ea Demis Hassabis.",
-        "whyItMatters": "\ud83d\ude3a New Codex, Copilot, Hermes, \u4ee5\u53ca Microsoft Build 2026 AI updates \ud83d\ude3a New Codex, Copilot, Hermes, \u4ee5\u53ca Microsoft Build 2026 AI updates \u6765\u81ea Demis Hassabis.",
+        "whatHappened": "\ud83d\ude3a New Codex, Copilot, Hermes, \u4ee5\u53ca Microsoft Build 2026 AI updates \ud83d\ude3a New Codex, Copilot, Hermes, \u4ee5\u53ca Microsoft Build 2026 AI updates \u6765\u81ea Ethan Mollick.",
+        "whyItMatters": "\ud83d\ude3a New Codex, Copilot, Hermes, \u4ee5\u53ca Microsoft Build 2026 AI updates \ud83d\ude3a New Codex, Copilot, Hermes, \u4ee5\u53ca Microsoft Build 2026 AI updates \u6765\u81ea Ethan Mollick.",
         "takeaway": "\u5bf9 AI \u7231\u597d\u8005\uff0c\u5efa\u8bae\u628a\u5b83\u653e\u5165\u672c\u5468\u8d8b\u52bf\u89c2\u5bdf\uff0c\u770b\u5b83\u662f\u5426\u4ee3\u8868\u65b0\u7684\u5de5\u5177\u7528\u6cd5\u6216\u6280\u672f\u65b9\u5411\u3002",
         "audience": "AI \u7231\u597d\u8005\u3001\u7814\u53d1\u5de5\u7a0b\u5e08\u3001LLM \u5b9e\u8df5\u8005",
         "recommendationReason": "\u4f18\u5148\u9605\u8bfb\uff1a\u6280\u672f\u66f4\u65b0\uff1b\u6765\u81ea\u6838\u5fc3\u8ffd\u8e2a\u6e90\u3002"
@@ -10092,7 +10237,7 @@
         }
       ],
       "sourceCount": 1,
-      "aggregatedEvent": false,
+      "aggregatedEvent": true,
       "qualityScore": 64,
       "qualityType": "application_method",
       "qualityLabelZh": "AI\u5e94\u7528\u65b9\u6cd5",
@@ -10125,77 +10270,6 @@
         "recommendationReason": "\u4f18\u5148\u9605\u8bfb\uff1aAI\u5e94\u7528\u65b9\u6cd5\uff1b\u6765\u81ea\u6838\u5fc3\u8ffd\u8e2a\u6e90\u3002"
       },
       "eventId": "how-become-prompt-engineer-duties-skills-steps"
-    },
-    {
-      "title": "Google\u2019s new Deep Research and Deep Research Max agents can search the web and your private data",
-      "titleZh": "\u3010Midjourney\u3011Google\u2019s new Deep \u7814\u7a76 \u4ee5\u53ca Deep \u7814\u7a76 Max \u667a\u80fd\u4f53 can \u641c\u7d22 the web \u4ee5\u53ca your private data",
-      "summary": "Google\u2019s new Deep Research and Deep Research Max agents can search the web and your private data VentureBeat",
-      "summaryZh": "\u6765\u6e90\uff1aMidjourney\u3002\u4e3b\u9898\uff1aMidjourney\u3001\u4f01\u4e1a\u5e94\u7528\u3002Google\u2019s new Deep \u7814\u7a76 \u4ee5\u53ca Deep \u7814\u7a76 Max \u667a\u80fd\u4f53 can \u641c\u7d22 the web \u4ee5\u53ca your private data VentureBeat\u5efa\u8bae\u5173\u6ce8\u5b83\u5bf9\u4ea7\u54c1\u3001\u4f01\u4e1a\u843d\u5730\u6216\u4e2a\u4eba\u5de5\u4f5c\u6d41\u7684\u542f\u53d1\u3002",
-      "keyPoints": [
-        "Google\u2019s new Deep Research and Deep Research Max agents can search the web and your private data VentureBeat"
-      ],
-      "keyPointsZh": [
-        "Google\u2019s new Deep \u7814\u7a76 \u4ee5\u53ca Deep \u7814\u7a76 Max \u667a\u80fd\u4f53 can \u641c\u7d22 the web \u4ee5\u53ca your private data VentureBeat"
-      ],
-      "imageUrl": "",
-      "date": "2026-04-21",
-      "sourceName": "Midjourney",
-      "publisher": "VentureBeat",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNa2ZpMXRHazRJSk5oM3FTMmd5dE5HeF9KUnJ0WG15ZnIzWjZXUUlKN2h5bnNmY3dxQ3dnaUpPMVFnSkExS2JzV1NuVUNKZ1NfRWZSR28xTE9LMHRpcnFtbFpWbnZNUGRaczllRDZKUW41Um9ULVR5V0FYZjU0TXI1YmxscWZpaUYzc3ZzMDh4d2xQdXh2amp0LTFHUW51cG5kMS1POVdZM2NzMmNQM3ZHXy0tNHJ6dW5Bc3J1ajVMNUoyV2FhS05fUE9R?oc=5",
-      "sourceGrade": "B",
-      "category": "\u6838\u5fc3AI\u516c\u53f8\u65b0\u95fb",
-      "contentType": "news",
-      "readingScore": 83,
-      "tags": [
-        "Midjourney",
-        "enterprise"
-      ],
-      "importance": 5,
-      "rawBody": "Google\u2019s new Deep Research and Deep Research Max agents can search the web and your private data VentureBeat",
-      "bodyText": "Google\u2019s new Deep Research and Deep Research Max agents can search the web and your private data VentureBeat",
-      "contentFetched": false,
-      "relatedSources": [
-        {
-          "sourceName": "Midjourney",
-          "sourceUrl": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNa2ZpMXRHazRJSk5oM3FTMmd5dE5HeF9KUnJ0WG15ZnIzWjZXUUlKN2h5bnNmY3dxQ3dnaUpPMVFnSkExS2JzV1NuVUNKZ1NfRWZSR28xTE9LMHRpcnFtbFpWbnZNUGRaczllRDZKUW41Um9ULVR5V0FYZjU0TXI1YmxscWZpaUYzc3ZzMDh4d2xQdXh2amp0LTFHUW51cG5kMS1POVdZM2NzMmNQM3ZHXy0tNHJ6dW5Bc3J1ajVMNUoyV2FhS05fUE9R?oc=5",
-          "sourceGrade": "B",
-          "publisher": "VentureBeat"
-        }
-      ],
-      "sourceCount": 1,
-      "aggregatedEvent": false,
-      "qualityScore": 66,
-      "qualityType": "technical_update",
-      "qualityLabelZh": "\u6280\u672f\u66f4\u65b0",
-      "qualitySignals": {
-        "technical_update": 2,
-        "feature_update": 1,
-        "application_method": 0
-      },
-      "lowValueSignals": 0,
-      "titleLowValue": false,
-      "qualityReview": {
-        "score": 66,
-        "tier": "default",
-        "isDefaultVisible": true,
-        "isTopEligible": false,
-        "reasons": [
-          "\u5b98\u65b9\u52a8\u6001\uff1a\u4ec5\u4fdd\u7559\u6a21\u578b\u3001\u4ea7\u54c1\u80fd\u529b\u3001API \u6216\u4f01\u4e1a\u5e94\u7528\u76f8\u5173",
-          "\u547d\u4e2d\u9ad8\u4ef7\u503c\u4fe1\u53f7\uff1a\u667a\u80fd\u4f53 / \u667a\u80fd\u4f53 / \u667a\u80fd\u4f53 / deep research",
-          "\u4e3b\u4f53\u660e\u786e\u76f8\u5173\uff1a\u667a\u80fd\u4f53 / \u667a\u80fd\u4f53",
-          "\u9ed8\u8ba4\u4fe1\u606f\u6d41\u4fdd\u7559"
-        ],
-        "penalties": [],
-        "reviewer": "content-experience-v1"
-      },
-      "intelligenceBrief": {
-        "whatHappened": "Google\u2019s new Deep \u7814\u7a76 \u4ee5\u53ca Deep \u7814\u7a76 Max \u667a\u80fd\u4f53 can \u641c\u7d22 the web \u4ee5\u53ca your private data Google\u2019s new Deep \u7814\u7a76 \u4ee5\u53ca Deep \u7814\u7a76 Max \u667a\u80fd\u4f53 can \u641c\u7d22 the web \u4ee5\u53ca your private data VentureBeat Google\u2019s new D",
-        "whyItMatters": "Google\u2019s new Deep \u7814\u7a76 \u4ee5\u53ca Deep \u7814\u7a76 Max \u667a\u80fd\u4f53 can \u641c\u7d22 the web \u4ee5\u53ca your private data Google\u2019s new Deep \u7814\u7a76 \u4ee5\u53ca Deep \u7814\u7a76 Max \u667a\u80fd\u4f53 can \u641c\u7d22 the web \u4ee5\u53ca your private data VentureBeat Google\u2019s new D",
-        "takeaway": "\u5bf9\u4f01\u4e1a\u7528\u6237\uff0c\u5efa\u8bae\u5173\u6ce8\u5b83\u662f\u5426\u4f1a\u5e26\u6765\u65b0\u7684 API\u3001\u6a21\u578b\u80fd\u529b\u3001\u96c6\u6210\u65b9\u5f0f\u6216\u6210\u672c\u7ed3\u6784\u53d8\u5316\u3002",
-        "audience": "\u4f01\u4e1a\u51b3\u7b56\u8005\u3001\u4ea7\u54c1\u7ecf\u7406\u3001AI \u5e94\u7528\u56e2\u961f",
-        "recommendationReason": "\u4f18\u5148\u9605\u8bfb\uff1a\u6280\u672f\u66f4\u65b0\uff1b\u6765\u81ea\u6838\u5fc3\u8ffd\u8e2a\u6e90\u3002"
-      },
-      "eventId": "google-s-new-deep-research-deep-research-max-agents-can-search-web-your-private-"
     },
     {
       "title": "Harness Engineering for AI Coding Agents: Constraints That Ship Reliable Code",
@@ -10551,77 +10625,6 @@
         "recommendationReason": "\u4f18\u5148\u9605\u8bfb\uff1aAI\u5e94\u7528\u65b9\u6cd5\uff1b\u6765\u81ea\u6838\u5fc3\u8ffd\u8e2a\u6e90\u3002"
       },
       "eventId": "complete-guide-vibe-coding-native-software-development"
-    },
-    {
-      "title": "Oracle and DeepLearning.AI Launch New Agent Memory Course for AI Developers",
-      "titleZh": "\u3010deeplearning.ai\u3011Oracle \u4ee5\u53ca DeepLearning.AI Launch New \u667a\u80fd\u4f53 Memory Course \u9762\u5411 AI Developers",
-      "summary": "Oracle and DeepLearning.AI Launch New Agent Memory Course for AI Developers Oracle Blogs",
-      "summaryZh": "\u6765\u6e90\uff1adeeplearning.ai\u3002\u4e3b\u9898\uff1adeeplearning.ai\u3001\u535a\u4e3b\u89c2\u70b9\u3002\u7cfb\u7edf\u5df2\u4ece\u6807\u9898\u3001\u6458\u8981\u548c\u53ef\u6293\u53d6\u6b63\u6587\u4e2d\u8bc6\u522b\u51fa\u4e3b\u9898\uff0c\u5e76\u7eb3\u5165 2026 \u5e74\u81f3\u4eca AI \u60c5\u62a5\u6d41\u3002\u5efa\u8bae\u5173\u6ce8\u5b83\u5bf9\u4ea7\u54c1\u3001\u4f01\u4e1a\u843d\u5730\u6216\u4e2a\u4eba\u5de5\u4f5c\u6d41\u7684\u542f\u53d1\u3002",
-      "keyPoints": [
-        "Oracle and DeepLearning.AI Launch New Agent Memory Course for AI Developers Oracle Blogs"
-      ],
-      "keyPointsZh": [
-        "Oracle \u4ee5\u53ca DeepLearning.AI Launch New \u667a\u80fd\u4f53 Memory Course \u9762\u5411 AI Developers Oracle Blogs"
-      ],
-      "imageUrl": "",
-      "date": "2026-03-18",
-      "sourceName": "deeplearning.ai",
-      "publisher": "Oracle Blogs",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQQXcxVkMyNkZCXzc5dDhiNWJibktZbTg2Ui14dmhCOENQSG42a1pYMlJHQzNGUDg4MFZSNWtBOUpmTHh6cFBBMGJnUV9KU0hNYnhsQmtNTTJUMUxoZW5sTng0eld0RlJVQWRPX0ZiM2FGRzF4cWdUTElnVU5BbW9hRGlsZExmVV9NQkdfWW1falFWVzFuR3FmSHg4WGstUDF6aGJaVG00TlJoUEhZT1ZDMg?oc=5",
-      "sourceGrade": "B",
-      "category": "\u6838\u5fc3AI\u535a\u4e3b",
-      "contentType": "article",
-      "readingScore": 100,
-      "tags": [
-        "deeplearning.ai",
-        "creator"
-      ],
-      "importance": 5,
-      "rawBody": "Oracle and DeepLearning.AI Launch New Agent Memory Course for AI Developers Oracle Blogs",
-      "bodyText": "Oracle and DeepLearning.AI Launch New Agent Memory Course for AI Developers Oracle Blogs",
-      "contentFetched": false,
-      "relatedSources": [
-        {
-          "sourceName": "deeplearning.ai",
-          "sourceUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQQXcxVkMyNkZCXzc5dDhiNWJibktZbTg2Ui14dmhCOENQSG42a1pYMlJHQzNGUDg4MFZSNWtBOUpmTHh6cFBBMGJnUV9KU0hNYnhsQmtNTTJUMUxoZW5sTng0eld0RlJVQWRPX0ZiM2FGRzF4cWdUTElnVU5BbW9hRGlsZExmVV9NQkdfWW1falFWVzFuR3FmSHg4WGstUDF6aGJaVG00TlJoUEhZT1ZDMg?oc=5",
-          "sourceGrade": "B",
-          "publisher": "Oracle Blogs"
-        }
-      ],
-      "sourceCount": 1,
-      "aggregatedEvent": false,
-      "qualityScore": 82,
-      "qualityType": "technical_update",
-      "qualityLabelZh": "\u6280\u672f\u66f4\u65b0",
-      "qualitySignals": {
-        "technical_update": 2,
-        "feature_update": 1,
-        "application_method": 0
-      },
-      "lowValueSignals": 0,
-      "titleLowValue": false,
-      "qualityReview": {
-        "score": 82,
-        "tier": "top",
-        "isDefaultVisible": true,
-        "isTopEligible": true,
-        "reasons": [
-          "\u6838\u5fc3\u535a\u4e3b\u89c2\u70b9\uff1a\u4ec5\u4fdd\u7559 AI/LLM/Agent/Prompt/Coding \u76f8\u5173\u5185\u5bb9",
-          "\u547d\u4e2d\u9ad8\u4ef7\u503c\u4fe1\u53f7\uff1a\u667a\u80fd\u4f53 / \u667a\u80fd\u4f53 / launch / AI",
-          "\u4e3b\u4f53\u660e\u786e\u76f8\u5173\uff1a\u667a\u80fd\u4f53",
-          "\u53ef\u8fdb\u5165 Top/\u65e5\u62a5\u5019\u9009"
-        ],
-        "penalties": [],
-        "reviewer": "content-experience-v1"
-      },
-      "intelligenceBrief": {
-        "whatHappened": "Oracle \u4ee5\u53ca DeepLearning.AI Launch New \u667a\u80fd\u4f53 Memory Course \u9762\u5411 AI Developers Oracle \u4ee5\u53ca DeepLearning.AI Launch New \u667a\u80fd\u4f53 Memory Course \u9762\u5411 AI Developers Oracle Blogs Oracle \u4ee5\u53ca DeepLearning.AI Launch New \u667a\u80fd\u4f53 Memory Cour",
-        "whyItMatters": "Oracle \u4ee5\u53ca DeepLearning.AI Launch New \u667a\u80fd\u4f53 Memory Course \u9762\u5411 AI Developers Oracle \u4ee5\u53ca DeepLearning.AI Launch New \u667a\u80fd\u4f53 Memory Course \u9762\u5411 AI Developers Oracle Blogs Oracle \u4ee5\u53ca DeepLearning.AI Launch New \u667a\u80fd\u4f53 Memory Cour",
-        "takeaway": "\u5bf9 AI \u7231\u597d\u8005\uff0c\u5efa\u8bae\u628a\u5b83\u653e\u5165\u672c\u5468\u8d8b\u52bf\u89c2\u5bdf\uff0c\u770b\u5b83\u662f\u5426\u4ee3\u8868\u65b0\u7684\u5de5\u5177\u7528\u6cd5\u6216\u6280\u672f\u65b9\u5411\u3002",
-        "audience": "AI \u7231\u597d\u8005\u3001\u7814\u53d1\u5de5\u7a0b\u5e08\u3001LLM \u5b9e\u8df5\u8005",
-        "recommendationReason": "\u4f18\u5148\u9605\u8bfb\uff1a\u6280\u672f\u66f4\u65b0\uff1b\u6765\u81ea\u6838\u5fc3\u8ffd\u8e2a\u6e90\u3002"
-      },
-      "eventId": "oracle-launch-new-agent-memory-course-developers"
     },
     {
       "title": "The ShipFast Guide to Building in Public: How to Grow a Distribution Engine",
@@ -11425,45 +11428,45 @@
   ],
   "archiveItems": [
     {
-      "title": "Best AI Coding Tools 2027: Plans From $10/mo",
-      "titleZh": "\u3010Cursor\u3011Best AI \u7f16\u7a0b Tools 2027: Plans \u6765\u81ea $10/mo",
-      "summary": "Best AI Coding Tools 2027: Plans From $10/mo from Cursor. Useful for deciding whether the original article deserves a deeper read.",
-      "summaryZh": "\u6765\u6e90\uff1aCursor\u3002\u4e3b\u9898\uff1aCursor\u3001\u7f16\u7a0b\u3001\u667a\u80fd\u4f53\u3002\u7cfb\u7edf\u5df2\u4ece\u6807\u9898\u3001\u6458\u8981\u548c\u53ef\u6293\u53d6\u6b63\u6587\u4e2d\u8bc6\u522b\u51fa\u4e3b\u9898\uff0c\u5e76\u7eb3\u5165 2026 \u5e74\u81f3\u4eca AI \u60c5\u62a5\u6d41\u3002\u5efa\u8bae\u5173\u6ce8\u5b83\u5bf9\u4ea7\u54c1\u3001\u4f01\u4e1a\u843d\u5730\u6216\u4e2a\u4eba\u5de5\u4f5c\u6d41\u7684\u542f\u53d1\u3002",
+      "title": "AI Media in 2026: The Rise of AI Entertainment and Interactive Worlds",
+      "titleZh": "\u3010Latent.Space\u3011AI Media in 2026: The Rise of AI Entertainment \u4ee5\u53ca Interactive Worlds",
+      "summary": "In 2026, AI songs went viral and AI microdramas topped viewing charts, while video models generated worlds you can explore in real time.",
+      "summaryZh": "\u6765\u6e90\uff1aLatent.Space\u3002\u4e3b\u9898\uff1aswyx\u3001\u667a\u80fd\u4f53\u3001\u535a\u4e3b\u89c2\u70b9\u3002\u7cfb\u7edf\u5df2\u4ece\u6807\u9898\u3001\u6458\u8981\u548c\u53ef\u6293\u53d6\u6b63\u6587\u4e2d\u8bc6\u522b\u51fa\u4e3b\u9898\uff0c\u5e76\u7eb3\u5165 2026 \u5e74\u81f3\u4eca AI \u60c5\u62a5\u6d41\u3002\u5efa\u8bae\u5173\u6ce8\u5b83\u5bf9\u4ea7\u54c1\u3001\u4f01\u4e1a\u843d\u5730\u6216\u4e2a\u4eba\u5de5\u4f5c\u6d41\u7684\u542f\u53d1\u3002",
       "keyPoints": [
-        "Best AI Coding Tools 2027: Plans From $10/mo explainx.ai"
+        "In 2026, AI songs went viral and AI microdramas topped viewing charts, while video models generated worlds you can explore in real time."
       ],
       "keyPointsZh": [
-        "Best AI \u7f16\u7a0b Tools 2027: Plans \u6765\u81ea $10/mo explainx.AI"
+        "In 2026, AI songs went viral \u4ee5\u53ca AI microdramas topped viewing charts, while \u89c6\u9891 \u6a21\u578b generated worlds you can explore in real time."
       ],
       "imageUrl": "",
-      "date": "2026-12-26",
-      "sourceName": "Cursor",
-      "publisher": "explainx.ai",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBKWVNpTW8yYVNGRGhPSnUybWhXYzNpazdwbTFqQUdWM3BCc1oweUlGYldIT002UjVuUzJWNGxSVVU1NFAzUXZMajIteTEzbTcyV0ZvelR4SEl0U1M4NlZZ?oc=5",
-      "sourceGrade": "B",
-      "category": "Vibe/Prompt/Agent\u5b9e\u6218",
-      "contentType": "news",
-      "readingScore": 81,
+      "date": "2026-12-28",
+      "sourceName": "Latent.Space",
+      "publisher": "",
+      "sourceUrl": "https://latent.space/p/ai-media-2026/",
+      "sourceGrade": "A",
+      "category": "\u6838\u5fc3AI\u535a\u4e3b",
+      "contentType": "article",
+      "readingScore": 100,
       "tags": [
-        "Cursor",
-        "coding",
-        "agent"
+        "swyx",
+        "agent",
+        "creator"
       ],
-      "importance": 4,
-      "rawBody": "Best AI Coding Tools 2027: Plans From $10/mo explainx.ai",
-      "bodyText": "Best AI Coding Tools 2027: Plans From $10/mo explainx.ai",
+      "importance": 5,
+      "rawBody": "In 2026, AI songs went viral and AI microdramas topped viewing charts, while video models generated worlds you can explore in real time.",
+      "bodyText": "In 2026, AI songs went viral and AI microdramas topped viewing charts, while video models generated worlds you can explore in real time.",
       "contentFetched": false,
       "relatedSources": [
         {
-          "sourceName": "Cursor",
-          "sourceUrl": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBKWVNpTW8yYVNGRGhPSnUybWhXYzNpazdwbTFqQUdWM3BCc1oweUlGYldIT002UjVuUzJWNGxSVVU1NFAzUXZMajIteTEzbTcyV0ZvelR4SEl0U1M4NlZZ?oc=5",
-          "sourceGrade": "B",
-          "publisher": "explainx.ai"
+          "sourceName": "Latent.Space",
+          "sourceUrl": "https://latent.space/p/ai-media-2026/",
+          "sourceGrade": "A",
+          "publisher": ""
         }
       ],
       "sourceCount": 1,
       "aggregatedEvent": false,
-      "qualityScore": 54,
+      "qualityScore": 42,
       "qualityType": "technical_update",
       "qualityLabelZh": "\u6280\u672f\u66f4\u65b0",
       "qualitySignals": {
@@ -11474,27 +11477,169 @@
       "lowValueSignals": 0,
       "titleLowValue": false,
       "qualityReview": {
-        "score": 54,
+        "score": 42,
+        "tier": "archive",
+        "isDefaultVisible": false,
+        "isTopEligible": false,
+        "reasons": [
+          "\u6838\u5fc3\u535a\u4e3b\u89c2\u70b9\uff1a\u4ec5\u4fdd\u7559 AI/LLM/Agent/Prompt/Coding \u76f8\u5173\u5185\u5bb9",
+          "\u547d\u4e2d\u9ad8\u4ef7\u503c\u4fe1\u53f7\uff1a\u6a21\u578b / \u6a21\u578b / AI / \u6a21\u578b",
+          "\u4e3b\u4f53\u660e\u786e\u76f8\u5173\uff1a\u6a21\u578b / \u6a21\u578b",
+          "\u4e00\u624b/\u6838\u5fc3\u6765\u6e90\u52a0\u6743"
+        ],
+        "penalties": [],
+        "reviewer": "content-experience-v1"
+      },
+      "intelligenceBrief": {
+        "whatHappened": "AI Media in 2026: The Rise of AI Entertainment \u4ee5\u53ca Interactive Worlds In 2026, AI songs went viral \u4ee5\u53ca AI microdramas topped viewing charts, while \u89c6\u9891 \u6a21\u578b generated worlds you can explore in real time.",
+        "whyItMatters": "AI Media in 2026: The Rise of AI Entertainment \u4ee5\u53ca Interactive Worlds In 2026, AI songs went viral \u4ee5\u53ca AI microdramas topped viewing charts, while \u89c6\u9891 \u6a21\u578b generated worlds you can explore in real time.",
+        "takeaway": "\u5bf9 AI \u7231\u597d\u8005\uff0c\u5efa\u8bae\u628a\u5b83\u653e\u5165\u672c\u5468\u8d8b\u52bf\u89c2\u5bdf\uff0c\u770b\u5b83\u662f\u5426\u4ee3\u8868\u65b0\u7684\u5de5\u5177\u7528\u6cd5\u6216\u6280\u672f\u65b9\u5411\u3002",
+        "audience": "AI \u7231\u597d\u8005\u3001\u7814\u53d1\u5de5\u7a0b\u5e08\u3001LLM \u5b9e\u8df5\u8005",
+        "recommendationReason": "\u4f18\u5148\u9605\u8bfb\uff1a\u6280\u672f\u66f4\u65b0\uff1b\u6765\u81ea\u6838\u5fc3\u8ffd\u8e2a\u6e90\u3002"
+      },
+      "eventId": "media-2026-rise-entertainment-interactive-worlds"
+    },
+    {
+      "title": "Cursor suffers major outage across 6 IDE and Grok Build services",
+      "titleZh": "\u3010Cursor\u3011Cursor suffers major outage across 6 IDE \u4ee5\u53ca Grok Build services",
+      "summary": "Cursor suffers major outage across 6 IDE and Grok Build services from Cursor. Useful for deciding whether the original article deserves a deeper read.",
+      "summaryZh": "\u6765\u6e90\uff1aCursor\u3002\u4e3b\u9898\uff1aCursor\u3001\u7f16\u7a0b\u3001\u667a\u80fd\u4f53\u3002\u7cfb\u7edf\u5df2\u4ece\u6807\u9898\u3001\u6458\u8981\u548c\u53ef\u6293\u53d6\u6b63\u6587\u4e2d\u8bc6\u522b\u51fa\u4e3b\u9898\uff0c\u5e76\u7eb3\u5165 2026 \u5e74\u81f3\u4eca AI \u60c5\u62a5\u6d41\u3002\u5efa\u8bae\u5173\u6ce8\u5b83\u5bf9\u4ea7\u54c1\u3001\u4f01\u4e1a\u843d\u5730\u6216\u4e2a\u4eba\u5de5\u4f5c\u6d41\u7684\u542f\u53d1\u3002",
+      "keyPoints": [
+        "Cursor suffers major outage across 6 IDE and Grok Build services MLQ.ai"
+      ],
+      "keyPointsZh": [
+        "Cursor suffers major outage across 6 IDE \u4ee5\u53ca Grok Build services MLQ.AI"
+      ],
+      "imageUrl": "",
+      "date": "2026-12-28",
+      "sourceName": "Cursor",
+      "publisher": "MLQ.ai",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPREF5T2JSZG9FZ2xON3NtazFHQktweHBqVkFxNEFDX0NwVG9DY1VUNkRISnFxRGhqYV9VTWIxTVJBcmg2OEVmUWFUVzlfelZ3VkQyNWJBblV5emdXYjVIYXJlRlNHMmw1SDh3elFWZVFQTkxnV3NFMEwxb0Z2X3p6d24wSWZBOWdhcjdONFVB?oc=5",
+      "sourceGrade": "B",
+      "category": "Vibe/Prompt/Agent\u5b9e\u6218",
+      "contentType": "news",
+      "readingScore": 77,
+      "tags": [
+        "Cursor",
+        "coding",
+        "agent"
+      ],
+      "importance": 4,
+      "rawBody": "Cursor suffers major outage across 6 IDE and Grok Build services MLQ.ai",
+      "bodyText": "Cursor suffers major outage across 6 IDE and Grok Build services MLQ.ai",
+      "contentFetched": false,
+      "relatedSources": [
+        {
+          "sourceName": "Cursor",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPREF5T2JSZG9FZ2xON3NtazFHQktweHBqVkFxNEFDX0NwVG9DY1VUNkRISnFxRGhqYV9VTWIxTVJBcmg2OEVmUWFUVzlfelZ3VkQyNWJBblV5emdXYjVIYXJlRlNHMmw1SDh3elFWZVFQTkxnV3NFMEwxb0Z2X3p6d24wSWZBOWdhcjdONFVB?oc=5",
+          "sourceGrade": "B",
+          "publisher": "MLQ.ai"
+        }
+      ],
+      "sourceCount": 1,
+      "aggregatedEvent": false,
+      "qualityScore": 42,
+      "qualityType": "application_method",
+      "qualityLabelZh": "AI\u5e94\u7528\u65b9\u6cd5",
+      "qualitySignals": {
+        "technical_update": 0,
+        "feature_update": 0,
+        "application_method": 1
+      },
+      "lowValueSignals": 0,
+      "titleLowValue": false,
+      "qualityReview": {
+        "score": 42,
         "tier": "archive",
         "isDefaultVisible": false,
         "isTopEligible": false,
         "reasons": [
           "\u5b9e\u6218\u65b9\u6cd5\u4f18\u5148\uff1a\u5339\u914d Agent / Prompt / Vibe Coding \u5de5\u4f5c\u6d41\u65b9\u5411",
-          "\u547d\u4e2d\u9ad8\u4ef7\u503c\u4fe1\u53f7\uff1a\u7f16\u7a0b / AI / cursor",
-          "\u4e3b\u4f53\u660e\u786e\u76f8\u5173\uff1acursor",
+          "\u547d\u4e2d\u9ad8\u4ef7\u503c\u4fe1\u53f7\uff1aAI / grok / cursor",
+          "\u4e3b\u4f53\u660e\u786e\u76f8\u5173\uff1agrok / cursor",
           "\u4f4e\u4e8e\u9ed8\u8ba4\u9608\u503c\uff0c\u4ec5\u8fdb\u5165\u5f52\u6863"
         ],
         "penalties": [],
         "reviewer": "content-experience-v1"
       },
       "intelligenceBrief": {
-        "whatHappened": "Best AI \u7f16\u7a0b Tools 2027: Plans \u6765\u81ea $10/mo Best AI \u7f16\u7a0b Tools 2027: Plans \u6765\u81ea $10/mo \u6765\u81ea Cursor.",
-        "whyItMatters": "Best AI \u7f16\u7a0b Tools 2027: Plans \u6765\u81ea $10/mo Best AI \u7f16\u7a0b Tools 2027: Plans \u6765\u81ea $10/mo \u6765\u81ea Cursor.",
+        "whatHappened": "Cursor suffers major outage across 6 IDE \u4ee5\u53ca Grok Build services Cursor suffers major outage across 6 IDE \u4ee5\u53ca Grok Build services \u6765\u81ea Cursor.",
+        "whyItMatters": "Cursor suffers major outage across 6 IDE \u4ee5\u53ca Grok Build services Cursor suffers major outage across 6 IDE \u4ee5\u53ca Grok Build services \u6765\u81ea Cursor.",
         "takeaway": "\u5efa\u8bae\u5c06\u5b83\u5f53\u4f5c\u65b9\u6cd5\u8bba\u7d20\u6750\uff1a\u91cd\u70b9\u770b\u5176\u5de5\u4f5c\u6d41\u3001\u63d0\u793a\u8bcd\u3001Agent \u7f16\u6392\u6216\u843d\u5730\u6b65\u9aa4\u662f\u5426\u80fd\u590d\u7528\u3002",
         "audience": "Prompt / Agent / Vibe Coding \u5b9e\u6218\u7528\u6237",
+        "recommendationReason": "\u4f18\u5148\u9605\u8bfb\uff1aAI\u5e94\u7528\u65b9\u6cd5\uff1b\u6765\u81ea\u6838\u5fc3\u8ffd\u8e2a\u6e90\u3002"
+      },
+      "eventId": "suffers-major-outage-across-6-ide-grok-build-services"
+    },
+    {
+      "title": "Laravel AI SDK 0.5.0",
+      "titleZh": "\u3010xAI\u3011Laravel AI SDK 0.5.0",
+      "summary": "Laravel AI SDK 0.5.0 from xAI. Useful for deciding whether the original article deserves a deeper read.",
+      "summaryZh": "\u6765\u6e90\uff1axAI\u3002\u4e3b\u9898\uff1axAI\u3001\u4f01\u4e1a\u5e94\u7528\u3002\u7cfb\u7edf\u5df2\u4ece\u6807\u9898\u3001\u6458\u8981\u548c\u53ef\u6293\u53d6\u6b63\u6587\u4e2d\u8bc6\u522b\u51fa\u4e3b\u9898\uff0c\u5e76\u7eb3\u5165 2026 \u5e74\u81f3\u4eca AI \u60c5\u62a5\u6d41\u3002\u5efa\u8bae\u5173\u6ce8\u5b83\u5bf9\u4ea7\u54c1\u3001\u4f01\u4e1a\u843d\u5730\u6216\u4e2a\u4eba\u5de5\u4f5c\u6d41\u7684\u542f\u53d1\u3002",
+      "keyPoints": [
+        "Laravel AI SDK 0.5.0 App Developer Magazine"
+      ],
+      "keyPointsZh": [
+        "\u4fe1\u606f\u6765\u6e90\u5df2\u7eb3\u5165\u6838\u5fc3\u8ffd\u8e2a\u6e05\u5355\uff0c\u9002\u5408\u4f5c\u4e3a\u8fd1\u671f AI \u52a8\u6001\u89c2\u5bdf\u3002"
+      ],
+      "imageUrl": "",
+      "date": "2026-12-25",
+      "sourceName": "xAI",
+      "publisher": "App Developer Magazine",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1aOWpLb2lJQ09xS3RFNUdLQWItMzViOUQtLTN1NjQ1cG8wTk0yY2Nmbk8zZy0wTS1Fc1E1ejdJM0lmdXV1UkdDcjc1c2FOMnhuM0NnOTc0dEEyZEhfOElOM09qemg?oc=5",
+      "sourceGrade": "B",
+      "category": "\u6838\u5fc3AI\u516c\u53f8\u65b0\u95fb",
+      "contentType": "news",
+      "readingScore": 72,
+      "tags": [
+        "xAI",
+        "enterprise"
+      ],
+      "importance": 5,
+      "rawBody": "Laravel AI SDK 0.5.0 App Developer Magazine",
+      "bodyText": "Laravel AI SDK 0.5.0 App Developer Magazine",
+      "contentFetched": false,
+      "relatedSources": [
+        {
+          "sourceName": "xAI",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1aOWpLb2lJQ09xS3RFNUdLQWItMzViOUQtLTN1NjQ1cG8wTk0yY2Nmbk8zZy0wTS1Fc1E1ejdJM0lmdXV1UkdDcjc1c2FOMnhuM0NnOTc0dEEyZEhfOElOM09qemg?oc=5",
+          "sourceGrade": "B",
+          "publisher": "App Developer Magazine"
+        }
+      ],
+      "sourceCount": 1,
+      "aggregatedEvent": false,
+      "qualityScore": 36,
+      "qualityType": "technical_update",
+      "qualityLabelZh": "\u6280\u672f\u66f4\u65b0",
+      "qualitySignals": {
+        "technical_update": 1,
+        "feature_update": 1,
+        "application_method": 0
+      },
+      "lowValueSignals": 0,
+      "titleLowValue": false,
+      "qualityReview": {
+        "score": 36,
+        "tier": "archive",
+        "isDefaultVisible": false,
+        "isTopEligible": false,
+        "reasons": [
+          "\u5b98\u65b9\u52a8\u6001\uff1a\u4ec5\u4fdd\u7559\u6a21\u578b\u3001\u4ea7\u54c1\u80fd\u529b\u3001API \u6216\u4f01\u4e1a\u5e94\u7528\u76f8\u5173",
+          "\u547d\u4e2d\u9ad8\u4ef7\u503c\u4fe1\u53f7\uff1asdk / AI",
+          "\u4f4e\u4e8e\u9ed8\u8ba4\u9608\u503c\uff0c\u4ec5\u8fdb\u5165\u5f52\u6863"
+        ],
+        "penalties": [],
+        "reviewer": "content-experience-v1"
+      },
+      "intelligenceBrief": {
+        "whatHappened": "Laravel AI SDK 0.5.0 Laravel AI SDK 0.5.0 \u6765\u81ea xAI.",
+        "whyItMatters": "Laravel AI SDK 0.5.0 App Developer Magazine",
+        "takeaway": "\u5bf9\u4f01\u4e1a\u7528\u6237\uff0c\u5efa\u8bae\u5173\u6ce8\u5b83\u662f\u5426\u4f1a\u5e26\u6765\u65b0\u7684 API\u3001\u6a21\u578b\u80fd\u529b\u3001\u96c6\u6210\u65b9\u5f0f\u6216\u6210\u672c\u7ed3\u6784\u53d8\u5316\u3002",
+        "audience": "\u4f01\u4e1a\u51b3\u7b56\u8005\u3001\u4ea7\u54c1\u7ecf\u7406\u3001AI \u5e94\u7528\u56e2\u961f",
         "recommendationReason": "\u4f18\u5148\u9605\u8bfb\uff1a\u6280\u672f\u66f4\u65b0\uff1b\u6765\u81ea\u6838\u5fc3\u8ffd\u8e2a\u6e90\u3002"
       },
-      "eventId": "best-coding-tools-2027-plans-from-10-mo"
+      "eventId": "xai-laravel-sdk-0-5-0"
     },
     {
       "title": "ChatGPT 6 Release Date: GPT-6 Astra Launched Sept 3",
@@ -11638,149 +11783,6 @@
         "recommendationReason": "\u4f18\u5148\u9605\u8bfb\uff1a\u6280\u672f\u66f4\u65b0\uff1b\u6765\u81ea\u6838\u5fc3\u8ffd\u8e2a\u6e90\u3002"
       },
       "eventId": "ainews-claude-opus-5-6-sonnet-5-6-deliver-sota-10x-drop-cost-intelligence-amid-d"
-    },
-    {
-      "title": "Fake AI Agent Skills Topped skills.sh and Dropped a Windows Infostealer",
-      "titleZh": "\u3010Cursor\u3011Fake AI \u667a\u80fd\u4f53 Skills Topped skills.sh \u4ee5\u53ca Dropped a Windows Infostealer",
-      "summary": "Fake AI Agent Skills Topped skills.sh and Dropped a Windows Infostealer StepSecurity",
-      "summaryZh": "\u6765\u6e90\uff1aCursor\u3002\u4e3b\u9898\uff1aCursor\u3001\u7f16\u7a0b\u3001\u667a\u80fd\u4f53\u3002\u7cfb\u7edf\u5df2\u4ece\u6807\u9898\u3001\u6458\u8981\u548c\u53ef\u6293\u53d6\u6b63\u6587\u4e2d\u8bc6\u522b\u51fa\u4e3b\u9898\uff0c\u5e76\u7eb3\u5165 2026 \u5e74\u81f3\u4eca AI \u60c5\u62a5\u6d41\u3002\u5efa\u8bae\u5173\u6ce8\u5b83\u5bf9\u4ea7\u54c1\u3001\u4f01\u4e1a\u843d\u5730\u6216\u4e2a\u4eba\u5de5\u4f5c\u6d41\u7684\u542f\u53d1\u3002",
-      "keyPoints": [
-        "Fake AI Agent Skills Topped skills.sh and Dropped a Windows Infostealer StepSecurity"
-      ],
-      "keyPointsZh": [
-        "Fake AI \u667a\u80fd\u4f53 Skills Topped skills.sh \u4ee5\u53ca Dropped a Windows Infostealer StepSecurity"
-      ],
-      "imageUrl": "",
-      "date": "2026-12-22",
-      "sourceName": "Cursor",
-      "publisher": "StepSecurity",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMipwFBVV95cUxORWJVMjhDNlgyajhtRFlHMkZUcGU4NzZLQ0NMRFh4RDhubnVES1I5SUZsNTh1VFUzYUEwZ1AxSVZ3VUZueEZuTU1aaEhLZTJLLTJ6TjFjck1IWFZiUVZuLTBha0RKb1RjVjZlSnNNOThnamxNQW12aWVSRG55LXVFMmhuV0tEZ2ZyT1FuMEpVeTZNeUZIQ1RvSlJqV0JzUlBXTkxQTlNhZw?oc=5",
-      "sourceGrade": "B",
-      "category": "Vibe/Prompt/Agent\u5b9e\u6218",
-      "contentType": "news",
-      "readingScore": 81,
-      "tags": [
-        "Cursor",
-        "coding",
-        "agent"
-      ],
-      "importance": 4,
-      "rawBody": "Fake AI Agent Skills Topped skills.sh and Dropped a Windows Infostealer StepSecurity",
-      "bodyText": "Fake AI Agent Skills Topped skills.sh and Dropped a Windows Infostealer StepSecurity",
-      "contentFetched": false,
-      "relatedSources": [
-        {
-          "sourceName": "Cursor",
-          "sourceUrl": "https://news.google.com/rss/articles/CBMipwFBVV95cUxORWJVMjhDNlgyajhtRFlHMkZUcGU4NzZLQ0NMRFh4RDhubnVES1I5SUZsNTh1VFUzYUEwZ1AxSVZ3VUZueEZuTU1aaEhLZTJLLTJ6TjFjck1IWFZiUVZuLTBha0RKb1RjVjZlSnNNOThnamxNQW12aWVSRG55LXVFMmhuV0tEZ2ZyT1FuMEpVeTZNeUZIQ1RvSlJqV0JzUlBXTkxQTlNhZw?oc=5",
-          "sourceGrade": "B",
-          "publisher": "StepSecurity"
-        }
-      ],
-      "sourceCount": 1,
-      "aggregatedEvent": false,
-      "qualityScore": 54,
-      "qualityType": "technical_update",
-      "qualityLabelZh": "\u6280\u672f\u66f4\u65b0",
-      "qualitySignals": {
-        "technical_update": 1,
-        "feature_update": 0,
-        "application_method": 0
-      },
-      "lowValueSignals": 0,
-      "titleLowValue": false,
-      "qualityReview": {
-        "score": 54,
-        "tier": "archive",
-        "isDefaultVisible": false,
-        "isTopEligible": false,
-        "reasons": [
-          "\u5b9e\u6218\u65b9\u6cd5\u4f18\u5148\uff1a\u5339\u914d Agent / Prompt / Vibe Coding \u5de5\u4f5c\u6d41\u65b9\u5411",
-          "\u547d\u4e2d\u9ad8\u4ef7\u503c\u4fe1\u53f7\uff1a\u667a\u80fd\u4f53 / \u667a\u80fd\u4f53 / AI / \u667a\u80fd\u4f53",
-          "\u4e3b\u4f53\u660e\u786e\u76f8\u5173\uff1a\u667a\u80fd\u4f53",
-          "\u4f4e\u4e8e\u9ed8\u8ba4\u9608\u503c\uff0c\u4ec5\u8fdb\u5165\u5f52\u6863"
-        ],
-        "penalties": [],
-        "reviewer": "content-experience-v1"
-      },
-      "intelligenceBrief": {
-        "whatHappened": "Fake AI \u667a\u80fd\u4f53 Skills Topped skills.sh \u4ee5\u53ca Dropped a Windows Infostealer Fake AI \u667a\u80fd\u4f53 Skills Topped skills.sh \u4ee5\u53ca Dropped a Windows Infostealer StepSecurity Fake AI \u667a\u80fd\u4f53 Skills Topped skills.sh \u4ee5\u53ca Dropped a Windows Inf",
-        "whyItMatters": "Fake AI \u667a\u80fd\u4f53 Skills Topped skills.sh \u4ee5\u53ca Dropped a Windows Infostealer Fake AI \u667a\u80fd\u4f53 Skills Topped skills.sh \u4ee5\u53ca Dropped a Windows Infostealer StepSecurity Fake AI \u667a\u80fd\u4f53 Skills Topped skills.sh \u4ee5\u53ca Dropped a Windows Inf",
-        "takeaway": "\u5efa\u8bae\u5c06\u5b83\u5f53\u4f5c\u65b9\u6cd5\u8bba\u7d20\u6750\uff1a\u91cd\u70b9\u770b\u5176\u5de5\u4f5c\u6d41\u3001\u63d0\u793a\u8bcd\u3001Agent \u7f16\u6392\u6216\u843d\u5730\u6b65\u9aa4\u662f\u5426\u80fd\u590d\u7528\u3002",
-        "audience": "Prompt / Agent / Vibe Coding \u5b9e\u6218\u7528\u6237",
-        "recommendationReason": "\u4f18\u5148\u9605\u8bfb\uff1a\u6280\u672f\u66f4\u65b0\uff1b\u6765\u81ea\u6838\u5fc3\u8ffd\u8e2a\u6e90\u3002"
-      },
-      "eventId": "fake-agent-skills-topped-skills-sh-dropped-windows-infostealer"
-    },
-    {
-      "title": "DeepSeek's Low-Cost Model Targets Batch Tasks; 0.02 Yuan Per Million-Token Pricing Shakes Up Corporate Procurement Logic",
-      "titleZh": "\u3010DeepSeek\u3011DeepSeek's Low-Cost \u6a21\u578b Targets Batch Tasks; 0.02 Yuan Per Million-Token Pricing Shakes Up Corporate Procurement Logic",
-      "summary": "DeepSeek's Low-Cost Model Targets Batch Tasks; 0.02 Yuan Per Million-Token Pricing Shakes Up Corporate Procurement Logic BigGo Finance",
-      "summaryZh": "\u6765\u6e90\uff1aDeepSeek\u3002\u4e3b\u9898\uff1aDeepSeek\u3001\u4f01\u4e1a\u5e94\u7528\u3002\u7cfb\u7edf\u5df2\u4ece\u6807\u9898\u3001\u6458\u8981\u548c\u53ef\u6293\u53d6\u6b63\u6587\u4e2d\u8bc6\u522b\u51fa\u4e3b\u9898\uff0c\u5e76\u7eb3\u5165 2026 \u5e74\u81f3\u4eca AI \u60c5\u62a5\u6d41\u3002\u5efa\u8bae\u5173\u6ce8\u5b83\u5bf9\u4ea7\u54c1\u3001\u4f01\u4e1a\u843d\u5730\u6216\u4e2a\u4eba\u5de5\u4f5c\u6d41\u7684\u542f\u53d1\u3002",
-      "keyPoints": [
-        "DeepSeek's Low-Cost Model Targets Batch Tasks; 0.02 Yuan Per Million-Token Pricing Shakes Up Corporate Procurement Logic BigGo Finance"
-      ],
-      "keyPointsZh": [
-        "DeepSeek's Low-Cost \u6a21\u578b Targets Batch Tasks; 0.02 Yuan Per Million-Token Pricing Shakes Up Corporate Procurement Logic BigGo Finance"
-      ],
-      "imageUrl": "",
-      "date": "2026-12-21",
-      "sourceName": "DeepSeek",
-      "publisher": "BigGo Finance",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1MY2hZa0hJMnhPdFBVY0ozeDVJUVpqVkhDeHRQcVY0MUVKQ0M4ektFeHAyTi1TS290YjZpOVY3S2E4SUFDNVhTRUVmck9nMkJ1NGtBNmxRNEVHUC1FaUM2V1d0dlRYOF9ZbkotNjdQSHJSd1RYb1E?oc=5",
-      "sourceGrade": "B",
-      "category": "\u6838\u5fc3AI\u516c\u53f8\u65b0\u95fb",
-      "contentType": "news",
-      "readingScore": 72,
-      "tags": [
-        "DeepSeek",
-        "enterprise"
-      ],
-      "importance": 5,
-      "rawBody": "DeepSeek's Low-Cost Model Targets Batch Tasks; 0.02 Yuan Per Million-Token Pricing Shakes Up Corporate Procurement Logic BigGo Finance",
-      "bodyText": "DeepSeek's Low-Cost Model Targets Batch Tasks; 0.02 Yuan Per Million-Token Pricing Shakes Up Corporate Procurement Logic BigGo Finance",
-      "contentFetched": false,
-      "relatedSources": [
-        {
-          "sourceName": "DeepSeek",
-          "sourceUrl": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1MY2hZa0hJMnhPdFBVY0ozeDVJUVpqVkhDeHRQcVY0MUVKQ0M4ektFeHAyTi1TS290YjZpOVY3S2E4SUFDNVhTRUVmck9nMkJ1NGtBNmxRNEVHUC1FaUM2V1d0dlRYOF9ZbkotNjdQSHJSd1RYb1E?oc=5",
-          "sourceGrade": "B",
-          "publisher": "BigGo Finance"
-        }
-      ],
-      "sourceCount": 1,
-      "aggregatedEvent": false,
-      "qualityScore": 36,
-      "qualityType": "technical_update",
-      "qualityLabelZh": "\u6280\u672f\u66f4\u65b0",
-      "qualitySignals": {
-        "technical_update": 2,
-        "feature_update": 0,
-        "application_method": 0
-      },
-      "lowValueSignals": 0,
-      "titleLowValue": false,
-      "qualityReview": {
-        "score": 36,
-        "tier": "archive",
-        "isDefaultVisible": false,
-        "isTopEligible": false,
-        "reasons": [
-          "\u5b98\u65b9\u52a8\u6001\uff1a\u4ec5\u4fdd\u7559\u6a21\u578b\u3001\u4ea7\u54c1\u80fd\u529b\u3001API \u6216\u4f01\u4e1a\u5e94\u7528\u76f8\u5173",
-          "\u547d\u4e2d\u9ad8\u4ef7\u503c\u4fe1\u53f7\uff1a\u6a21\u578b / deepseek / \u6a21\u578b / token",
-          "\u4e3b\u4f53\u660e\u786e\u76f8\u5173\uff1adeepseek / \u6a21\u578b",
-          "\u4f4e\u4e8e\u9ed8\u8ba4\u9608\u503c\uff0c\u4ec5\u8fdb\u5165\u5f52\u6863"
-        ],
-        "penalties": [],
-        "reviewer": "content-experience-v1"
-      },
-      "intelligenceBrief": {
-        "whatHappened": "DeepSeek's Low-Cost \u6a21\u578b Targets Batch Tasks; 0.02 Yuan Per Million-Token Pricing Shakes Up Corporate Procurement Logic DeepSeek's Low-Cost \u6a21\u578b Targets Batch Tasks; 0.02 Yuan Per Million-Token Pricing Shakes Up Corpor",
-        "whyItMatters": "DeepSeek's Low-Cost \u6a21\u578b Targets Batch Tasks; 0.02 Yuan Per Million-Token Pricing Shakes Up Corporate Procurement Logic DeepSeek's Low-Cost \u6a21\u578b Targets Batch Tasks; 0.02 Yuan Per Million-Token Pricing Shakes Up Corpor",
-        "takeaway": "\u5bf9\u4f01\u4e1a\u7528\u6237\uff0c\u5efa\u8bae\u5173\u6ce8\u5b83\u662f\u5426\u4f1a\u5e26\u6765\u65b0\u7684 API\u3001\u6a21\u578b\u80fd\u529b\u3001\u96c6\u6210\u65b9\u5f0f\u6216\u6210\u672c\u7ed3\u6784\u53d8\u5316\u3002",
-        "audience": "\u4f01\u4e1a\u51b3\u7b56\u8005\u3001\u4ea7\u54c1\u7ecf\u7406\u3001AI \u5e94\u7528\u56e2\u961f",
-        "recommendationReason": "\u4f18\u5148\u9605\u8bfb\uff1a\u6280\u672f\u66f4\u65b0\uff1b\u6765\u81ea\u6838\u5fc3\u8ffd\u8e2a\u6e90\u3002"
-      },
-      "eventId": "s-low-cost-model-targets-batch-tasks-0-02-yuan-per-million-token-pricing-shakes-"
     },
     {
       "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
@@ -12073,77 +12075,6 @@
         "recommendationReason": "\u4f18\u5148\u9605\u8bfb\uff1a\u6280\u672f\u66f4\u65b0\uff1b\u6765\u81ea\u6838\u5fc3\u8ffd\u8e2a\u6e90\u3002"
       },
       "eventId": "gpu-biology-adrian-veres-sam-sinai-dyno-therapeutics"
-    },
-    {
-      "title": "Replit buys open-source coding agent Cline, its largest acquisition",
-      "titleZh": "\u3010Mistral AI\u3011Replit buys \u5f00\u6e90 \u7f16\u7a0b \u667a\u80fd\u4f53 Cline, its largest acquisition",
-      "summary": "Replit buys open-source coding agent Cline, its largest acquisition from Mistral AI. Useful for deciding whether the original article deserves a deeper read.",
-      "summaryZh": "\u6765\u6e90\uff1aMistral AI\u3002\u4e3b\u9898\uff1aMistral AI\u3001\u4f01\u4e1a\u5e94\u7528\u3002\u7cfb\u7edf\u5df2\u4ece\u6807\u9898\u3001\u6458\u8981\u548c\u53ef\u6293\u53d6\u6b63\u6587\u4e2d\u8bc6\u522b\u51fa\u4e3b\u9898\uff0c\u5e76\u7eb3\u5165 2026 \u5e74\u81f3\u4eca AI \u60c5\u62a5\u6d41\u3002\u5efa\u8bae\u5173\u6ce8\u5b83\u5bf9\u4ea7\u54c1\u3001\u4f01\u4e1a\u843d\u5730\u6216\u4e2a\u4eba\u5de5\u4f5c\u6d41\u7684\u542f\u53d1\u3002",
-      "keyPoints": [
-        "Replit buys open-source coding agent Cline, its largest acquisition MLQ.ai"
-      ],
-      "keyPointsZh": [
-        "Replit buys \u5f00\u6e90 \u7f16\u7a0b \u667a\u80fd\u4f53 Cline, its largest acquisition MLQ.AI"
-      ],
-      "imageUrl": "",
-      "date": "2026-12-16",
-      "sourceName": "Mistral AI",
-      "publisher": "MLQ.ai",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQS3Q2TFZlckN0ZnM4MTE4VTRfc3liQm9lcWRhbUhHNm15RHc0OHUxaUZHOFlHb3UyakhJZlNQU0pQcXlzbXktQ25wMVFZejhyU2NHLWUzY0xWcmhDa3hVOERtVktlaElZY3ctUFFZQWNMaXV1UmxnU2l4MzF6cFlRMG9ObTY5UjI0N01DTjFJTWg?oc=5",
-      "sourceGrade": "B",
-      "category": "\u6838\u5fc3AI\u516c\u53f8\u65b0\u95fb",
-      "contentType": "news",
-      "readingScore": 76,
-      "tags": [
-        "Mistral AI",
-        "enterprise"
-      ],
-      "importance": 5,
-      "rawBody": "Replit buys open-source coding agent Cline, its largest acquisition MLQ.ai",
-      "bodyText": "Replit buys open-source coding agent Cline, its largest acquisition MLQ.ai",
-      "contentFetched": false,
-      "relatedSources": [
-        {
-          "sourceName": "Mistral AI",
-          "sourceUrl": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQS3Q2TFZlckN0ZnM4MTE4VTRfc3liQm9lcWRhbUhHNm15RHc0OHUxaUZHOFlHb3UyakhJZlNQU0pQcXlzbXktQ25wMVFZejhyU2NHLWUzY0xWcmhDa3hVOERtVktlaElZY3ctUFFZQWNMaXV1UmxnU2l4MzF6cFlRMG9ObTY5UjI0N01DTjFJTWg?oc=5",
-          "sourceGrade": "B",
-          "publisher": "MLQ.ai"
-        }
-      ],
-      "sourceCount": 1,
-      "aggregatedEvent": false,
-      "qualityScore": 48,
-      "qualityType": "technical_update",
-      "qualityLabelZh": "\u6280\u672f\u66f4\u65b0",
-      "qualitySignals": {
-        "technical_update": 2,
-        "feature_update": 0,
-        "application_method": 0
-      },
-      "lowValueSignals": 0,
-      "titleLowValue": false,
-      "qualityReview": {
-        "score": 48,
-        "tier": "archive",
-        "isDefaultVisible": false,
-        "isTopEligible": false,
-        "reasons": [
-          "\u5b98\u65b9\u52a8\u6001\uff1a\u4ec5\u4fdd\u7559\u6a21\u578b\u3001\u4ea7\u54c1\u80fd\u529b\u3001API \u6216\u4f01\u4e1a\u5e94\u7528\u76f8\u5173",
-          "\u547d\u4e2d\u9ad8\u4ef7\u503c\u4fe1\u53f7\uff1a\u667a\u80fd\u4f53 / \u7f16\u7a0b / \u667a\u80fd\u4f53 / AI",
-          "\u4e3b\u4f53\u660e\u786e\u76f8\u5173\uff1a\u667a\u80fd\u4f53",
-          "\u4f4e\u4e8e\u9ed8\u8ba4\u9608\u503c\uff0c\u4ec5\u8fdb\u5165\u5f52\u6863"
-        ],
-        "penalties": [],
-        "reviewer": "content-experience-v1"
-      },
-      "intelligenceBrief": {
-        "whatHappened": "Replit buys \u5f00\u6e90 \u7f16\u7a0b \u667a\u80fd\u4f53 Cline, its largest acquisition Replit buys \u5f00\u6e90 \u7f16\u7a0b \u667a\u80fd\u4f53 Cline, its largest acquisition \u6765\u81ea Mistral AI.",
-        "whyItMatters": "Replit buys \u5f00\u6e90 \u7f16\u7a0b \u667a\u80fd\u4f53 Cline, its largest acquisition Replit buys \u5f00\u6e90 \u7f16\u7a0b \u667a\u80fd\u4f53 Cline, its largest acquisition \u6765\u81ea Mistral AI.",
-        "takeaway": "\u5bf9\u4f01\u4e1a\u7528\u6237\uff0c\u5efa\u8bae\u5173\u6ce8\u5b83\u662f\u5426\u4f1a\u5e26\u6765\u65b0\u7684 API\u3001\u6a21\u578b\u80fd\u529b\u3001\u96c6\u6210\u65b9\u5f0f\u6216\u6210\u672c\u7ed3\u6784\u53d8\u5316\u3002",
-        "audience": "\u4f01\u4e1a\u51b3\u7b56\u8005\u3001\u4ea7\u54c1\u7ecf\u7406\u3001AI \u5e94\u7528\u56e2\u961f",
-        "recommendationReason": "\u4f18\u5148\u9605\u8bfb\uff1a\u6280\u672f\u66f4\u65b0\uff1b\u6765\u81ea\u6838\u5fc3\u8ffd\u8e2a\u6e90\u3002"
-      },
-      "eventId": "replit-buys-open-source-coding-agent-cline-its-largest-acquisition"
     },
     {
       "title": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
@@ -12729,76 +12660,6 @@
       "eventId": "amazon-debuts-open-weights-model-ergo-running-at-up-2-200-tokens-per-second-its-"
     },
     {
-      "title": "Amazon Launches Ergo, Claims 'Most Capable' Open-Weight AI",
-      "titleZh": "\u3010Amazon AI\u3011Amazon Launches Ergo, Claims 'Most Capable' Open-Weight AI",
-      "summary": "Amazon Launches Ergo, Claims 'Most Capable' Open-Weight AI from Amazon AI. Useful for deciding whether the original article deserves a deeper read.",
-      "summaryZh": "\u6765\u6e90\uff1aAmazon AI\u3002\u4e3b\u9898\uff1aAmazon AI\u3001\u4f01\u4e1a\u5e94\u7528\u3002\u7cfb\u7edf\u5df2\u4ece\u6807\u9898\u3001\u6458\u8981\u548c\u53ef\u6293\u53d6\u6b63\u6587\u4e2d\u8bc6\u522b\u51fa\u4e3b\u9898\uff0c\u5e76\u7eb3\u5165 2026 \u5e74\u81f3\u4eca AI \u60c5\u62a5\u6d41\u3002\u5efa\u8bae\u5173\u6ce8\u5b83\u5bf9\u4ea7\u54c1\u3001\u4f01\u4e1a\u843d\u5730\u6216\u4e2a\u4eba\u5de5\u4f5c\u6d41\u7684\u542f\u53d1\u3002",
-      "keyPoints": [
-        "Amazon Launches Ergo, Claims 'Most Capable' Open-Weight AI The Tech Buzz"
-      ],
-      "keyPointsZh": [
-        "\u4fe1\u606f\u6765\u6e90\u5df2\u7eb3\u5165\u6838\u5fc3\u8ffd\u8e2a\u6e05\u5355\uff0c\u9002\u5408\u4f5c\u4e3a\u8fd1\u671f AI \u52a8\u6001\u89c2\u5bdf\u3002"
-      ],
-      "imageUrl": "",
-      "date": "2026-12-01",
-      "sourceName": "Amazon AI",
-      "publisher": "The Tech Buzz",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQSlFIMWl0VXBHVWtSQXNmaHQzSzJNTUVCblRkd0laTEEyWTJTUGhYRlFzNWxhWnhCdjhBUzlKZGJ2c28wQzhkY20tM1FLSlNlWnpRTzJhelU5eXFHRS1XWlo1a2l5dk1teDhoWVZPS3U5SFFJSmp5UHZKMHFfcVQxVE5XX3dnMWxHc3NXOVFzVnpPZw?oc=5",
-      "sourceGrade": "B",
-      "category": "\u6838\u5fc3AI\u516c\u53f8\u65b0\u95fb",
-      "contentType": "news",
-      "readingScore": 72,
-      "tags": [
-        "Amazon AI",
-        "enterprise"
-      ],
-      "importance": 5,
-      "rawBody": "Amazon Launches Ergo, Claims 'Most Capable' Open-Weight AI The Tech Buzz",
-      "bodyText": "Amazon Launches Ergo, Claims 'Most Capable' Open-Weight AI The Tech Buzz",
-      "contentFetched": false,
-      "relatedSources": [
-        {
-          "sourceName": "Amazon AI",
-          "sourceUrl": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQSlFIMWl0VXBHVWtSQXNmaHQzSzJNTUVCblRkd0laTEEyWTJTUGhYRlFzNWxhWnhCdjhBUzlKZGJ2c28wQzhkY20tM1FLSlNlWnpRTzJhelU5eXFHRS1XWlo1a2l5dk1teDhoWVZPS3U5SFFJSmp5UHZKMHFfcVQxVE5XX3dnMWxHc3NXOVFzVnpPZw?oc=5",
-          "sourceGrade": "B",
-          "publisher": "The Tech Buzz"
-        }
-      ],
-      "sourceCount": 1,
-      "aggregatedEvent": false,
-      "qualityScore": 36,
-      "qualityType": "feature_update",
-      "qualityLabelZh": "\u91cd\u8981\u529f\u80fd\u66f4\u65b0",
-      "qualitySignals": {
-        "technical_update": 0,
-        "feature_update": 2,
-        "application_method": 0
-      },
-      "lowValueSignals": 0,
-      "titleLowValue": false,
-      "qualityReview": {
-        "score": 36,
-        "tier": "archive",
-        "isDefaultVisible": false,
-        "isTopEligible": false,
-        "reasons": [
-          "\u5b98\u65b9\u52a8\u6001\uff1a\u4ec5\u4fdd\u7559\u6a21\u578b\u3001\u4ea7\u54c1\u80fd\u529b\u3001API \u6216\u4f01\u4e1a\u5e94\u7528\u76f8\u5173",
-          "\u547d\u4e2d\u9ad8\u4ef7\u503c\u4fe1\u53f7\uff1alaunch / AI",
-          "\u4f4e\u4e8e\u9ed8\u8ba4\u9608\u503c\uff0c\u4ec5\u8fdb\u5165\u5f52\u6863"
-        ],
-        "penalties": [],
-        "reviewer": "content-experience-v1"
-      },
-      "intelligenceBrief": {
-        "whatHappened": "Amazon Launches Ergo, Claims 'Most Capable' Open-Weight AI Amazon Launches Ergo, Claims 'Most Capable' Open-Weight AI \u6765\u81ea Amazon AI.",
-        "whyItMatters": "Amazon Launches Ergo, Claims 'Most Capable' Open-Weight AI Amazon Launches Ergo, Claims 'Most Capable' Open-Weight AI \u6765\u81ea Amazon AI.",
-        "takeaway": "\u5bf9\u4f01\u4e1a\u7528\u6237\uff0c\u5efa\u8bae\u5173\u6ce8\u5b83\u662f\u5426\u4f1a\u5e26\u6765\u65b0\u7684 API\u3001\u6a21\u578b\u80fd\u529b\u3001\u96c6\u6210\u65b9\u5f0f\u6216\u6210\u672c\u7ed3\u6784\u53d8\u5316\u3002",
-        "audience": "\u4f01\u4e1a\u51b3\u7b56\u8005\u3001\u4ea7\u54c1\u7ecf\u7406\u3001AI \u5e94\u7528\u56e2\u961f",
-        "recommendationReason": "\u4f18\u5148\u9605\u8bfb\uff1a\u91cd\u8981\u529f\u80fd\u66f4\u65b0\uff1b\u6765\u81ea\u6838\u5fc3\u8ffd\u8e2a\u6e90\u3002"
-      },
-      "eventId": "amazon-launches-ergo-claims-most-capable-open-weight"
-    },
-    {
       "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
       "titleZh": "\u3010Hugging Face\u3011Granite Docling V2: Compact Vision-Language \u6a21\u578b \u9762\u5411 End-to-End Document Conversion",
       "summary": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion from Hugging Face. Included for AI tracking; open the original article to verify details.",
@@ -13318,6 +13179,78 @@
         "recommendationReason": "\u4f18\u5148\u9605\u8bfb\uff1a\u6280\u672f\u66f4\u65b0\uff1b\u6765\u81ea\u6838\u5fc3\u8ffd\u8e2a\u6e90\u3002"
       },
       "eventId": "180b-parameters-32gb-ram-pushing-moe-inference-limit-transformers"
+    },
+    {
+      "title": "Secure AI-Generated Code in Claude Code and Cursor with Cortex Cloud",
+      "titleZh": "\u3010Cursor\u3011Secure AI-Generated Code in Claude Code \u4ee5\u53ca Cursor \u7ed3\u5408 Cortex Cloud",
+      "summary": "Secure AI-Generated Code in Claude Code and Cursor with Cortex Cloud Palo Alto Networks",
+      "summaryZh": "\u6765\u6e90\uff1aCursor\u3002\u4e3b\u9898\uff1aCursor\u3001\u7f16\u7a0b\u3001\u667a\u80fd\u4f53\u3002\u7cfb\u7edf\u5df2\u4ece\u6807\u9898\u3001\u6458\u8981\u548c\u53ef\u6293\u53d6\u6b63\u6587\u4e2d\u8bc6\u522b\u51fa\u4e3b\u9898\uff0c\u5e76\u7eb3\u5165 2026 \u5e74\u81f3\u4eca AI \u60c5\u62a5\u6d41\u3002\u5efa\u8bae\u5173\u6ce8\u5b83\u5bf9\u4ea7\u54c1\u3001\u4f01\u4e1a\u843d\u5730\u6216\u4e2a\u4eba\u5de5\u4f5c\u6d41\u7684\u542f\u53d1\u3002",
+      "keyPoints": [
+        "Secure AI-Generated Code in Claude Code and Cursor with Cortex Cloud Palo Alto Networks"
+      ],
+      "keyPointsZh": [
+        "Secure AI-Generated Code in Claude Code \u4ee5\u53ca Cursor \u7ed3\u5408 Cortex Cloud Palo Alto Networks"
+      ],
+      "imageUrl": "",
+      "date": "2026-11-12",
+      "sourceName": "Cursor",
+      "publisher": "Palo Alto Networks",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOWU5SN1kwaTdZSzBSNmNYVXVNWEUtNG85OHRLTG5iWXdJZ1dFTC10WmFDYjdvSXl3UnMyeUlrS280R2ZyMGpVazdISjJHcWMzRkxFb0NJUm5EZnVncW92VHlJaUVKOWt2LURxOXI0RWtsVDBIZ1NGdFo1dEQ4X2s3X2s5WTJudHNqZWVaLXV4bDJMd0RCLUs4RFRIVkRqUzJ4N2E5cERvME5sWFpyS21F?oc=5",
+      "sourceGrade": "B",
+      "category": "Vibe/Prompt/Agent\u5b9e\u6218",
+      "contentType": "news",
+      "readingScore": 77,
+      "tags": [
+        "Cursor",
+        "coding",
+        "agent"
+      ],
+      "importance": 4,
+      "rawBody": "Secure AI-Generated Code in Claude Code and Cursor with Cortex Cloud Palo Alto Networks",
+      "bodyText": "Secure AI-Generated Code in Claude Code and Cursor with Cortex Cloud Palo Alto Networks",
+      "contentFetched": false,
+      "relatedSources": [
+        {
+          "sourceName": "Cursor",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOWU5SN1kwaTdZSzBSNmNYVXVNWEUtNG85OHRLTG5iWXdJZ1dFTC10WmFDYjdvSXl3UnMyeUlrS280R2ZyMGpVazdISjJHcWMzRkxFb0NJUm5EZnVncW92VHlJaUVKOWt2LURxOXI0RWtsVDBIZ1NGdFo1dEQ4X2s3X2s5WTJudHNqZWVaLXV4bDJMd0RCLUs4RFRIVkRqUzJ4N2E5cERvME5sWFpyS21F?oc=5",
+          "sourceGrade": "B",
+          "publisher": "Palo Alto Networks"
+        }
+      ],
+      "sourceCount": 1,
+      "aggregatedEvent": false,
+      "qualityScore": 42,
+      "qualityType": "technical_update",
+      "qualityLabelZh": "\u6280\u672f\u66f4\u65b0",
+      "qualitySignals": {
+        "technical_update": 1,
+        "feature_update": 0,
+        "application_method": 0
+      },
+      "lowValueSignals": 0,
+      "titleLowValue": false,
+      "qualityReview": {
+        "score": 42,
+        "tier": "archive",
+        "isDefaultVisible": false,
+        "isTopEligible": false,
+        "reasons": [
+          "\u5b9e\u6218\u65b9\u6cd5\u4f18\u5148\uff1a\u5339\u914d Agent / Prompt / Vibe Coding \u5de5\u4f5c\u6d41\u65b9\u5411",
+          "\u547d\u4e2d\u9ad8\u4ef7\u503c\u4fe1\u53f7\uff1aAI / claude / cursor",
+          "\u4e3b\u4f53\u660e\u786e\u76f8\u5173\uff1aclaude / cursor",
+          "\u4f4e\u4e8e\u9ed8\u8ba4\u9608\u503c\uff0c\u4ec5\u8fdb\u5165\u5f52\u6863"
+        ],
+        "penalties": [],
+        "reviewer": "content-experience-v1"
+      },
+      "intelligenceBrief": {
+        "whatHappened": "Secure AI-Generated Code in Claude Code \u4ee5\u53ca Cursor \u7ed3\u5408 Cortex Cloud Secure AI-Generated Code in Claude Code \u4ee5\u53ca Cursor \u7ed3\u5408 Cortex Cloud Palo Alto Networks Secure AI-Generated Code in Claude Code \u4ee5\u53ca Cursor \u7ed3\u5408 Cortex ",
+        "whyItMatters": "Secure AI-Generated Code in Claude Code \u4ee5\u53ca Cursor \u7ed3\u5408 Cortex Cloud Secure AI-Generated Code in Claude Code \u4ee5\u53ca Cursor \u7ed3\u5408 Cortex Cloud Palo Alto Networks Secure AI-Generated Code in Claude Code \u4ee5\u53ca Cursor \u7ed3\u5408 Cortex ",
+        "takeaway": "\u5efa\u8bae\u5c06\u5b83\u5f53\u4f5c\u65b9\u6cd5\u8bba\u7d20\u6750\uff1a\u91cd\u70b9\u770b\u5176\u5de5\u4f5c\u6d41\u3001\u63d0\u793a\u8bcd\u3001Agent \u7f16\u6392\u6216\u843d\u5730\u6b65\u9aa4\u662f\u5426\u80fd\u590d\u7528\u3002",
+        "audience": "Prompt / Agent / Vibe Coding \u5b9e\u6218\u7528\u6237",
+        "recommendationReason": "\u4f18\u5148\u9605\u8bfb\uff1a\u6280\u672f\u66f4\u65b0\uff1b\u6765\u81ea\u6838\u5fc3\u8ffd\u8e2a\u6e90\u3002"
+      },
+      "eventId": "secure-generated-code-claude-code-cortex-cloud"
     },
     {
       "title": "How big is the open model economy today?",
@@ -13844,7 +13777,7 @@
         "Elon Musk Opens Grok Bot to Claude Opus 5.5 \u2014 Free Access Strategy Ignites Battle \u9762\u5411 Super-\u667a\u80fd\u4f53 Entry Points BigGo Finance"
       ],
       "imageUrl": "",
-      "date": "2026-10-08",
+      "date": "2026-10-07",
       "sourceName": "Midjourney",
       "publisher": "BigGo Finance",
       "sourceUrl": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1kbXF6ZjNvcWlBOHlrM1MzT2JiMnVvVDVIMUk0YUJ5eDBGNkJnU0szOWVKMkFJNFNuSzZJZVlfRzQ2b3BQLXBpZG4tMWk2Z2ZSWWl1S1hRM3dfLUlKX3ZNWlpnMTdCMEo2Q1hVOVZxUk04ZjBicVE?oc=5",
@@ -14263,77 +14196,6 @@
       "eventId": "enterprise-gateways-taxonomy-capabilities-key-considerations"
     },
     {
-      "title": "Salesforce\u2019s Claudeforce Deal With Anthropic Signals the End of Model-Agnostic Enterprise AI",
-      "titleZh": "\u3010Anthropic\u3011Salesforce\u2019s Claudeforce Deal \u7ed3\u5408 Anthropic Signals the End of \u6a21\u578b-Agnostic \u4f01\u4e1a\u5e94\u7528 AI",
-      "summary": "Salesforce\u2019s Claudeforce Deal With Anthropic Signals the End of Model-Agnostic Enterprise AI Forkast News",
-      "summaryZh": "\u6765\u6e90\uff1aAnthropic\u3002\u4e3b\u9898\uff1aAnthropic\u3001\u4f01\u4e1a\u5e94\u7528\u3002\u7cfb\u7edf\u5df2\u4ece\u6807\u9898\u3001\u6458\u8981\u548c\u53ef\u6293\u53d6\u6b63\u6587\u4e2d\u8bc6\u522b\u51fa\u4e3b\u9898\uff0c\u5e76\u7eb3\u5165 2026 \u5e74\u81f3\u4eca AI \u60c5\u62a5\u6d41\u3002\u5efa\u8bae\u5173\u6ce8\u5b83\u5bf9\u4ea7\u54c1\u3001\u4f01\u4e1a\u843d\u5730\u6216\u4e2a\u4eba\u5de5\u4f5c\u6d41\u7684\u542f\u53d1\u3002",
-      "keyPoints": [
-        "Salesforce\u2019s Claudeforce Deal With Anthropic Signals the End of Model-Agnostic Enterprise AI Forkast News"
-      ],
-      "keyPointsZh": [
-        "Salesforce\u2019s Claudeforce Deal \u7ed3\u5408 Anthropic Signals the End of \u6a21\u578b-Agnostic \u4f01\u4e1a\u5e94\u7528 AI Forkast News"
-      ],
-      "imageUrl": "",
-      "date": "2026-08-28",
-      "sourceName": "Anthropic",
-      "publisher": "Forkast News",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQYzlaRDF6MEVlM2hiR0oxVnYzZ2tmazlIaW9VTFpOUEpxMHluNW9kMkJFX1BoRXFrcWZOMnprYmo1anZUWEwxRkhwdGtDVDF0aTN3WkRlS2lpeU8xeGdjTW5KdUM5d2hXa1dXamxQcGduamVxNVNOMGdXUjdpV015R2NCTDhlVnAwTkVxT0hEVGFmd3FUWVVtZEwxX2o4NWRTSy01cTJpbXI2NHFKbDBTQm44SQ?oc=5",
-      "sourceGrade": "B",
-      "category": "\u6838\u5fc3AI\u516c\u53f8\u65b0\u95fb",
-      "contentType": "news",
-      "readingScore": 72,
-      "tags": [
-        "Anthropic",
-        "enterprise"
-      ],
-      "importance": 5,
-      "rawBody": "Salesforce\u2019s Claudeforce Deal With Anthropic Signals the End of Model-Agnostic Enterprise AI Forkast News",
-      "bodyText": "Salesforce\u2019s Claudeforce Deal With Anthropic Signals the End of Model-Agnostic Enterprise AI Forkast News",
-      "contentFetched": false,
-      "relatedSources": [
-        {
-          "sourceName": "Anthropic",
-          "sourceUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQYzlaRDF6MEVlM2hiR0oxVnYzZ2tmazlIaW9VTFpOUEpxMHluNW9kMkJFX1BoRXFrcWZOMnprYmo1anZUWEwxRkhwdGtDVDF0aTN3WkRlS2lpeU8xeGdjTW5KdUM5d2hXa1dXamxQcGduamVxNVNOMGdXUjdpV015R2NCTDhlVnAwTkVxT0hEVGFmd3FUWVVtZEwxX2o4NWRTSy01cTJpbXI2NHFKbDBTQm44SQ?oc=5",
-          "sourceGrade": "B",
-          "publisher": "Forkast News"
-        }
-      ],
-      "sourceCount": 1,
-      "aggregatedEvent": false,
-      "qualityScore": 36,
-      "qualityType": "technical_update",
-      "qualityLabelZh": "\u6280\u672f\u66f4\u65b0",
-      "qualitySignals": {
-        "technical_update": 1,
-        "feature_update": 1,
-        "application_method": 0
-      },
-      "lowValueSignals": 0,
-      "titleLowValue": false,
-      "qualityReview": {
-        "score": 36,
-        "tier": "archive",
-        "isDefaultVisible": false,
-        "isTopEligible": false,
-        "reasons": [
-          "\u5b98\u65b9\u52a8\u6001\uff1a\u4ec5\u4fdd\u7559\u6a21\u578b\u3001\u4ea7\u54c1\u80fd\u529b\u3001API \u6216\u4f01\u4e1a\u5e94\u7528\u76f8\u5173",
-          "\u547d\u4e2d\u9ad8\u4ef7\u503c\u4fe1\u53f7\uff1a\u6a21\u578b / \u4f01\u4e1a\u5e94\u7528 / AI / claude",
-          "\u4e3b\u4f53\u660e\u786e\u76f8\u5173\uff1aclaude / \u6a21\u578b / anthropic",
-          "\u4f4e\u4e8e\u9ed8\u8ba4\u9608\u503c\uff0c\u4ec5\u8fdb\u5165\u5f52\u6863"
-        ],
-        "penalties": [],
-        "reviewer": "content-experience-v1"
-      },
-      "intelligenceBrief": {
-        "whatHappened": "Salesforce\u2019s Claudeforce Deal \u7ed3\u5408 Anthropic Signals the End of \u6a21\u578b-Agnostic \u4f01\u4e1a\u5e94\u7528 AI Salesforce\u2019s Claudeforce Deal \u7ed3\u5408 Anthropic Signals the End of \u6a21\u578b-Agnostic \u4f01\u4e1a\u5e94\u7528 AI Forkast News Salesforce\u2019s Claudefo",
-        "whyItMatters": "Salesforce\u2019s Claudeforce Deal \u7ed3\u5408 Anthropic Signals the End of \u6a21\u578b-Agnostic \u4f01\u4e1a\u5e94\u7528 AI Salesforce\u2019s Claudeforce Deal \u7ed3\u5408 Anthropic Signals the End of \u6a21\u578b-Agnostic \u4f01\u4e1a\u5e94\u7528 AI Forkast News Salesforce\u2019s Claudefo",
-        "takeaway": "\u5bf9\u4f01\u4e1a\u7528\u6237\uff0c\u5efa\u8bae\u5173\u6ce8\u5b83\u662f\u5426\u4f1a\u5e26\u6765\u65b0\u7684 API\u3001\u6a21\u578b\u80fd\u529b\u3001\u96c6\u6210\u65b9\u5f0f\u6216\u6210\u672c\u7ed3\u6784\u53d8\u5316\u3002",
-        "audience": "\u4f01\u4e1a\u51b3\u7b56\u8005\u3001\u4ea7\u54c1\u7ecf\u7406\u3001AI \u5e94\u7528\u56e2\u961f",
-        "recommendationReason": "\u4f18\u5148\u9605\u8bfb\uff1a\u6280\u672f\u66f4\u65b0\uff1b\u6765\u81ea\u6838\u5fc3\u8ffd\u8e2a\u6e90\u3002"
-      },
-      "eventId": "salesforce-s-claudeforce-deal-signals-end-model-agnostic-enterprise"
-    },
-    {
       "title": "DeepSeek Harness and the Rise of the Composable Agent Runtime",
       "titleZh": "\u3010The Neuron\u3011DeepSeek Harness \u4ee5\u53ca the Rise of the Composable \u667a\u80fd\u4f53 Runtime",
       "summary": "DeepSeek Harness and the Rise of the Composable Agent Runtime from The Neuron. Useful for deciding whether the original article deserves a deeper read.",
@@ -14544,148 +14406,6 @@
         "recommendationReason": "\u4f18\u5148\u9605\u8bfb\uff1a\u91cd\u8981\u529f\u80fd\u66f4\u65b0\uff1b\u6765\u81ea\u6838\u5fc3\u8ffd\u8e2a\u6e90\u3002"
       },
       "eventId": "ruby-launches-max-enterprise-sdr-footage-16-bit-hdr-exr-prores-hevc"
-    },
-    {
-      "title": "How LLM Jailbreaks Bypass AI Guardrails and How to Defend Against Them",
-      "titleZh": "\u3010Sam Altman\u3011How LLM Jailbreaks Bypass AI Guardrails \u4ee5\u53ca How to Defend Against Them",
-      "summary": "How LLM Jailbreaks Bypass AI Guardrails and How to Defend Against Them Pasquale Pillitteri",
-      "summaryZh": "\u6765\u6e90\uff1aSam Altman\u3002\u4e3b\u9898\uff1aSam Altman\u3001\u535a\u4e3b\u89c2\u70b9\u3002\u7cfb\u7edf\u5df2\u4ece\u6807\u9898\u3001\u6458\u8981\u548c\u53ef\u6293\u53d6\u6b63\u6587\u4e2d\u8bc6\u522b\u51fa\u4e3b\u9898\uff0c\u5e76\u7eb3\u5165 2026 \u5e74\u81f3\u4eca AI \u60c5\u62a5\u6d41\u3002\u5efa\u8bae\u5173\u6ce8\u5b83\u5bf9\u4ea7\u54c1\u3001\u4f01\u4e1a\u843d\u5730\u6216\u4e2a\u4eba\u5de5\u4f5c\u6d41\u7684\u542f\u53d1\u3002",
-      "keyPoints": [
-        "How LLM Jailbreaks Bypass AI Guardrails and How to Defend Against Them Pasquale Pillitteri"
-      ],
-      "keyPointsZh": [
-        "How LLM Jailbreaks Bypass AI Guardrails \u4ee5\u53ca How to Defend Against Them Pasquale Pillitteri"
-      ],
-      "imageUrl": "",
-      "date": "2026-08-21",
-      "sourceName": "Sam Altman",
-      "publisher": "Pasquale Pillitteri",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNUHdNUUZjTFl2eXZiS3BQOEw1Vl9uQkFRR0tYZUEzMVB5UVJVX1pGbXN3TjZwNnpSSzZNQXA1ZDRSS29ydmIyUkM0SnVjRUI0eVRQd3dsUFBOcVNMNjZEWUJqODFPN1EwUzh6c0NBTmVtV0VVa1NXUndmb2k0RFAzaTZjb2h4cmo5clZj?oc=5",
-      "sourceGrade": "B",
-      "category": "\u6838\u5fc3AI\u535a\u4e3b",
-      "contentType": "article",
-      "readingScore": 91,
-      "tags": [
-        "Sam Altman",
-        "creator"
-      ],
-      "importance": 5,
-      "rawBody": "How LLM Jailbreaks Bypass AI Guardrails and How to Defend Against Them Pasquale Pillitteri",
-      "bodyText": "How LLM Jailbreaks Bypass AI Guardrails and How to Defend Against Them Pasquale Pillitteri",
-      "contentFetched": false,
-      "relatedSources": [
-        {
-          "sourceName": "Sam Altman",
-          "sourceUrl": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNUHdNUUZjTFl2eXZiS3BQOEw1Vl9uQkFRR0tYZUEzMVB5UVJVX1pGbXN3TjZwNnpSSzZNQXA1ZDRSS29ydmIyUkM0SnVjRUI0eVRQd3dsUFBOcVNMNjZEWUJqODFPN1EwUzh6c0NBTmVtV0VVa1NXUndmb2k0RFAzaTZjb2h4cmo5clZj?oc=5",
-          "sourceGrade": "B",
-          "publisher": "Pasquale Pillitteri"
-        }
-      ],
-      "sourceCount": 1,
-      "aggregatedEvent": false,
-      "qualityScore": 48,
-      "qualityType": "feature_update",
-      "qualityLabelZh": "\u91cd\u8981\u529f\u80fd\u66f4\u65b0",
-      "qualitySignals": {
-        "technical_update": 0,
-        "feature_update": 1,
-        "application_method": 1
-      },
-      "lowValueSignals": 0,
-      "titleLowValue": false,
-      "qualityReview": {
-        "score": 48,
-        "tier": "archive",
-        "isDefaultVisible": false,
-        "isTopEligible": false,
-        "reasons": [
-          "\u6838\u5fc3\u535a\u4e3b\u89c2\u70b9\uff1a\u4ec5\u4fdd\u7559 AI/LLM/Agent/Prompt/Coding \u76f8\u5173\u5185\u5bb9",
-          "\u547d\u4e2d\u9ad8\u4ef7\u503c\u4fe1\u53f7\uff1ahow to / llm / AI / llm",
-          "\u4e3b\u4f53\u660e\u786e\u76f8\u5173\uff1allm",
-          "\u4f4e\u4e8e\u9ed8\u8ba4\u9608\u503c\uff0c\u4ec5\u8fdb\u5165\u5f52\u6863"
-        ],
-        "penalties": [],
-        "reviewer": "content-experience-v1"
-      },
-      "intelligenceBrief": {
-        "whatHappened": "How LLM Jailbreaks Bypass AI Guardrails \u4ee5\u53ca How to Defend Against Them How LLM Jailbreaks Bypass AI Guardrails \u4ee5\u53ca How to Defend Against Them Pasquale Pillitteri How LLM Jailbreaks Bypass AI Guardrails \u4ee5\u53ca How to Defend ",
-        "whyItMatters": "How LLM Jailbreaks Bypass AI Guardrails \u4ee5\u53ca How to Defend Against Them How LLM Jailbreaks Bypass AI Guardrails \u4ee5\u53ca How to Defend Against Them Pasquale Pillitteri How LLM Jailbreaks Bypass AI Guardrails \u4ee5\u53ca How to Defend ",
-        "takeaway": "\u5bf9 AI \u7231\u597d\u8005\uff0c\u5efa\u8bae\u628a\u5b83\u653e\u5165\u672c\u5468\u8d8b\u52bf\u89c2\u5bdf\uff0c\u770b\u5b83\u662f\u5426\u4ee3\u8868\u65b0\u7684\u5de5\u5177\u7528\u6cd5\u6216\u6280\u672f\u65b9\u5411\u3002",
-        "audience": "AI \u7231\u597d\u8005\u3001\u7814\u53d1\u5de5\u7a0b\u5e08\u3001LLM \u5b9e\u8df5\u8005",
-        "recommendationReason": "\u4f18\u5148\u9605\u8bfb\uff1a\u91cd\u8981\u529f\u80fd\u66f4\u65b0\uff1b\u6765\u81ea\u6838\u5fc3\u8ffd\u8e2a\u6e90\u3002"
-      },
-      "eventId": "how-jailbreaks-bypass-guardrails-how-defend-against-them"
-    },
-    {
-      "title": "SpaceXAI's Grok Bot turns agents into persistent digital coworkers that can operate your apps for $120-per-month",
-      "titleZh": "\u3010xAI\u3011SpaceXAI's Grok Bot turns \u667a\u80fd\u4f53 into persistent digital coworkers that can operate your apps \u9762\u5411 $120-per-month",
-      "summary": "SpaceXAI's Grok Bot turns agents into persistent digital coworkers that can operate your apps for $120-per-month VentureBeat",
-      "summaryZh": "\u6765\u6e90\uff1axAI\u3002\u4e3b\u9898\uff1axAI\u3001\u4f01\u4e1a\u5e94\u7528\u3002\u7cfb\u7edf\u5df2\u4ece\u6807\u9898\u3001\u6458\u8981\u548c\u53ef\u6293\u53d6\u6b63\u6587\u4e2d\u8bc6\u522b\u51fa\u4e3b\u9898\uff0c\u5e76\u7eb3\u5165 2026 \u5e74\u81f3\u4eca AI \u60c5\u62a5\u6d41\u3002\u5efa\u8bae\u5173\u6ce8\u5b83\u5bf9\u4ea7\u54c1\u3001\u4f01\u4e1a\u843d\u5730\u6216\u4e2a\u4eba\u5de5\u4f5c\u6d41\u7684\u542f\u53d1\u3002",
-      "keyPoints": [
-        "SpaceXAI's Grok Bot turns agents into persistent digital coworkers that can operate your apps for $120-per-month VentureBeat"
-      ],
-      "keyPointsZh": [
-        "SpaceXAI's Grok Bot turns \u667a\u80fd\u4f53 into persistent digital coworkers that can operate your apps \u9762\u5411 $120-per-month VentureBeat"
-      ],
-      "imageUrl": "",
-      "date": "2026-08-11",
-      "sourceName": "xAI",
-      "publisher": "VentureBeat",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOS3JXM3ZRTldLYWpKRFp5ZUNmeUpUemhtTHdDX0FadHh2Q2RCNG9tMlFSSkpsSXR4OF9Camw3TVF3Rmp3anlxYVBXM0RpUlVMRm1MRF91dGdlSHBwUHpVUFk0SnlDS3k5Zmk5MWNnNWVsOGtJbDF3SkE1QmtOSVBSbzMwVzZzX3hsNzJZR25UaDgza1pjSnFNejFGd3FseTRqVGJDUTRRNnBtN2ZWQUtURjlVMDU1X0MxU0d6X2lDZTA5YVlFMC1menkzUGtkZFRqV1dMcnhzVUNpdTBpZWJ5Rkdn?oc=5",
-      "sourceGrade": "B",
-      "category": "\u6838\u5fc3AI\u516c\u53f8\u65b0\u95fb",
-      "contentType": "news",
-      "readingScore": 76,
-      "tags": [
-        "xAI",
-        "enterprise"
-      ],
-      "importance": 5,
-      "rawBody": "SpaceXAI's Grok Bot turns agents into persistent digital coworkers that can operate your apps for $120-per-month VentureBeat",
-      "bodyText": "SpaceXAI's Grok Bot turns agents into persistent digital coworkers that can operate your apps for $120-per-month VentureBeat",
-      "contentFetched": false,
-      "relatedSources": [
-        {
-          "sourceName": "xAI",
-          "sourceUrl": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOS3JXM3ZRTldLYWpKRFp5ZUNmeUpUemhtTHdDX0FadHh2Q2RCNG9tMlFSSkpsSXR4OF9Camw3TVF3Rmp3anlxYVBXM0RpUlVMRm1MRF91dGdlSHBwUHpVUFk0SnlDS3k5Zmk5MWNnNWVsOGtJbDF3SkE1QmtOSVBSbzMwVzZzX3hsNzJZR25UaDgza1pjSnFNejFGd3FseTRqVGJDUTRRNnBtN2ZWQUtURjlVMDU1X0MxU0d6X2lDZTA5YVlFMC1menkzUGtkZFRqV1dMcnhzVUNpdTBpZWJ5Rkdn?oc=5",
-          "sourceGrade": "B",
-          "publisher": "VentureBeat"
-        }
-      ],
-      "sourceCount": 1,
-      "aggregatedEvent": false,
-      "qualityScore": 48,
-      "qualityType": "technical_update",
-      "qualityLabelZh": "\u6280\u672f\u66f4\u65b0",
-      "qualitySignals": {
-        "technical_update": 2,
-        "feature_update": 0,
-        "application_method": 0
-      },
-      "lowValueSignals": 0,
-      "titleLowValue": false,
-      "qualityReview": {
-        "score": 48,
-        "tier": "archive",
-        "isDefaultVisible": false,
-        "isTopEligible": false,
-        "reasons": [
-          "\u5b98\u65b9\u52a8\u6001\uff1a\u4ec5\u4fdd\u7559\u6a21\u578b\u3001\u4ea7\u54c1\u80fd\u529b\u3001API \u6216\u4f01\u4e1a\u5e94\u7528\u76f8\u5173",
-          "\u547d\u4e2d\u9ad8\u4ef7\u503c\u4fe1\u53f7\uff1a\u667a\u80fd\u4f53 / \u667a\u80fd\u4f53 / \u667a\u80fd\u4f53 / AI",
-          "\u4e3b\u4f53\u660e\u786e\u76f8\u5173\uff1agrok / \u667a\u80fd\u4f53 / \u667a\u80fd\u4f53",
-          "\u4f4e\u4e8e\u9ed8\u8ba4\u9608\u503c\uff0c\u4ec5\u8fdb\u5165\u5f52\u6863"
-        ],
-        "penalties": [],
-        "reviewer": "content-experience-v1"
-      },
-      "intelligenceBrief": {
-        "whatHappened": "SpaceXAI's Grok Bot turns \u667a\u80fd\u4f53 into persistent digital coworkers that can operate your apps \u9762\u5411 $120-per-month SpaceXAI's Grok Bot turns \u667a\u80fd\u4f53 into persistent digital coworkers that can operate your apps \u9762\u5411 $120-per-",
-        "whyItMatters": "SpaceXAI's Grok Bot turns \u667a\u80fd\u4f53 into persistent digital coworkers that can operate your apps \u9762\u5411 $120-per-month SpaceXAI's Grok Bot turns \u667a\u80fd\u4f53 into persistent digital coworkers that can operate your apps \u9762\u5411 $120-per-",
-        "takeaway": "\u5bf9\u4f01\u4e1a\u7528\u6237\uff0c\u5efa\u8bae\u5173\u6ce8\u5b83\u662f\u5426\u4f1a\u5e26\u6765\u65b0\u7684 API\u3001\u6a21\u578b\u80fd\u529b\u3001\u96c6\u6210\u65b9\u5f0f\u6216\u6210\u672c\u7ed3\u6784\u53d8\u5316\u3002",
-        "audience": "\u4f01\u4e1a\u51b3\u7b56\u8005\u3001\u4ea7\u54c1\u7ecf\u7406\u3001AI \u5e94\u7528\u56e2\u961f",
-        "recommendationReason": "\u4f18\u5148\u9605\u8bfb\uff1a\u6280\u672f\u66f4\u65b0\uff1b\u6765\u81ea\u6838\u5fc3\u8ffd\u8e2a\u6e90\u3002"
-      },
-      "eventId": "space-s-grok-bot-turns-agents-into-persistent-digital-coworkers-that-can-operate"
     },
     {
       "title": "5 Books That Will Deepen Your Understanding of Large Language Models",
@@ -15895,13 +15615,13 @@
       "eventId": "rubin-platform-open-models-autonomous-driving-presents-blueprint-future-at-ces"
     }
   ],
-  "allItemsCount": 190,
+  "allItemsCount": 186,
   "digestArchive": {
     "date": "2026-12-28",
     "path": "data/digests/2026-12-28.md",
     "itemCount": 128,
     "topStoryCount": 10,
-    "generatedAt": "2026-12-28T05:43:48.470055+00:00",
+    "generatedAt": "2026-12-28T22:13:26.838506+00:00",
     "latestPath": "data/digests/latest.md"
   }
 }
